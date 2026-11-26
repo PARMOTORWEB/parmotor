@@ -20,3 +20,4 @@ Calidad: `ok` (aprobado a la primera), `rehecho` (hubo que repetir) o `rechazado
 | 2026-11-26 | W48 | Community manager | Textos por red de 14 shorts + arreglos | sonnet | 186.905 | 26 | 4 min 11 s | ok | Consulta día a día de Metricool: caro pero sin errores |
 | 2026-11-26 | W48 | Producción | Fichas de producción de 14 shorts + L1 | sonnet | 87.674 | 61 | 4 min 24 s | ok | Sin Bash: leyó redes.mjs desde GitHub |
 | 2026-11-26 | W48 | Investigador | Verificación guion 25 (ITV) | sonnet | 27.130 | 15 | 56 s | rehecho | Sobrescribió un archivo ajeno; recuperado por el Director |
+| 2026-11-27 | W48 | SEO | Descripción del canal de YouTube (2 versiones) | sonnet | 26.081 | 3 | 41 s | ok | |
