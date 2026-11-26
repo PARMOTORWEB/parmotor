@@ -127,7 +127,7 @@ fs.writeFileSync(path.join(ROOT, "assets", "modelos.css"), CSS);
 
 const LOGO = `<svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true"><g fill="#e4ff4f">${[0,45,90,135,180,225,270,315].map(a => `<rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(${a} 60 60)"/>`).join("")}<circle cx="60" cy="60" r="36"/></g><circle cx="60" cy="60" r="14" fill="#0f0f0e"/></svg>`;
 
-function pagina({ rel, url, title, desc, body, ld, img }) {
+function pagina({ rel, url, title, desc, body, ld, img, head = "" }) {
   return `<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -147,7 +147,7 @@ function pagina({ rel, url, title, desc, body, ld, img }) {
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${img || SITE + "og.png"}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="${rel}assets/modelos.css">
+<link rel="stylesheet" href="${rel}assets/modelos.css">${head}
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <script src="${rel}assets/analitica.js" defer></script>
 </head>
@@ -249,9 +249,23 @@ ${hist.length ? `<h2>Historia y curiosidades</h2><ul class="rel">${hist.map(h =>
 }
 
 // ---------- 5. Índice de modelos ----------
-const hub = Object.entries(porMarca).map(([mk, ms]) => `<section class="brand"><h3>${esc(mk)}</h3><ul class="rel">${ms.map(m => `<li><a href="${modelSlug(m)}/">${esc(m.md)}</a></li>`).join("")}</ul></section>`).join("\n");
+const hub = Object.entries(porMarca).map(([mk, ms]) => `<section class="brand" id="${slug(mk)}"><h3>${esc(mk)}</h3><ul class="rel">${ms.map(m => `<li><a href="${modelSlug(m)}/">${esc(m.md)}</a></li>`).join("")}</ul></section>`).join("\n");
+// Filtro del índice: sin JS el formulario queda oculto y se ve la lista entera con los saltos a cada marca.
+// Con JS filtra en el navegador (sin enviar nada a ningún sitio), ignorando mayúsculas y tildes.
+const HUB_HEAD = `
+<style>[hidden]{display:none!important}.filtro{margin:22px 0 6px}.filtro label{display:block;font-weight:600;margin-bottom:8px}.filtro input{width:100%;max-width:480px;box-sizing:border-box;padding:12px 14px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:8px}.filtro input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.filtro p{margin:8px 0 0;font-size:14px;color:var(--ink-3);min-height:1.5em}.brand{scroll-margin-top:16px}</style>`;
+const HUB_JS = `<script>
+(function(){var f=document.getElementById("filtro");if(!f)return;f.hidden=false;
+var q=document.getElementById("q"),st=document.getElementById("filtro-estado");
+var n=function(t){return t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()};
+var idx=[].slice.call(document.querySelectorAll("section.brand")).map(function(s){var b=n(s.querySelector("h3").textContent);return{s:s,li:[].slice.call(s.querySelectorAll("li")).map(function(l){return{l:l,t:b+" "+n(l.textContent)}})}});
+function run(){var ts=n(q.value).split(/\s+/).filter(Boolean),vis=0;
+idx.forEach(function(o){var c=0;o.li.forEach(function(x){var ok=ts.every(function(t){return x.t.indexOf(t)>-1});x.l.hidden=!ok;if(ok)c++});o.s.hidden=!c;vis+=c});
+st.textContent=ts.length?(vis?vis+(vis===1?" modelo encontrado":" modelos encontrados"):"Ningún modelo coincide. Prueba con otra escritura o solo la marca."):""}
+q.addEventListener("input",run);f.addEventListener("submit",function(e){e.preventDefault()})})();
+</script>`;
 fs.writeFileSync(path.join(ROOT, "tasar", "index.html"), pagina({
-  rel: "../", url: SITE + "tasar/",
+  rel: "../", url: SITE + "tasar/", head: HUB_HEAD,
   title: `Precios de coches de segunda mano por modelo (${MES}) | Par Motor`,
   desc: `Cuánto vale de segunda mano cada modelo: ${DB.length} coches con precios por año y kilómetros en España. Gratis y sin registro.`,
   ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "Precios de segunda mano por modelo", url: SITE + "tasar/" },
@@ -259,8 +273,11 @@ fs.writeFileSync(path.join(ROOT, "tasar", "index.html"), pagina({
 <span class="tag">${DB.length} modelos · ${MES}</span>
 <h1>Precios de coches de segunda mano por modelo</h1>
 <p class="lead">Elige tu coche y mira cuánto vale de segunda mano, año por año. Para tasarlo con tus kilómetros y su estado, usa el tasador.</p>
+<form id="filtro" class="filtro" role="search" hidden><label for="q">Busca tu modelo</label><input id="q" type="search" placeholder="Por ejemplo: León, Golf, Clase A" autocomplete="off"><p id="filtro-estado" role="status" aria-live="polite"></p></form>
 <h2>Marcas</h2>
-${hub}`,
+<nav aria-label="Ir a una marca" style="margin-bottom:26px"><ul class="rel">${Object.keys(porMarca).map(mk => `<li><a href="#${slug(mk)}">${esc(mk)}</a></li>`).join("")}</ul></nav>
+${hub}
+${HUB_JS}`,
 }));
 urls.unshift(SITE + "tasar/");
 
