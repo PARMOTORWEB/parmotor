@@ -189,7 +189,7 @@ for (const m of DB) {
     avisos.forEach(a => { const t = todosAvisos.get(a.r.t); if (!t) todosAvisos.set(a.r.t, {r: a.r, vs: new Set(a.vs), y0: a.y0, y1: a.y1}); else { a.vs.forEach(x => t.vs.add(x)); t.y0 = Math.min(t.y0, a.y0); t.y1 = Math.max(t.y1, a.y1); } });
     const avisoHtml = [...avisos.values()].map(a => `<div class="warn"><b>⚠ Cuidado: ${esc(a.r.t)}</b><span>Afecta a: ${esc([...a.vs].join(", "))} (${a.y0}–${a.y1})</span><p>${esc(a.r.d)}</p></div>`).join("");
     return `<section class="gen"><h3>${esc(g.g)} (${g.y[0]}–${hasta})</h3>${gens.length > 1 ? fotoGen(m, g, "../../", "foto fg") : ""}<p>Precio de nuevo: ${vs.map(v => `${esc(v[0])} ${v[1]} CV, ${eur(v[3])}`).join(" · ")}</p>
-<div class="tbl"><table><thead><tr><th>Año</th><th>Km normales</th>${vs.map(v => `<th>${esc(v[0])}<br>${v[1]} CV · ${FUEL[v[2]].l}</th>`).join("")}</tr></thead><tbody>${filas}</tbody></table></div>${avisoHtml}</section>`;
+<div class="tbl" role="region" aria-label="Tabla de precios: ${esc(g.g)}" tabindex="0"><table><thead><tr><th scope="col">Año</th><th scope="col">Km normales</th>${vs.map(v => `<th scope="col">${esc(v[0])}<br>${v[1]} CV · ${FUEL[v[2]].l}</th>`).join("")}</tr></thead><tbody>${filas}</tbody></table></div>${avisoHtml}</section>`;
   }).join("\n");
   const min = todos.reduce((a, b) => b.p < a.p ? b : a), max = todos.reduce((a, b) => b.p > a.p ? b : a);
   const ultimo = todos.filter(t => t.y === Math.max(...todos.map(t => t.y)));
@@ -211,13 +211,16 @@ for (const m of DB) {
 
   const otros = porMarca[m.mk].filter(x => x !== m);
   const hist = HIST[modelSlug(m)] || [];
-  const body = `<p class="crumbs"><a href="../../">Par Motor</a> › <a href="../">Precios por modelo</a> › ${esc(n)}</p>
+  // Año precargado en el tasador: el central de la generación más reciente (no el más nuevo, que casi no tiene mercado de segunda mano). [OPINIÓN]
+  const gU = gens[gens.length - 1], yPre = Math.floor((gU.y[0] + Math.min(gU.y[1], 2026)) / 2);
+  const body = `<nav aria-label="Migas de pan"><p class="crumbs"><a href="../../">Par Motor</a> › <a href="../">Precios por modelo</a> › <span aria-current="page">${esc(n)}</span></p></nav>
 <span class="tag">Precio de segunda mano · ${MES}</span>
 <h1>¿Cuánto vale un ${esc(n)} de segunda mano?</h1>
-${(gens.length > 1 && fotoGen(m, gens[gens.length - 1], "../../").replace(' loading="lazy"', "")) || fotoHtml(m, "../../")}
+${((gens.length > 1 && fotoGen(m, gens[gens.length - 1], "../../").replace(' loading="lazy"', "")) || fotoHtml(m, "../../")).replace("<img ", '<img fetchpriority="high" ')}
 <p class="lead">Precio justo estimado de un ${esc(n)} usado en España, año por año, con los kilómetros normales para su edad y en buen estado: ${rango}. Para tasar el tuyo con sus kilómetros reales y su estado, usa el tasador gratis.</p>
 <div class="hl"><div><b>${eur(min.p)}</b><span>el más barato (${esc(min.v[0])}, ${min.y})</span></div><div><b>${eur(ultimo[0].p)}</b><span>uno de ${ultimo[0].y} (${esc(ultimo[0].v[0])})</span></div><div><b>${perdida ? `−${perdida} %` : gens.length}</b><span>${perdida ? "de valor al año, aprox." : "generaciones"}</span></div></div>
-<a class="btn" href="../../?mk=${encodeURIComponent(m.mk)}&amp;md=${encodeURIComponent(m.md)}&amp;y=${years[0]}#tasador">Tasar mi ${esc(m.md)} con mis datos →</a>
+<a class="btn" href="../../?mk=${encodeURIComponent(m.mk)}&amp;md=${encodeURIComponent(m.md)}${yPre ? `&amp;y=${yPre}` : ""}#tasador">Tasar mi ${esc(m.md)} con mis datos →</a>
+<p class="note"><a href="../../#metodo">¿Cómo calculamos este precio?</a> Precio orientativo, no es una tasación oficial.</p>
 <h2>Precios del ${esc(n)} por año</h2>
 ${bloques}
 <p class="note">Kilómetros normales: 15.000 al año en gasolina, híbridos y eléctricos, y 20.000 en diésel, con un máximo de 100.000 km (por encima no tasamos: el precio depende demasiado del historial de cada coche). Cifras redondeadas a 100 €.</p>
