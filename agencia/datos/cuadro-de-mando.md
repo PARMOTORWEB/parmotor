@@ -74,3 +74,12 @@ Ejemplo completo (Short de YouTube del 3 dic que lleva a la ficha del modelo):
 - **Semanal (lunes):** redes, web, fuentes, páginas y Top 3 / Bottom 3 vídeos (`informes/semanal/`).
 - **15 dic:** fijar los objetivos «tras 2 semanas» con los datos del 1 al 14 dic.
 - **Mensual (enero):** recalibrar las hipótesis de `kpis.md`.
+
+## Acuerdo con la sesión «Panel de métricas» (27 nov 2026)
+El panel en vivo «Métricas de la web» y los informes de la agencia usan las mismas definiciones:
+- **Páginas por visita** = WTEV01 / WTEV02 (métrica añadida por el panel).
+- **Tráfico orgánico** (WTSO por dominio): google, bing, duckduckgo, yahoo, ecosia, yandex, baidu.
+- **Tráfico social** (WTSO por dominio): instagram, tiktok, youtube, facebook, t.co, twitter, x.com, linkedin, pinterest, threads.
+- **Uso del tasador (sustituto)** = vistas WTPA de `/parmotor/tasar/*`. **Ojo:** no cuenta el tasador de la portada (`#tasador`), que no tiene URL propia. Hasta que haya eventos, se informa como «fichas /tasar/ vistas», no como «tasaciones».
+- Antes del 24 nov: «sin medición». El día en curso: «incompleto».
+- Metricool web no da dispositivos.
