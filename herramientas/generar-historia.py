@@ -66,9 +66,15 @@ def titulo_escena(e):
 MODELOS = sorted(p.name for p in (ROOT / "tasar").iterdir() if p.is_dir())
 
 
+# Equivalencias verificadas a mano (misma denominación de modelo, distinta marca en el slug del tasador)
+ALIAS = {"range-rover": "land-rover-range-rover"}
+
+
 def modelo_de(nombre):
     """Página de precios del mismo coche (no de otro modelo con nombre parecido)."""
     s = slug(nombre)
+    if s in ALIAS and ALIAS[s] in MODELOS:                         # «Range Rover» -> land-rover-range-rover
+        return ALIAS[s]
     if s in MODELOS:
         return s
     hit = [m for m in MODELOS if m.startswith(s + "-y-")]          # «Subaru Impreza» -> subaru-impreza-y-xv
