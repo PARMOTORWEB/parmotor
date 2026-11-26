@@ -75,7 +75,7 @@ Ejemplo completo (Short de YouTube del 3 dic que lleva a la ficha del modelo):
 - **15 dic:** fijar los objetivos «tras 2 semanas» con los datos del 1 al 14 dic.
 - **Mensual (enero):** recalibrar las hipótesis de `kpis.md`.
 
-## Acuerdo con la sesión «Panel de métricas» (27 nov 2026)
+## Acuerdo con la sesión «Panel de métricas» (26 nov 2026)
 El panel en vivo «Métricas de la web» y los informes de la agencia usan las mismas definiciones:
 - **Páginas por visita** = WTEV01 / WTEV02 (métrica añadida por el panel).
 - **Tráfico orgánico** (WTSO por dominio): google, bing, duckduckgo, yahoo, ecosia, yandex, baidu.
@@ -83,3 +83,6 @@ El panel en vivo «Métricas de la web» y los informes de la agencia usan las m
 - **Uso del tasador (sustituto)** = vistas WTPA de `/parmotor/tasar/*`. **Ojo:** no cuenta el tasador de la portada (`#tasador`), que no tiene URL propia. Hasta que haya eventos, se informa como «fichas /tasar/ vistas», no como «tasaciones».
 - Antes del 24 nov: «sin medición». El día en curso: «incompleto».
 - Metricool web no da dispositivos.
+
+## UTM en Metricool (26 nov 2026)
+El analista solo ve el dominio de procedencia y la ruta (WTSO/WTPA), **sin parámetros `utm_*`**. Visita de prueba hecha el 26-11 a las ~18:50 con `utm_source=prueba-agencia&utm_campaign=comprobar-utm` sobre `/parmotor/enlaces/?from=instagram`. **El 27-11, el analista comprueba si aparece algún rastro.** Si no aparece, la atribución por red se hace por dominio de procedencia (l.instagram.com, youtube.com, tiktok.com) y por las vistas de `/enlaces/`, y la atribución por vídeo necesitará la medición de eventos (GoatCounter u otra) o enlaces distintos por vídeo.

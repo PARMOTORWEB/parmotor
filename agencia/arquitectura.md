@@ -81,4 +81,4 @@ Se piden al Director General (la sesión principal) en lenguaje natural:
 ## Reglas de escritura (desde el 26 nov 2026)
 - **Nunca se reescribe entero (Write) un archivo que ya existe y es de otro agente:** se añade o se cambia con Edit. Write solo vale para archivos nuevos o propios.
 - El Director hace commit de cada ronda en cuanto termina, para que nada quede sin copia.
-- **Antes de cualquier push** se comprueba el destino (`git status -sb` o `git rev-parse --abbrev-ref @{u}`). Las ramas `web/*` se crean con `--no-track` para que nunca apunten a `main`. Un push que llegue a `main` es publicar la web (incidente del 27 nov).
+- **Antes de cualquier push** se comprueba el destino (`git status -sb` o `git rev-parse --abbrev-ref @{u}`). Las ramas `web/*` se crean con `--no-track` para que nunca apunten a `main`. Un push que llegue a `main` es publicar la web (incidente del 26 nov).

@@ -13,5 +13,5 @@
 | 10 | Rellenar calendario desde 15 dic | Director + Creativo | pendiente | lun 7 dic |
 | 11 | Títulos «2026» de las 396 fichas caducan el 1 de enero: script de títulos 2027 listo antes del 22 dic, publicar solo con precios actualizados y con el sí del dueño | SEO → Web/CRO | pendiente | 22 dic |
 | 12 | URL propia para comparador, tasador y asesor (hoy son anclas): hueco frente a la competencia en «coste de mantener un coche» | SEO + Web/CRO (rama `web/seo-urls-herramientas`) | pendiente | Q2 del plan SEO |
-| 13 | Mejoras rápidas web (404, erratas, /enlaces/) | Web/CRO | **publicado en main el 27 nov (mantenido por el dueño)**; tras el despliegue, comprobar `/parmotor/enlaces/?from=instagram` y una URL inexistente | 27 nov |
+| 13 | Mejoras rápidas web (404, erratas, /enlaces/) | Web/CRO | **publicado en main el 26 nov (mantenido por el dueño)**; tras el despliegue, comprobar `/parmotor/enlaces/?from=instagram` y una URL inexistente | 27 nov |
 | 14 | Revisar en YouTube Studio las búsquedas que traen al canal (28 días tras la descripción nueva) | SEO + Analista | pendiente | 25 dic |
