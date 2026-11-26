@@ -100,5 +100,47 @@
    "url": "historia/smart-fortwo/",
    "titulo": "4 cosas que no sabías del smart fortwo"
   }
+ ],
+ "mini-mini-3-y-5-puertas": [
+  {
+   "url": "historia/mini/",
+   "titulo": "4 cosas que no sabías del Mini"
+  }
+ ],
+ "renault-renault-5": [
+  {
+   "url": "historia/renault-5/",
+   "titulo": "4 cosas que no sabías del Renault 5"
+  }
+ ],
+ "land-rover-range-rover": [
+  {
+   "url": "historia/range-rover/",
+   "titulo": "4 cosas que no sabías del Range Rover"
+  }
+ ],
+ "toyota-gr-supra": [
+  {
+   "url": "historia/toyota-supra-mk4/",
+   "titulo": "4 cosas que no sabías del Toyota Supra MK4"
+  }
+ ],
+ "volkswagen-beetle": [
+  {
+   "url": "historia/volkswagen-escarabajo/",
+   "titulo": "4 cosas que no sabías del Volkswagen Escarabajo"
+  }
+ ],
+ "bmw-serie-3": [
+  {
+   "url": "historia/bmw-m3-e30/",
+   "titulo": "4 cosas que no sabías del BMW M3 E30"
+  }
+ ],
+ "nissan-gt-r": [
+  {
+   "url": "historia/nissan-skyline-gt-r-r32/",
+   "titulo": "4 cosas que no sabías del Nissan Skyline GT-R R32"
+  }
  ]
 }
