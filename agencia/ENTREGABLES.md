@@ -18,5 +18,17 @@
 
 Material de apoyo: `investigacion/2026-11-mercado.md` (mercado y 30 dudas frecuentes), `investigacion/2026-W48-verificacion.md`, `calendario/2026-W48.md` (hueco del 26 al 30 de noviembre).
 
+## Ola de mejora web y tanda 2 (26 nov)
+| Qué | Dónde | Estado |
+|---|---|---|
+| Enlazado historia → fichas `/tasar/` (7 fichas más, de 17 a 24) | rama `web/seo-historia` · `seo/cambios-web-seo-historia.md` | listo, **sin publicar** |
+| Fichas `/tasar/`: botón con año real (no 2026), enlace a «Cómo calculamos», accesibilidad, buscador en `/tasar/`, enlace a historia del Range Rover | rama `web/cro-fichas` · `web/cambios-web-cro-fichas.md` | listo, **sin publicar** (falta probar el buscador en un móvil) |
+| Analítica de las primeras 48 h y prueba de UTM | `datos/web-primeras-48h-2026-11-26.md` | hecho; Metricool parece no guardar UTM (se comprueba el 27) |
+| Plan de autoridad y enlaces (20 sitios, 5 borradores, email tipo) | `growth/plan-autoridad-web.md` | propuesta; tú decides qué se publica o envía |
+| Banco de ideas SEO (15 cortas + 2 largas) | `ideas/banco-seo.md` | listo; 14 dependen de páginas nuevas |
+| Informe de eficiencia W48 | `informes/eficiencia/2026-W48.md` | listo |
+| Tanda 2: 7 guiones (29 dic – 4 ene) con cifras, producción y textos por red | `guiones/2026-W53/` · `produccion/2026-W53/` · `publicaciones/2026-W53.md` | listo para tu aprobación |
+| Coordinación entre sesiones | `COORDINACION.md` | hecho (Panel de métricas); falta Segundo Cerebro |
+
 ## Lo que necesita tu decisión o tu intervención
 Lista viva en `tablero/necesito-del-dueno.md`.

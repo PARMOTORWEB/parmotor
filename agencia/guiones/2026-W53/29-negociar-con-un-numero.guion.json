@@ -1,0 +1,40 @@
+{
+ "estilo": "informativo",
+ "escenas": [
+  {
+   "imagen": "social/2026-12-29/29-negociar-con-un-numero-vid-1.jpg",
+   "frases": [
+    "En una negociación ayuda llegar con una referencia.",
+    "[pausa]",
+    "Vas a ver un coche. El vendedor da un precio.",
+    "Tú no sabes si es justo {lento}"
+   ]
+  },
+  {
+   "imagen": "social/2026-12-29/29-negociar-con-un-numero-vid-2.jpg",
+   "frases": [
+    "Antes de ir, mira el precio orientativo de ese modelo.",
+    "Sin registro y en un momento."
+   ]
+  },
+  {
+   "imagen": "social/2026-12-29/29-negociar-con-un-numero-vid-3.jpg",
+   "frases": [
+    "Comprueba que versión, año y kilómetros son los del anuncio.",
+    "Con otro motor, el precio cambia.",
+    "[pausa]",
+    "Si hay diferencia, no discutas. Pregunta qué la justifica.",
+    "Y no digas «me lo han tasado». Di «la referencia que he mirado» {lento}"
+   ]
+  },
+  {
+   "imagen": "social/2026-12-29/29-negociar-con-un-numero-vid-4.jpg",
+   "frases": [
+    "Con una referencia, preguntas en vez de adivinar.",
+    "[pausa]",
+    "Saca la tuya en el tasador gratis de Par Motor. Enlace en el perfil.",
+    "Precio orientativo, no tasación oficial."
+   ]
+  }
+ ]
+}

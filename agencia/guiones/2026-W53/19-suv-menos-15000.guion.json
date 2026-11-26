@@ -1,0 +1,39 @@
+{
+ "estilo": "informativo",
+ "escenas": [
+  {
+   "imagen": "social/2027-01-02/19-suv-menos-15000-vid-1.jpg",
+   "frases": [
+    "Quieres un SUV y tienes 15.000 euros. Vamos a ver.",
+    "[pausa]",
+    "Abro el asesor. Presupuesto, 15.000. Carrocería: SUV pequeño y SUV mediano o grande.",
+    "Salen 84 modelos, 105 generaciones y 467 motores {lento}"
+   ]
+  },
+  {
+   "imagen": "social/2027-01-02/19-suv-menos-15000-vid-2.jpg",
+   "frases": [
+    "Las tres primeras: el Tivoli 1.6 de 128 caballos, a unos 398 euros al mes.",
+    "El Stonic 1.4 de 100, a unos 377.",
+    "Y el MG ZS 1.0 de 111, a unos 397."
+   ]
+  },
+  {
+   "imagen": "social/2027-01-02/19-suv-menos-15000-vid-3.jpg",
+   "frases": [
+    "[pausa]",
+    "Fíjate: el precio del anuncio no es lo que te cuesta.",
+    "Pesa más lo que pagas cada mes {lento}"
+   ]
+  },
+  {
+   "imagen": "social/2027-01-02/19-suv-menos-15000-vid-4.jpg",
+   "frases": [
+    "Con 15.000 euros no hay un SUV. Hay cientos de combinaciones.",
+    "[pausa]",
+    "Prueba la tuya en el asesor de Par Motor. Enlace en el perfil.",
+    "Cifras orientativas, no tasación oficial."
+   ]
+  }
+ ]
+}

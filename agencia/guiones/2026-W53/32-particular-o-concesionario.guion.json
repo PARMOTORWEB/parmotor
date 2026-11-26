@@ -1,0 +1,37 @@
+{
+ "estilo": "informativo",
+ "escenas": [
+  {
+   "imagen": "social/2026-12-31/32-particular-o-concesionario-vid-1.jpg",
+   "frases": [
+    "Vender tu coche tú o dejarlo en el concesionario. Esto cambia.",
+    "[pausa]",
+    "Vendiendo tú, suele salir más dinero. Pero el trabajo es tuyo: anuncio, visitas, papeles.",
+    "En el concesionario, comodidad. Entregas y te olvidas de las visitas."
+   ]
+  },
+  {
+   "imagen": "social/2026-12-31/32-particular-o-concesionario-vid-2.jpg",
+   "frases": [
+    "Pero ojo, si vendes tú, respondes de los defectos ocultos.",
+    "La reclamación caduca a los seis meses de la entrega {lento}"
+   ]
+  },
+  {
+   "imagen": "social/2026-12-31/32-particular-o-concesionario-vid-3.jpg",
+   "frases": [
+    "La garantía legal es de quien compra a un profesional: tres años en general.",
+    "En un usado se puede pactar menos, pero nunca menos de un año {lento}"
+   ]
+  },
+  {
+   "imagen": "social/2026-12-31/32-particular-o-concesionario-vid-4.jpg",
+   "frases": [
+    "Antes de elegir camino, ten tu cifra de referencia.",
+    "[pausa]",
+    "Míralo en el tasador gratis de Par Motor. Enlace en el perfil.",
+    "Precio orientativo, no tasación oficial."
+   ]
+  }
+ ]
+}

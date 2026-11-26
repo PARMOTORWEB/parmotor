@@ -1,0 +1,39 @@
+{
+ "estilo": "informativo",
+ "escenas": [
+  {
+   "imagen": "social/2027-01-01/15-model3-contra-serie3-vid-1.jpg",
+   "frases": [
+    "Un Model 3 y un BMW 320i. Mismos kilómetros. Este es el resultado.",
+    "[pausa]",
+    "Los dos, de 2022 y con 60.000 kilómetros.",
+    "Cuatro años, 15.000 al año. Luz a 0,15 el kilovatio y gasolina a 1,55."
+   ]
+  },
+  {
+   "imagen": "social/2027-01-01/15-model3-contra-serie3-vid-2.jpg",
+   "frases": [
+    "El Model 3 sale por unos 485 euros al mes.",
+    "El 320i, por unos 604 {lento}",
+    "Y si subes al 330i, de 258 caballos, el coste llega a unos 729."
+   ]
+  },
+  {
+   "imagen": "social/2027-01-01/15-model3-contra-serie3-vid-3.jpg",
+   "frases": [
+    "[pausa]",
+    "Pero hay un truco: el resultado depende de la luz.",
+    "El Model 3 sigue ganando al 320i hasta unos 0,73 euros el kilovatio {lento}"
+   ]
+  },
+  {
+   "imagen": "social/2027-01-01/15-model3-contra-serie3-vid-4.jpg",
+   "frases": [
+    "En el coste real no gana la marca. Gana el supuesto.",
+    "[pausa]",
+    "Cambia el precio del kilovatio y mira cómo se mueve, en el comparador de Par Motor. Enlace en el perfil.",
+    "Estimación orientativa."
+   ]
+  }
+ ]
+}

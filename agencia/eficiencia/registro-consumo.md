@@ -26,3 +26,8 @@ Calidad: `ok` (aprobado a la primera), `rehecho` (hubo que repetir) o `rechazado
 | 2026-11-26 | W48 | Investigador | Verificación tanda 2 | sonnet | 64.951 | 35 | 3 min 15 s | ok (con un error) | Dijo que el asesor no admite 15.000 €; el Director lo comprobó en la web y sí lo admite |
 | 2026-11-26 | W48 | Eficiencia | Informe de eficiencia W48 | sonnet (definido en el agente) | 29.593 | 12 | 57 s | ok | |
 | 2026-11-26 | W48 | Growth | Plan de autoridad y enlaces | sonnet | 37.134 | 7 | 1 min 05 s | ok | Normas de comunidades «a revisar» |
+| 2026-11-26 | W48 | Web/CRO | Mejoras en fichas /tasar/ (rama web/cro-fichas) | sonnet | 78.328 | 29 | 3 min 43 s | ok | 396 fichas tocadas por script; falta regenerar con node para confirmar |
+| 2026-11-26 | W48 | Creativo | Banco de ideas SEO (15 + 2) | sonnet | 106.429 | 8 | 3 min 14 s | ok | 14 de 17 dependen de páginas nuevas aún no publicadas |
+| 2026-11-26 | W48 | Guionista | 7 guiones tanda 2 | sonnet | 50.594 | 31 | 1 min 58 s | ok | JSON validados por el Director |
+| 2026-11-26 | W48 | Community manager | Textos tanda 2 | sonnet | 144.165 | 20 | 2 min 09 s | ok | 7 consultas de Metricool; detectó un error de días de la semana del Director |
+| 2026-11-26 | W48 | Producción | Fichas de producción tanda 2 | sonnet | 64.057 | 42 | 2 min 23 s | ok | |

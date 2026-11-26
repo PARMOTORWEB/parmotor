@@ -1,0 +1,40 @@
+{
+ "estilo": "informativo",
+ "escenas": [
+  {
+   "imagen": "social/2027-01-03/44-kona-electrico-3-anos-vid-1.jpg",
+   "frases": [
+    "Los eléctricos pierden más valor. ¿Compensa comprarlo usado?",
+    "[pausa]",
+    "Según Ganvam, a tres años un eléctrico puro conserva alrededor de la mitad de su precio."
+   ]
+  },
+  {
+   "imagen": "social/2027-01-03/44-kona-electrico-3-anos-vid-2.jpg",
+   "frases": [
+    "Veamos un caso: el Kona eléctrico de 156 caballos.",
+    "Nuevo, unos 33.300 euros.",
+    "Con tres años y 50.000 kilómetros, unos 24.800 {lento}",
+    "El primer dueño pierde unos 8.500 euros. Un 26 por ciento según nuestra ficha."
+   ]
+  },
+  {
+   "imagen": "social/2027-01-03/44-kona-electrico-3-anos-vid-3.jpg",
+   "frases": [
+    "[pausa]",
+    "Ojo: el segundo dueño se ahorra esa parte.",
+    "Pero un eléctrico usado no sale más barato que un gasolina usado del mismo modelo {lento}"
+   ]
+  },
+  {
+   "imagen": "social/2027-01-03/44-kona-electrico-3-anos-vid-4.jpg",
+   "frases": [
+    "Lo que pierde el primer dueño no es un chollo. Es un descuento que hay que mirar con cuidado.",
+    "[pausa]",
+    "Pide siempre el informe del estado de la batería.",
+    "La curva del Kona, en la ficha de Par Motor. Enlace en el perfil.",
+    "Precio orientativo, no tasación oficial."
+   ]
+  }
+ ]
+}

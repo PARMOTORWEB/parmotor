@@ -1,0 +1,38 @@
+{
+ "estilo": "informativo",
+ "escenas": [
+  {
+   "imagen": "social/2027-01-04/50-octavia-piden-demasiado-vid-1.jpg",
+   "frases": [
+    "¿Me piden demasiado por este Octavia? Así se mira.",
+    "[pausa]",
+    "Un anuncio de ejemplo: Octavia de 2019, 100.000 kilómetros, 15.000 euros.",
+    "¿Caro o barato? Depende del motor {lento}"
+   ]
+  },
+  {
+   "imagen": "social/2027-01-04/50-octavia-piden-demasiado-vid-2.jpg",
+   "frases": [
+    "El 1.0 TSI de 115 caballos sale por unos 12.200.",
+    "Con 15.000, sería caro."
+   ]
+  },
+  {
+   "imagen": "social/2027-01-04/50-octavia-piden-demasiado-vid-3.jpg",
+   "frases": [
+    "El 1.5 TSI de 150 sale por unos 14.700. Ahí ya está en línea.",
+    "Y el 2.0 TDI de 150 caballos, por unos 17.300.",
+    "Con 15.000, saldría por debajo."
+   ]
+  },
+  {
+   "imagen": "social/2027-01-04/50-octavia-piden-demasiado-vid-4.jpg",
+   "frases": [
+    "El mismo precio, tres respuestas. Todo depende del motor y los kilómetros.",
+    "[pausa]",
+    "Mete los datos del anuncio que miras en la ficha del Octavia de Par Motor. Enlace en el perfil.",
+    "Precio orientativo, no tasación oficial."
+   ]
+  }
+ ]
+}

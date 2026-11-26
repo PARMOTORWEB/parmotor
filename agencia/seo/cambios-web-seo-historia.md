@@ -31,3 +31,7 @@ Las fichas de historia ya tienen `Article` + `BreadcrumbList` + `ImageObject` (m
 
 ## Para publicar
 Requiere el sí del dueño en el chat: fusionar `web/seo-historia` con `main` (publica la web). Sin sí, no hay push ni merge.
+
+## Revisión del Director (26 nov 2026)
+- El Mini clásico y el Renault 5 de los 70 **no son el mismo coche** que las fichas `/tasar/` del MINI actual y del R5 eléctrico (Web/CRO llegó a la misma conclusión). Los botones de esas dos fichas dicen ahora «¿Y el MINI actual? Su precio de segunda mano →» y «¿Y el Renault 5 actual? Su precio de segunda mano →» (commit 22e7d7c).
+- **Ojo:** el generador construye el texto del botón con una plantilla genérica. Si se regenera `/historia/`, hay que añadir esta excepción al generador o volver a aplicarla.

@@ -2,7 +2,7 @@
 
 **Decisión del dueño (26 nov 2026):** desde el 15 de diciembre, la franja de la **tarde** (YouTube 16:00 · Instagram 18:00 · TikTok 18:30) pasa a los vídeos de la agencia. La **mañana** sigue con historia. Los vídeos de historia de la tarde que salen se reprograman al final de la cola.
 
-**Final de la cola** (comprobado en Metricool el 26 nov): hay vídeos de tarde al menos hasta el 8 feb 2027; del 14 al 16 feb solo hay vídeo de mañana, y del 17 feb en adelante no hay nada. **Las tardes del 14 al 27 de febrero están libres.**
+**Final de la cola** (comprobado en Metricool el 26 nov): hay vídeos de tarde al menos hasta el 8 feb 2027; del 14 al 16 feb solo hay vídeo de mañana, y del 17 feb en adelante no hay nada. **Las tardes del 14 de febrero al 6 de marzo están libres** (tanda 1 → 14-27 feb; tanda 2 → 28 feb – 6 mar).
 
 ## Correspondencia
 
@@ -22,6 +22,13 @@
 | Sáb 26 dic | 25 · Kilómetros que no cuadran | Ford Escort Cosworth | Jue 25 feb |
 | Dom 27 dic | 59 · Museo del box: Fiat Panda | Dacia Logan | Vie 26 feb |
 | Lun 28 dic | 40 · 1 de enero y el carburante | Pagani Zonda | Sáb 27 feb |
+| Mar 29 dic | 29 · Negociar con un número | Hyundai Pony | Dom 28 feb |
+| Mié 30 dic | 06 · RAV4 híbrido a 5 años | Ferrari Enzo | Lun 1 mar |
+| Jue 31 dic | 32 · Particular o concesionario | Trabant | Mar 2 mar |
+| Vie 1 ene | 15 · Model 3 contra Serie 3 | Toyota Celica GT-Four | Mié 3 mar |
+| Sáb 2 ene | 19 · SUV por menos de 15.000 € | Seat 124 | Jue 4 mar |
+| Dom 3 ene | 44 · Eléctricos de 3 años: Kona | Volkswagen Phaeton | Vie 5 mar |
+| Lun 4 ene | 50 · ¿Me piden demasiado por un Octavia? | Ford Sierra Cosworth | Sáb 6 mar |
 | Mié 23 dic, 19:00 (solo YouTube) | L1 · Lo que pierde un coche en 10 años (largo) | — (franja nueva) | — |
 
 Cada fila son 3 publicaciones de historia (YouTube, Instagram y TikTok) que se mueven, y 3 de la agencia que se crean.
