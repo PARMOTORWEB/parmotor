@@ -127,7 +127,7 @@ fs.writeFileSync(path.join(ROOT, "assets", "modelos.css"), CSS);
 
 const LOGO = `<svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true"><g fill="#e4ff4f">${[0,45,90,135,180,225,270,315].map(a => `<rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(${a} 60 60)"/>`).join("")}<circle cx="60" cy="60" r="36"/></g><circle cx="60" cy="60" r="14" fill="#0f0f0e"/></svg>`;
 
-function pagina({ rel, url, title, desc, body, ld, img }) {
+function pagina({ rel, url, title, desc, body, ld, img, head = "" }) {
   return `<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -147,7 +147,7 @@ function pagina({ rel, url, title, desc, body, ld, img }) {
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${img || SITE + "og.png"}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="${rel}assets/modelos.css">
+<link rel="stylesheet" href="${rel}assets/modelos.css">${head}
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <script src="${rel}assets/analitica.js" defer></script>
 </head>
@@ -189,7 +189,7 @@ for (const m of DB) {
     avisos.forEach(a => { const t = todosAvisos.get(a.r.t); if (!t) todosAvisos.set(a.r.t, {r: a.r, vs: new Set(a.vs), y0: a.y0, y1: a.y1}); else { a.vs.forEach(x => t.vs.add(x)); t.y0 = Math.min(t.y0, a.y0); t.y1 = Math.max(t.y1, a.y1); } });
     const avisoHtml = [...avisos.values()].map(a => `<div class="warn"><b>⚠ Cuidado: ${esc(a.r.t)}</b><span>Afecta a: ${esc([...a.vs].join(", "))} (${a.y0}–${a.y1})</span><p>${esc(a.r.d)}</p></div>`).join("");
     return `<section class="gen"><h3>${esc(g.g)} (${g.y[0]}–${hasta})</h3>${gens.length > 1 ? fotoGen(m, g, "../../", "foto fg") : ""}<p>Precio de nuevo: ${vs.map(v => `${esc(v[0])} ${v[1]} CV, ${eur(v[3])}`).join(" · ")}</p>
-<div class="tbl"><table><thead><tr><th>Año</th><th>Km normales</th>${vs.map(v => `<th>${esc(v[0])}<br>${v[1]} CV · ${FUEL[v[2]].l}</th>`).join("")}</tr></thead><tbody>${filas}</tbody></table></div>${avisoHtml}</section>`;
+<div class="tbl" role="region" aria-label="Tabla de precios: ${esc(g.g)}" tabindex="0"><table><thead><tr><th scope="col">Año</th><th scope="col">Km normales</th>${vs.map(v => `<th scope="col">${esc(v[0])}<br>${v[1]} CV · ${FUEL[v[2]].l}</th>`).join("")}</tr></thead><tbody>${filas}</tbody></table></div>${avisoHtml}</section>`;
   }).join("\n");
   const min = todos.reduce((a, b) => b.p < a.p ? b : a), max = todos.reduce((a, b) => b.p > a.p ? b : a);
   const ultimo = todos.filter(t => t.y === Math.max(...todos.map(t => t.y)));
@@ -211,13 +211,16 @@ for (const m of DB) {
 
   const otros = porMarca[m.mk].filter(x => x !== m);
   const hist = HIST[modelSlug(m)] || [];
-  const body = `<p class="crumbs"><a href="../../">Par Motor</a> › <a href="../">Precios por modelo</a> › ${esc(n)}</p>
+  // Año precargado en el tasador: el central de la generación más reciente (no el más nuevo, que casi no tiene mercado de segunda mano). [OPINIÓN]
+  const gU = gens[gens.length - 1], yPre = Math.floor((gU.y[0] + Math.min(gU.y[1], 2026)) / 2);
+  const body = `<nav aria-label="Migas de pan"><p class="crumbs"><a href="../../">Par Motor</a> › <a href="../">Precios por modelo</a> › <span aria-current="page">${esc(n)}</span></p></nav>
 <span class="tag">Precio de segunda mano · ${MES}</span>
 <h1>¿Cuánto vale un ${esc(n)} de segunda mano?</h1>
-${(gens.length > 1 && fotoGen(m, gens[gens.length - 1], "../../").replace(' loading="lazy"', "")) || fotoHtml(m, "../../")}
+${((gens.length > 1 && fotoGen(m, gens[gens.length - 1], "../../").replace(' loading="lazy"', "")) || fotoHtml(m, "../../")).replace("<img ", '<img fetchpriority="high" ')}
 <p class="lead">Precio justo estimado de un ${esc(n)} usado en España, año por año, con los kilómetros normales para su edad y en buen estado: ${rango}. Para tasar el tuyo con sus kilómetros reales y su estado, usa el tasador gratis.</p>
 <div class="hl"><div><b>${eur(min.p)}</b><span>el más barato (${esc(min.v[0])}, ${min.y})</span></div><div><b>${eur(ultimo[0].p)}</b><span>uno de ${ultimo[0].y} (${esc(ultimo[0].v[0])})</span></div><div><b>${perdida ? `−${perdida} %` : gens.length}</b><span>${perdida ? "de valor al año, aprox." : "generaciones"}</span></div></div>
-<a class="btn" href="../../?mk=${encodeURIComponent(m.mk)}&amp;md=${encodeURIComponent(m.md)}&amp;y=${years[0]}#tasador">Tasar mi ${esc(m.md)} con mis datos →</a>
+<a class="btn" href="../../?mk=${encodeURIComponent(m.mk)}&amp;md=${encodeURIComponent(m.md)}${yPre ? `&amp;y=${yPre}` : ""}#tasador">Tasar mi ${esc(m.md)} con mis datos →</a>
+<p class="note"><a href="../../#metodo">¿Cómo calculamos este precio?</a> Precio orientativo, no es una tasación oficial.</p>
 <h2>Precios del ${esc(n)} por año</h2>
 ${bloques}
 <p class="note">Kilómetros normales: 15.000 al año en gasolina, híbridos y eléctricos, y 20.000 en diésel, con un máximo de 100.000 km (por encima no tasamos: el precio depende demasiado del historial de cada coche). Cifras redondeadas a 100 €.</p>
@@ -246,9 +249,23 @@ ${hist.length ? `<h2>Historia y curiosidades</h2><ul class="rel">${hist.map(h =>
 }
 
 // ---------- 5. Índice de modelos ----------
-const hub = Object.entries(porMarca).map(([mk, ms]) => `<section class="brand"><h3>${esc(mk)}</h3><ul class="rel">${ms.map(m => `<li><a href="${modelSlug(m)}/">${esc(m.md)}</a></li>`).join("")}</ul></section>`).join("\n");
+const hub = Object.entries(porMarca).map(([mk, ms]) => `<section class="brand" id="${slug(mk)}"><h3>${esc(mk)}</h3><ul class="rel">${ms.map(m => `<li><a href="${modelSlug(m)}/">${esc(m.md)}</a></li>`).join("")}</ul></section>`).join("\n");
+// Filtro del índice: sin JS el formulario queda oculto y se ve la lista entera con los saltos a cada marca.
+// Con JS filtra en el navegador (sin enviar nada a ningún sitio), ignorando mayúsculas y tildes.
+const HUB_HEAD = `
+<style>[hidden]{display:none!important}.filtro{margin:22px 0 6px}.filtro label{display:block;font-weight:600;margin-bottom:8px}.filtro input{width:100%;max-width:480px;box-sizing:border-box;padding:12px 14px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:8px}.filtro input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.filtro p{margin:8px 0 0;font-size:14px;color:var(--ink-3);min-height:1.5em}.brand{scroll-margin-top:16px}</style>`;
+const HUB_JS = `<script>
+(function(){var f=document.getElementById("filtro");if(!f)return;f.hidden=false;
+var q=document.getElementById("q"),st=document.getElementById("filtro-estado");
+var n=function(t){return t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()};
+var idx=[].slice.call(document.querySelectorAll("section.brand")).map(function(s){var b=n(s.querySelector("h3").textContent);return{s:s,li:[].slice.call(s.querySelectorAll("li")).map(function(l){return{l:l,t:b+" "+n(l.textContent)}})}});
+function run(){var ts=n(q.value).split(/\s+/).filter(Boolean),vis=0;
+idx.forEach(function(o){var c=0;o.li.forEach(function(x){var ok=ts.every(function(t){return x.t.indexOf(t)>-1});x.l.hidden=!ok;if(ok)c++});o.s.hidden=!c;vis+=c});
+st.textContent=ts.length?(vis?vis+(vis===1?" modelo encontrado":" modelos encontrados"):"Ningún modelo coincide. Prueba con otra escritura o solo la marca."):""}
+q.addEventListener("input",run);f.addEventListener("submit",function(e){e.preventDefault()})})();
+</script>`;
 fs.writeFileSync(path.join(ROOT, "tasar", "index.html"), pagina({
-  rel: "../", url: SITE + "tasar/",
+  rel: "../", url: SITE + "tasar/", head: HUB_HEAD,
   title: `Precios de coches de segunda mano por modelo (${MES}) | Par Motor`,
   desc: `Cuánto vale de segunda mano cada modelo: ${DB.length} coches con precios por año y kilómetros en España. Gratis y sin registro.`,
   ld: { "@context": "https://schema.org", "@type": "CollectionPage", name: "Precios de segunda mano por modelo", url: SITE + "tasar/" },
@@ -256,8 +273,11 @@ fs.writeFileSync(path.join(ROOT, "tasar", "index.html"), pagina({
 <span class="tag">${DB.length} modelos · ${MES}</span>
 <h1>Precios de coches de segunda mano por modelo</h1>
 <p class="lead">Elige tu coche y mira cuánto vale de segunda mano, año por año. Para tasarlo con tus kilómetros y su estado, usa el tasador.</p>
+<form id="filtro" class="filtro" role="search" hidden><label for="q">Busca tu modelo</label><input id="q" type="search" placeholder="Por ejemplo: León, Golf, Clase A" autocomplete="off"><p id="filtro-estado" role="status" aria-live="polite"></p></form>
 <h2>Marcas</h2>
-${hub}`,
+<nav aria-label="Ir a una marca" style="margin-bottom:26px"><ul class="rel">${Object.keys(porMarca).map(mk => `<li><a href="#${slug(mk)}">${esc(mk)}</a></li>`).join("")}</ul></nav>
+${hub}
+${HUB_JS}`,
 }));
 urls.unshift(SITE + "tasar/");
 

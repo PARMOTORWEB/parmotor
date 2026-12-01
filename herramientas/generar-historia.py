@@ -69,19 +69,23 @@ MODELOS = sorted(p.name for p in (ROOT / "tasar").iterdir() if p.is_dir())
 # Equivalencias que el emparejado por nombre no detecta (validadas contra sitemap.xml).
 # slug de historia -> (slug de /tasar/, nombre en el CTA, True si es un modelo relacionado y no el mismo coche)
 OVERRIDES = {
-    "mini": ("mini-mini-3-y-5-puertas", None, False),
-    "renault-5": ("renault-renault-5", None, False),
+    "mini": ("mini-mini-3-y-5-puertas", "MINI actual", True),
+    "renault-5": ("renault-renault-5", "Renault 5 actual", True),
     "range-rover": ("land-rover-range-rover", None, False),
     "toyota-supra-mk4": ("toyota-gr-supra", "Toyota GR Supra", True),
     "volkswagen-escarabajo": ("volkswagen-beetle", "Volkswagen Beetle", True),
     "bmw-m3-e30": ("bmw-serie-3", "BMW Serie 3", True),
     "nissan-skyline-gt-r-r32": ("nissan-gt-r", "Nissan GT-R", True),
 }
+# Equivalencias verificadas a mano (misma denominación de modelo, distinta marca en el slug del tasador)
+ALIAS = {"range-rover": "land-rover-range-rover"}
 
 
 def modelo_de(nombre):
     """Página de precios del mismo coche (no de otro modelo con nombre parecido)."""
     s = slug(nombre)
+    if s in ALIAS and ALIAS[s] in MODELOS:                         # «Range Rover» -> land-rover-range-rover
+        return ALIAS[s]
     if s in MODELOS:
         return s
     hit = [m for m in MODELOS if m.startswith(s + "-y-")]          # «Subaru Impreza» -> subaru-impreza-y-xv
