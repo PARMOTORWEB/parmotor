@@ -1,0 +1,174 @@
+/* =====================================================================
+   Par Motor · «Luz» — capa de rediseño luminoso (dic 2026)
+   Se carga DESPUÉS de editorial.css y SOLO afecta a lo que no es la
+   introducción: todas las reglas cuelgan de .lz (secciones de <main>
+   salvo .cine, la cinta, la firma y el pie). La introducción
+   (section.cine, cine.js, sala3d, fotogramas) no se toca.
+   ===================================================================== */
+
+/* ---------- 1. Paleta clara, solo dentro del ámbito .lz ---------- */
+:where(main > section:not(.cine), main > .cinta, body > .firma, body > footer){
+  --bg:#f5f3ee;          /* marfil claro */
+  --bg-2:#eeebe4;        /* gris perla cálido */
+  --surface:#ffffff;
+  --surface-2:#f4f2ed;
+  --line:#e3ded4;
+  --axis:#cdc6b8;
+  --ink:#141310;
+  --ink-2:#4a463f;
+  --ink-3:#7b756a;
+  --ivory:#ffffff; --ivory-2:#f4f2ed; --ivory-ink:#141310; --ivory-ink-2:#5d564b;
+  --serif-ink:#2a2620;
+  --warm:#8a6a2b;
+  --accent-ink:#4f5c00;  /* el lima de la marca, legible sobre claro */
+  --accent-soft:rgba(228,255,79,.38);
+  --on-accent:#141310;
+  --radius:18px;
+  --sombra:0 1px 2px rgba(20,19,16,.04),0 8px 28px rgba(20,19,16,.06);
+  --sombra-h:0 2px 4px rgba(20,19,16,.05),0 16px 40px rgba(20,19,16,.10);
+  color:var(--ink-2);
+}
+
+/* El fondo de la página es claro cuando hay un apartado abierto (puerta.js) */
+body.en-apartado{background:#f5f3ee!important}
+body.en-apartado header .logo,body.en-apartado header .logo *{color:#141310}
+body.en-apartado header,body.en-apartado header.scrolled{--ink:#141310;--ink-2:#4a463f;color:#141310!important;background:rgba(245,243,238,.9)!important;backdrop-filter:saturate(1.2) blur(14px);-webkit-backdrop-filter:saturate(1.2) blur(14px);border-bottom:1px solid #e3ded4!important;box-shadow:none!important}
+body.en-apartado header .logo span,body.en-apartado header .logo b,body.en-apartado header .logo{color:#141310!important}
+body.en-apartado .ap-volver{background:#141310!important;color:#f5f3ee!important;border-color:#141310!important}
+
+/* ---------- 2. Ritmo y aire entre secciones ---------- */
+main > section:not(.cine){background:var(--bg);padding-block:clamp(88px,11vw,168px)!important}
+main > section:not(.cine):nth-of-type(even){background:var(--bg-2)}
+main > section:not(.cine) .wrap{max-width:1180px}
+main > section:not(.cine) .sec-h{border-top:0!important;padding-top:0!important;margin-bottom:clamp(40px,5vw,72px)!important;gap:clamp(18px,3vw,48px)}
+main > section:not(.cine) .sec-h h2{color:var(--ink)!important;letter-spacing:-.015em;margin-bottom:.15em}
+main > section:not(.cine) .sec-h h2 em{color:var(--ink)!important}
+main > section:not(.cine) .sec-h h2:before{color:var(--ink-3)!important;letter-spacing:.22em!important}
+main > section:not(.cine) .sec-h p{color:var(--ink-2)!important;font-size:clamp(17px,1.35vw,19px)!important;line-height:1.6!important;max-width:58ch}
+main > section:not(.cine) h3{color:var(--ink)}
+main > section:not(.cine) p,main > section:not(.cine) li{line-height:1.65}
+main > section:not(.cine) .hint{color:var(--ink-3)!important;font-size:14px!important;line-height:1.55!important}
+
+/* ---------- 3. Tarjetas limpias ---------- */
+main > section:not(.cine) .card{background:var(--surface)!important;border:1px solid var(--line)!important;box-shadow:var(--sombra)!important;padding:clamp(24px,3vw,44px)!important;border-radius:var(--radius)!important}
+main > section:not(.cine) .card:after{display:none!important}
+
+/* ---------- 4. Formularios en bloques (asesor, tasador, comparador) ---------- */
+main > section:not(.cine) .field{margin-bottom:22px!important}
+main > section:not(.cine) .field > label,main > section:not(.cine) .flabel,main > section:not(.cine) .lbl{color:var(--ink)!important;font:600 12.5px/1.3 Inter,sans-serif!important;letter-spacing:.12em!important;text-transform:uppercase;margin-bottom:10px!important;display:block}
+main > section:not(.cine) select,
+main > section:not(.cine) input[type=number],
+main > section:not(.cine) input[type=text],
+main > section:not(.cine) input[type=search]{background:#fff!important;color:var(--ink)!important;border:1px solid var(--axis)!important;border-radius:12px!important;min-height:50px;padding:0 44px 0 16px!important;font:500 16px/1.2 Inter,sans-serif!important;box-shadow:none!important;transition:border-color .2s,box-shadow .2s}
+main > section:not(.cine) select:hover,main > section:not(.cine) input:hover{border-color:#a9a192!important}
+main > section:not(.cine) select:focus-visible,main > section:not(.cine) input:focus-visible{outline:none!important;border-color:#141310!important;box-shadow:0 0 0 4px var(--accent-soft)!important}
+main > section:not(.cine) select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23141310' stroke-width='1.6'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:right 16px center!important;appearance:none;-webkit-appearance:none}
+main > section:not(.cine) input[type=range]{accent-color:#141310}
+/* botones de opción (chips) */
+main > section:not(.cine) .seg button,
+main > section:not(.cine) .tog button,
+main > section:not(.cine) .adv-form button:not(.btn){background:#fff!important;color:var(--ink)!important;border:1px solid var(--axis)!important;border-radius:999px!important;min-height:42px;padding:0 18px!important;font:500 14.5px/1 Inter,sans-serif!important;transition:background .2s,border-color .2s,color .2s}
+main > section:not(.cine) .seg button:hover,
+main > section:not(.cine) .tog button:hover,
+main > section:not(.cine) .adv-form button:not(.btn):hover{border-color:#141310!important}
+main > section:not(.cine) .seg button[aria-pressed=true],
+main > section:not(.cine) .tog button[aria-pressed=true],
+main > section:not(.cine) .adv-form button[aria-pressed=true],
+main > section:not(.cine) .seg button.on,
+main > section:not(.cine) .seg button[aria-checked=true]{background:#141310!important;color:#f5f3ee!important;border-color:#141310!important}
+main > section:not(.cine) .chk,main > section:not(.cine) .chk *{color:var(--ink-2)!important}
+main > section:not(.cine) input[type=checkbox]{accent-color:#141310;width:18px;height:18px}
+/* el formulario del asesor, en dos columnas y con bloques */
+main > section:not(.cine) .adv-form{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,3vw,44px);row-gap:6px}
+main > section:not(.cine) .adv-form > .full,main > section:not(.cine) .adv-form > .field.full{grid-column:1/-1}
+main > section:not(.cine) .adv-form > .field.full + .field.full{padding-top:22px;border-top:1px solid var(--line)}
+@media (max-width:760px){main > section:not(.cine) .adv-form{grid-template-columns:1fr}}
+
+/* ---------- 5. Botones ---------- */
+main > section:not(.cine) .btn{min-height:50px;padding:0 26px!important;font:600 15px/1 Inter,sans-serif!important;border-radius:999px!important}
+main > section:not(.cine) .btn.pri,main > section:not(.cine) .btn:not(.sec):not(.ghost){background:#141310!important;color:#f5f3ee!important;border:1px solid #141310!important}
+main > section:not(.cine) .btn.pri:hover{background:#2a2822!important}
+main > section:not(.cine) a{color:inherit}
+main > section:not(.cine) .vlink,main > section:not(.cine) .lnk,main > section:not(.cine) .go{color:var(--ink)!important;text-decoration-color:var(--accent)!important;text-decoration-thickness:2px!important;text-underline-offset:4px}
+
+/* ---------- 6. Cifras y acentos: el lima como fondo, nunca como texto sobre claro ---------- */
+main > section:not(.cine) .big,main > section:not(.cine) .num,main > section:not(.cine) .val{color:var(--ink)!important}
+main > section:not(.cine) .mark,main > section:not(.cine) .hit{background:linear-gradient(transparent 58%,var(--accent) 58%)!important;color:var(--ink)!important}
+main > section:not(.cine) .badge,main > section:not(.cine) .win{background:var(--accent)!important;color:#141310!important;border-radius:999px!important}
+
+/* ---------- 7. Sala (seis coches) y recomendados: más foto, menos ruido ---------- */
+.sala .pieza{margin-bottom:clamp(90px,11vw,170px)}
+.sala .pz-t,.sala .pz-t *{color:var(--ink-2)}
+.sala .pz-t h3{color:var(--ink)!important}
+.sala .pz-img img,#recomendados .pic img,#asesor .adv-pic img,#clasicos .pic img{border-radius:14px}
+#recomendados .rec{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 14px 24px;box-shadow:var(--sombra);transition:box-shadow .3s,transform .3s}
+#recomendados .rec:hover{box-shadow:var(--sombra-h);transform:translateY(-3px)}
+#recomendados .rec h3,#recomendados .rec p{padding-inline:8px}
+#recomendados .rec .pos{color:#fff!important;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+
+/* ---------- 8. Resultados del asesor ---------- */
+#asesor .adv-card{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:var(--radius)!important;box-shadow:var(--sombra)!important;overflow:hidden}
+#asesor .adv-card .rank{color:var(--ink)!important;border-color:var(--axis)!important;background:#fff!important}
+#asesor .adv-card .vn,#asesor .adv-card .vp{color:var(--ink)!important}
+#asesor .adv-card .vd{color:var(--ink-3)!important}
+
+/* ---------- 9. Tasador: el resultado como pieza oscura de contraste ---------- */
+#tasador .val-card{background:#141310!important;color:#f5f3ee!important;border-color:#141310!important}
+#tasador .val-card *{--ink:#f5f3ee;--ink-2:#d7d2c7;--ink-3:#a39d91}
+#tasador .val-card .big,#tasador .val-card .lbl{color:#f5f3ee!important}
+#tasador .val-card .range-bar{background:rgba(245,243,238,.14)!important}
+
+/* ---------- 10. Comparador: resultados legibles de un vistazo ---------- */
+#calculadora .res{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:var(--radius)!important;padding:clamp(22px,2.6vw,36px)!important}
+#calculadora .res.cheaper{border:2px solid #141310!important;box-shadow:var(--sombra-h)!important}
+#calculadora .res .big{font-size:clamp(38px,4vw,56px)!important;letter-spacing:-.02em}
+#calculadora .res .row{border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
+#calculadora .car{border-left:4px solid var(--c,#141310)}
+
+/* ---------- 11. Radar: aire de revista ---------- */
+#radar .edition{background:var(--surface)!important}
+#radar .ed-head{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:30px}
+#radar .ed-date{color:var(--ink-3)!important;letter-spacing:.16em}
+#radar .kpis{gap:18px!important}
+#radar .kpi{background:var(--bg)!important;border:0!important;border-radius:14px!important;padding:22px!important}
+#radar .kpi .num{font-size:clamp(30px,3vw,42px)!important;color:var(--ink)!important}
+#radar .ed-block{padding-block:6px}
+#radar .ed-block p{font-size:17px;max-width:68ch}
+#radar .ed-src,#radar .so{color:var(--ink-3)!important;font-size:13.5px!important}
+
+/* ---------- 12. Método, museo, precios, legal ---------- */
+#metodo .method{gap:20px!important}
+#clasicos .classic{background:var(--surface);border-radius:var(--radius);box-shadow:var(--sombra)}
+#modelos .wrap a{border-radius:999px}
+#legal .legal-body,#legal .legal-body *{color:var(--ink-2)}
+
+/* ---------- 13. Manifiesto y cinta ---------- */
+main > section.manifiesto .mf-t{color:var(--ink)!important}
+main > section.manifiesto .mf-t .dim{color:var(--ink-3)!important}
+main > section.manifiesto .mf-n b{color:var(--ink)!important}
+main > .cinta{background:#141310;color:#f5f3ee}
+
+/* ---------- 14. Firma y pie: oscuros, como cierre elegante ---------- */
+body > .firma,body > footer{--ink:#f5f3ee;--ink-2:#cfc9bd;--ink-3:#9a9488;background:#141310}
+
+/* ---------- 15. Móvil: nada se amontona ---------- */
+@media (max-width:640px){
+  main > section:not(.cine){padding-block:72px!important}
+  main > section:not(.cine) .card{padding:22px!important}
+  main > section:not(.cine) .seg,main > section:not(.cine) .tog{display:flex;flex-wrap:wrap;gap:8px!important}
+  main > section:not(.cine) select,main > section:not(.cine) input{font-size:16px!important}
+}
+
+/* ---------- 16. Acentos lima que eran texto: legibles sobre claro ---------- */
+#asesor #aCount b{color:var(--ink)!important;background:linear-gradient(transparent 62%,var(--accent) 62%);padding:0 .08em}
+#asesor [class^=lab-],#asesor [class*=" lab-"]{color:color-mix(in srgb,currentColor 38%,#141310)!important;background:#fff!important}
+#clasicos .yrs{color:var(--accent-ink)!important}
+#metodo code{color:var(--accent-ink)!important;background:var(--accent-soft)!important;border-radius:6px;padding:.1em .35em}
+
+/* ---------- 17. Museo del box: galería oscura de contraste ---------- */
+main > section#clasicos{--ink:#f5f3ee;--ink-2:#d2ccc0;--ink-3:#9a9488;--line:#2c2a25;--surface:#1c1b18;background:#100f0d!important;color:#d2ccc0}
+#clasicos .yrs{color:var(--accent)!important}
+#clasicos .classic{background:transparent;box-shadow:none}
+
+/* cabecera más opaca al pasar contenido por debajo */
+body.en-apartado header,body.en-apartado header.scrolled{background:rgba(245,243,238,.97)!important}
