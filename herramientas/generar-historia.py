@@ -66,6 +66,19 @@ def titulo_escena(e):
 MODELOS = sorted(p.name for p in (ROOT / "tasar").iterdir() if p.is_dir())
 
 
+# Equivalencias que el emparejado por nombre no detecta (validadas contra sitemap.xml).
+# slug de historia -> (slug de /tasar/, nombre en el CTA, True si es un modelo relacionado y no el mismo coche)
+OVERRIDES = {
+    "mini": ("mini-mini-3-y-5-puertas", None, False),
+    "renault-5": ("renault-renault-5", None, False),
+    "range-rover": ("land-rover-range-rover", None, False),
+    "toyota-supra-mk4": ("toyota-gr-supra", "Toyota GR Supra", True),
+    "volkswagen-escarabajo": ("volkswagen-beetle", "Volkswagen Beetle", True),
+    "bmw-m3-e30": ("bmw-serie-3", "BMW Serie 3", True),
+    "nissan-skyline-gt-r-r32": ("nissan-gt-r", "Nissan GT-R", True),
+}
+
+
 def modelo_de(nombre):
     """Página de precios del mismo coche (no de otro modelo con nombre parecido)."""
     s = slug(nombre)
@@ -225,13 +238,21 @@ for a in articulos:
         items = [e for e in s["escenas"][1:] if e.get("tipo") != "cierre"]
         lis = "".join(f"<li><h2>{esc(titulo_escena(e))}</h2><p>{esc(limpia(e['frases']))}</p></li>" for e in items if limpia(e["frases"]))
         modelo = modelo_de(a["coche"])
+        ov = OVERRIDES.get(a["slug"])
+        if not modelo and ov and ov[0] in MODELOS:
+            modelo = ov[0]
         if modelo:
             enlaces.setdefault(modelo, []).append({"url": f"historia/{a['slug']}/", "titulo": a["titulo"]})
         marca_art = next((m for k, m in marcas_largo.items() if slug(a["coche"]).startswith(k.split("-")[0])), None)
         cta = ""
         if modelo:
             nom = a["coche"]
-            cta += (f'<h2>¿Cuánto vale hoy un {esc(nom)}?</h2><p>Mira su precio justo de segunda mano, año por año y con los kilómetros normales para su edad.</p>'
+            if ov and ov[2]:
+                nom = ov[1]
+                intro_cta = f'El {esc(a["coche"])} es un clásico y no tiene ficha propia. Mira lo que cuesta hoy de segunda mano el {esc(nom)}, año por año.'
+            else:
+                intro_cta = "Mira su precio justo de segunda mano, año por año y con los kilómetros normales para su edad."
+            cta += (f'<h2>¿Cuánto vale hoy un {esc(nom)}?</h2><p>{intro_cta}</p>'
                     f'<a class="btn" href="{rel}tasar/{modelo}/">Precio del {esc(nom)} de segunda mano →</a>')
         else:
             cta += f'<h2>¿Y cuánto vale tu coche?</h2><a class="btn" href="{rel}#tasador">Abrir el tasador gratis →</a>'
