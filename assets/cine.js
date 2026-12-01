@@ -86,6 +86,7 @@
     if (seqVis !== seqObj) seqRaf = requestAnimationFrame(pasoSeq); else seqT = 0;
   };
   const anima = () => { if (!seqRaf && seqCv) seqRaf = requestAnimationFrame(pasoSeq); };
+  let cargarFotogramas = () => {};
   if (seqCv && !RM.matches) {
     // orden de carga: primero unos pocos fotogramas salteados (se ve todo el recorrido enseguida);
     // después, siempre el que falte más cerca de donde está el usuario, con preferencia hacia delante
@@ -98,7 +99,7 @@
     };
     // cada fotograma se descodifica antes de usarlo, para que dibujarlo al hacer scroll no dé tirones
     const sig = () => { const i = siguiente(); if (i < 0) return; const im = new Image(); im.src = `${SEQ_DIR}/f${String(i).padStart(3, '0')}.webp`; fotos[i] = im; const listo = () => { im.ok = true; seqPend = true; ventana(); anima(); sig(); }; im.decode().then(listo, () => { if (im.complete && im.naturalWidth) listo(); else sig(); }); };
-    for (let c = 0; c < 6; c++) sig();
+    cargarFotogramas = () => { for (let c = 0; c < 6; c++) sig(); };
     salaIm = new Image(); salaIm.src = `${SEQ_DIR}/sala.webp`; salaIm.decode().then(() => { salaIm.ok = true; seqPend = true; anima(); }, () => { });
   }
 
@@ -152,7 +153,32 @@
     scrollTo({ top, behavior: 'smooth' });
   }));
   // la escena 3D (three.js, el concesionario y los coches) se carga aparte
-  import('./sala3d/viaje.js?v=13')
-    .then(m => { viaje = m.iniciarViaje({ sec, canvas: canvas3d, room, base: 'assets/sala3d/', estado, soloSala: !!seqCv && !RM.matches, vertical: SEQ_V }); if (!viaje) sec.classList.add('sin3d'); })
-    .catch(() => sec.classList.add('sin3d'));
+  let con3d = false;
+  const cargar3D = () => {
+    if (con3d) return; con3d = true;
+    import('./sala3d/viaje.js?v=13')
+      .then(m => { viaje = m.iniciarViaje({ sec, canvas: canvas3d, room, base: 'assets/sala3d/', estado, soloSala: !!seqCv && !RM.matches, vertical: SEQ_V }); if (!viaje) sec.classList.add('sin3d'); })
+      .catch(() => sec.classList.add('sin3d'));
+  };
+
+  // Rendimiento (dic 2026): si se entra directamente en un apartado (p. ej. /?mk=…#tasador desde una
+  // ficha o desde redes), el recorrido no se ve todavía. Los fotogramas esperan a que se vuelva a la
+  // sala o a que la entrada esté a la vista; la escena 3D se carga en segundo plano cuando la página ya
+  // está lista. Entrando por la portada, todo se carga exactamente igual que antes.
+  const destino = (() => { try { return location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null; } catch (e) { return null; } })();
+  const enApartado = !!(destino && !sec.contains(destino) && destino.closest('main > section'));
+  if (!enApartado) { cargarFotogramas(); cargar3D(); }
+  else {
+    let hecho = false;
+    const arrancar = () => { if (hecho) return; hecho = true; cargarFotogramas(); cargar3D(); };
+    const enSegundoPlano = () => (window.requestIdleCallback || (f => setTimeout(f, 1500)))(cargar3D, { timeout: 4000 });
+    if (document.readyState === 'complete') enSegundoPlano(); else addEventListener('load', enSegundoPlano, { once: true });
+    let abierto = document.body.classList.contains('en-apartado');
+    new MutationObserver((_, mo) => {
+      const ap = document.body.classList.contains('en-apartado');
+      if (ap) abierto = true; else if (abierto) { mo.disconnect(); arrancar(); }   // solo al cerrar un apartado ya abierto
+    }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    const alVer = () => { const r = sec.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight && !document.body.classList.contains('en-apartado')) { removeEventListener('scroll', alVer); arrancar(); } };
+    addEventListener('scroll', alVer, { passive: true });
+  }
 })();
