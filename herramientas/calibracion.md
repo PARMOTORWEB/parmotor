@@ -4,6 +4,7 @@ La tarea diaria lee este archivo al empezar y lo actualiza al terminar.
 Formato: una línea por caso comprobado. Los «Pendientes» se vuelven a comprobar primero.
 
 ## Pendientes
+- 02/12/2026: Opel Mokka (2021) sigue ≈ +8/+16 % tras k 1,1→1,25 (tope ±0,15); Kuga III PHEV +12 % tras k 1,05→1,2; Audi A1 GB 30/35 TFSI ≈ −20 % tras k 1→0,85. Repetir y seguir ajustando si se confirma. AutoUncle empezó a dar error de acceso a mitad de la tarea y coches.net no se pudo leer (permiso de WebFetch).
 - Desde el 25/11/2026 el registro detallado está en herramientas/precios/ (estado.json = rotación por modelo y generación; historial.csv = cada comparación; mercado.csv = informes del mercado). Este archivo queda como resumen.
 - Curva de km: en 208 II, Puma, Arona y Golf VIII los anuncios a 40.000–75.000 km salen por encima del mercado (+10/+20 %) y las medias de coches.net a ~85.000–100.000 km por debajo (−5/−23 %). Indica que el ajuste por km por encima de 70.000 km castiga de más; no se toca k en esos modelos. Revisar la fórmula (decisión de Tomás).
 - Fiat 500 (2007) 1.2: k 0,95 → 0,85 solo con datos de 2019; comprobar años 2012–2015.

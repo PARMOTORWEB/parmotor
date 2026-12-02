@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Precios de coches de segunda mano por modelo (noviembre de 2026) | Par Motor</title>
+<title>Precios de coches de segunda mano por modelo (diciembre de 2026) | Par Motor</title>
 <meta name="description" content="Cuánto vale de segunda mano cada modelo: 396 coches con precios por año y kilómetros en España. Gratis y sin registro.">
 <link rel="canonical" href="https://parmotorweb.github.io/parmotor/tasar/">
 <meta name="robots" content="index,follow">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Par Motor">
-<meta property="og:title" content="Precios de coches de segunda mano por modelo (noviembre de 2026) | Par Motor">
+<meta property="og:title" content="Precios de coches de segunda mano por modelo (diciembre de 2026) | Par Motor">
 <meta property="og:description" content="Cuánto vale de segunda mano cada modelo: 396 coches con precios por año y kilómetros en España. Gratis y sin registro.">
 <meta property="og:url" content="https://parmotorweb.github.io/parmotor/tasar/">
 <meta property="og:image" content="https://parmotorweb.github.io/parmotor/og.png">
@@ -26,7 +26,7 @@
 <header><div class="wrap nav"><a class="logo" href="../"><svg width="26" height="26" viewBox="0 0 120 120" aria-hidden="true"><g fill="#e4ff4f"><rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(0 60 60)"/><rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(45 60 60)"/><rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(90 60 60)"/><rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(135 60 60)"/><rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(180 60 60)"/><rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(225 60 60)"/><rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(270 60 60)"/><rect x="54" y="10" width="12" height="18" rx="2" transform="rotate(315 60 60)"/><circle cx="60" cy="60" r="36"/></g><circle cx="60" cy="60" r="14" fill="#0f0f0e"/></svg>Par Motor</a><a class="cta" href="../#tasador">Tasador</a></div></header>
 <main class="wrap">
 <p class="crumbs"><a href="../">Par Motor</a> › Precios por modelo</p>
-<span class="tag">396 modelos · noviembre de 2026</span>
+<span class="tag">396 modelos · diciembre de 2026</span>
 <h1>Precios de coches de segunda mano por modelo</h1>
 <p class="lead">Elige tu coche y mira cuánto vale de segunda mano, año por año. Para tasarlo con tus kilómetros y su estado, usa el tasador.</p>
 <form id="filtro" class="filtro" role="search" hidden><label for="q">Busca tu modelo</label><input id="q" type="search" placeholder="Por ejemplo: León, Golf, Clase A" autocomplete="off"><p id="filtro-estado" role="status" aria-live="polite"></p></form>
@@ -76,14 +76,14 @@
 <script>
 (function(){var f=document.getElementById("filtro");if(!f)return;f.hidden=false;
 var q=document.getElementById("q"),st=document.getElementById("filtro-estado");
-var n=function(t){return t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()};
+var n=function(t){return t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase()};
 var idx=[].slice.call(document.querySelectorAll("section.brand")).map(function(s){var b=n(s.querySelector("h3").textContent);return{s:s,li:[].slice.call(s.querySelectorAll("li")).map(function(l){return{l:l,t:b+" "+n(l.textContent)}})}});
-function run(){var ts=n(q.value).split(/\s+/).filter(Boolean),vis=0;
+function run(){var ts=n(q.value).split(/s+/).filter(Boolean),vis=0;
 idx.forEach(function(o){var c=0;o.li.forEach(function(x){var ok=ts.every(function(t){return x.t.indexOf(t)>-1});x.l.hidden=!ok;if(ok)c++});o.s.hidden=!c;vis+=c});
 st.textContent=ts.length?(vis?vis+(vis===1?" modelo encontrado":" modelos encontrados"):"Ningún modelo coincide. Prueba con otra escritura o solo la marca."):""}
 q.addEventListener("input",run);f.addEventListener("submit",function(e){e.preventDefault()})})();
 </script>
 </main>
-<footer><div class="wrap">Par Motor · Valores orientativos de segunda mano en España (noviembre de 2026). No sustituyen a una tasación ni a un presupuesto real. · <a href="../#aviso-legal">Aviso legal</a> · <a href="../#privacidad">Privacidad</a></div></footer>
+<footer><div class="wrap">Par Motor · Valores orientativos de segunda mano en España (diciembre de 2026). No sustituyen a una tasación ni a un presupuesto real. · <a href="../#aviso-legal">Aviso legal</a> · <a href="../#privacidad">Privacidad</a></div></footer>
 </body>
 </html>
