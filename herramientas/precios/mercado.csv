@@ -3,3 +3,4 @@ fecha,fuente,precio_medio_o_variación,enlace
 2026-11-25,"Ganvam vía motor.es (octubre 2026, solo volumen)","sin dato de precio; 199.399 ventas (−6,5 % interanual)",https://www.motor.es/noticias/ventas-coches-ocasion-2026-octubre-2026117465.html
 2026-11-25,"coches.net vía Diariomotor (año 2025)","17.758 € media 2025 (+6,1 % frente a 2024); diciembre 2025 17.808 €",https://www.diariomotor.com/noticia/coche-2a-mano-caro-2026/
 2026-11-26,"comprobaciones propias (historial.csv, 19–26/11/2026, 204 casos, 23 marcas)","mediana tasador frente a mercado −7,8 % (anuncios −7,1 %, medias −14,7 %) → MARKET 1,08→1,09",herramientas/precios/historial.csv
+2026-12-03,"comprobaciones propias (historial.csv, 27/11–03/12/2026, 83 casos, 18 marcas, ya con MARKET 1,09)","mediana tasador frente a mercado +2,2 %; sin informe nuevo de precios de noviembre → MARKET se mantiene en 1,09",herramientas/precios/historial.csv
