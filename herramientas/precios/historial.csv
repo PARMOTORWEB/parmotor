@@ -317,3 +317,101 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-03,Toyota,Aygo,Aygo X,,2023,,,,autouncle.es/…/Toyota/Aygo X/y-2023 (error de acceso),,,sin datos
 2026-12-03,Volvo,XC90,XC90 II,,2019,,,,autouncle.es/…/Volvo/XC90/y-2019 (error de acceso),,,sin datos
 2026-12-03,Volkswagen,ID.3,ID.3,,2021,,,,flexicar.es/volkswagen/id3/segunda-mano/ (0 anuncios),,,sin datos
+2026-12-04,Seat,León,León III,FR 1.5 TSI 150 CV,2019,21029,18990,1,anuncio ocasionplus.com/coches-segunda-mano/seat/leon (precio alto de la ficha),17465,-8.0,sin cambios
+2026-12-04,Seat,León,León III,1.6 TDI 115 CV,2017,93117,14890,1,anuncio ocasionplus.com/coches-segunda-mano/seat/leon (precio alto de la ficha),13819,-7.2,sin cambios
+2026-12-04,Seat,León,León III,1.6 TDI 105 CV,2013,59017,10450,1,anuncio ocasionplus.com/coches-segunda-mano/seat/leon (precio alto de la ficha),10731,2.7,sin cambios
+2026-12-04,Seat,León,León IV,1.5 TSI 150 CV,2023,29182,21900,1,anuncio ocasionplus.com/coches-segunda-mano/seat/leon (precio alto de la ficha),22928,4.7,sin cambios
+2026-12-04,Seat,León,León IV,1.5 eTSI 150 CV,2024,8393,21990,1,anuncio ocasionplus.com/coches-segunda-mano/seat/leon (precio alto de la ficha),25609,16.5,sin cambios
+2026-12-04,Seat,León,León IV,1.5 eTSI 150 CV,2021,90302,18800,1,anuncio ocasionplus.com/coches-segunda-mano/seat/leon (precio alto de la ficha),17735,-5.7,sin cambios
+2026-12-04,Seat,León,León IV,1.5 TSI 130 CV,2023,93082,18590,1,anuncio ocasionplus.com/coches-segunda-mano/seat/leon (precio alto de la ficha),15223,-18.1,sin cambios
+2026-12-04,Skoda,Octavia,Octavia III,1.0 TSI 115 CV,2019,78013,13490,1,anuncio flexicar.es/skoda/octavia/segunda-mano/ (precio alto de la ficha),14278,5.8,sin cambios
+2026-12-04,Skoda,Octavia,Octavia III,RS 2.0 TSI 245 CV,2020,85150,28390,1,anuncio flexicar.es/skoda/octavia/segunda-mano/ (precio alto de la ficha),21948,-22.7,sin cambios
+2026-12-04,Skoda,Octavia,Octavia IV,2.0 TDI 116 CV,2024,70000,22990,1,anuncio flexicar.es/skoda/octavia/segunda-mano/ (precio alto de la ficha),22141,-3.7,sin cambios
+2026-12-04,Skoda,Octavia,Octavia IV,1.0 eTSI 110 CV,2024,27318,22490,1,anuncio flexicar.es/skoda/octavia/segunda-mano/ (precio alto de la ficha),23296,3.6,sin cambios
+2026-12-04,Skoda,Octavia,Octavia IV,2.0 TDI 150 CV,2023,88762,20990,1,anuncio flexicar.es/skoda/octavia/segunda-mano/ (precio alto de la ficha),20771,-1.0,sin cambios
+2026-12-04,Skoda,Octavia,Octavia IV,1.5 eTSI 150 CV,2024,67932,23590,1,anuncio flexicar.es/skoda/octavia/segunda-mano/ (precio alto de la ficha),22895,-2.9,sin cambios
+2026-12-04,Skoda,Octavia,Octavia IV,2.0 TDI 150 CV,2024,92250,26390,1,anuncio flexicar.es/skoda/octavia/segunda-mano/ (precio alto de la ficha),19760,-25.1,sin cambios
+2026-12-04,Hyundai,Tucson,Tucson NX4,PHEV (enchufable) 265 CV,2021,98778,23390,1,anuncio coches.net/hyundai/tucson/segunda-mano/ (precio al contado),21944,-6.2,sin cambios
+2026-12-04,Hyundai,Tucson,Tucson NX4,PHEV (enchufable) 265 CV,2023,81934,25500,1,anuncio coches.net/hyundai/tucson/segunda-mano/ (precio al contado),26070,2.2,sin cambios
+2026-12-04,Hyundai,Tucson,Tucson NX4,1.6 T-GDi 150 CV,2024,35782,20990,1,anuncio coches.net/hyundai/tucson/segunda-mano/ (precio al contado),25479,21.4,sin cambios
+2026-12-04,Hyundai,Tucson,Tucson NX4,HEV 230 CV,2022,39000,26900,1,anuncio coches.net/hyundai/tucson/segunda-mano/ (precio al contado),30014,11.6,sin cambios
+2026-12-04,Hyundai,Tucson,Tucson NX4,HEV 230 CV,2022,70000,25900,1,anuncio coches.net/hyundai/tucson/segunda-mano/ (precio al contado),27429,5.9,sin cambios
+2026-12-04,Hyundai,Tucson,Tucson NX4,1.6 T-GDi 150 CV,2022,74666,22990,1,anuncio coches.net/hyundai/tucson/segunda-mano/ (precio al contado),21163,-7.9,sin cambios
+2026-12-04,Volkswagen,Golf,Golf VIII,1.5 TSI 130 CV,2023,42039,23450,1,anuncio ocasionplus.com/coches-segunda-mano/volkswagen/golf (precio alto de la ficha),23348,-0.4,sin cambios
+2026-12-04,Volkswagen,Golf,Golf VIII,2.0 TDI 115 CV,2024,52123,23290,1,anuncio ocasionplus.com/coches-segunda-mano/volkswagen/golf (precio alto de la ficha),24705,6.1,sin cambios
+2026-12-04,Volkswagen,Golf,Golf VIII,1.5 eTSI 150 CV,2022,75602,23900,1,anuncio ocasionplus.com/coches-segunda-mano/volkswagen/golf (precio alto de la ficha),22550,-5.6,sin cambios
+2026-12-04,Volkswagen,Golf,Golf VIII,2.0 TDI 115 CV,2022,73569,18900,1,anuncio ocasionplus.com/coches-segunda-mano/volkswagen/golf (precio alto de la ficha),22951,21.4,sin cambios
+2026-12-04,Volkswagen,Golf,Golf VII.5 (restyling),1.0 TSI 110 CV,2018,98339,12990,1,anuncio ocasionplus.com/coches-segunda-mano/volkswagen/golf (precio alto de la ficha),12707,-2.2,sin cambios
+2026-12-04,Volkswagen,Golf,Golf VII.5 (restyling),1.5 TSI 150 CV,2020,95810,18590,1,anuncio ocasionplus.com/coches-segunda-mano/volkswagen/golf (precio alto de la ficha),16561,-10.9,sin cambios
+2026-12-04,Volkswagen,Golf,Golf VII.5 (restyling),1.6 TDI 115 CV,2020,46801,16850,1,anuncio ocasionplus.com/coches-segunda-mano/volkswagen/golf (precio alto de la ficha),19086,13.3,sin cambios
+2026-12-04,Renault,Clio,Clio V,1.5 Blue dCi 100 CV,2025,36933,15950,1,anuncio ocasionplus.com/coches-segunda-mano/renault/clio (precio alto de la ficha),15372,-3.6,sin cambios
+2026-12-04,Renault,Clio,Clio V,1.5 Blue dCi 100 CV,2025,34367,16250,1,anuncio ocasionplus.com/coches-segunda-mano/renault/clio (precio alto de la ficha),15494,-4.7,sin cambios
+2026-12-04,Renault,Clio,Clio V,1.5 Blue dCi 100 CV,2025,31052,16150,1,anuncio ocasionplus.com/coches-segunda-mano/renault/clio (precio alto de la ficha),15651,-3.1,sin cambios
+2026-12-04,Renault,Clio,Clio V,1.0 TCe GLP 100 CV,2020,62558,13990,1,anuncio ocasionplus.com/coches-segunda-mano/renault/clio (precio alto de la ficha),11631,-16.9,sin cambios
+2026-12-04,Renault,Clio,Clio IV,0.9 TCe 90 CV,2017,51383,9490,1,anuncio ocasionplus.com/coches-segunda-mano/renault/clio (precio alto de la ficha),8132,-14.3,sin cambios
+2026-12-04,Peugeot,307 y 308,308 II,1.2 PureTech 110 CV,2019,38980,10990,1,anuncio ocasionplus.com/coches-segunda-mano/barcelona/peugeot/308 (precio alto de la ficha),12814,16.6,sin cambios
+2026-12-04,Peugeot,307 y 308,308 II,1.2 PureTech 110 CV,2019,78131,9850,1,anuncio ocasionplus.com/coches-segunda-mano/barcelona/peugeot/308 (precio alto de la ficha),11866,20.5,sin cambios
+2026-12-04,Peugeot,307 y 308,308 II,1.2 PureTech 130 CV,2018,50836,12290,1,anuncio ocasionplus.com/coches-segunda-mano/barcelona/peugeot/308 (precio alto de la ficha),13086,6.5,sin cambios
+2026-12-04,Peugeot,307 y 308,308 II,1.6 BlueHDi 120 CV,2015,98275,8990,1,anuncio ocasionplus.com/coches-segunda-mano/barcelona/peugeot/308 (precio alto de la ficha),10617,18.1,sin cambios
+2026-12-04,Peugeot,307 y 308,308 II,1.2 PureTech 130 CV,2015,89870,9990,1,anuncio ocasionplus.com/coches-segunda-mano/barcelona/peugeot/308 (precio alto de la ficha),10470,4.8,sin cambios
+2026-12-04,Peugeot,307 y 308,308 II,1.2 PureTech 130 CV,2015,79911,13200,1,anuncio ocasionplus.com/coches-segunda-mano/barcelona/peugeot/308 (precio alto de la ficha),10470,-20.7,sin cambios
+2026-12-04,Peugeot,307 y 308,308 II,1.2 PureTech 130 CV,2017,12067,12700,1,anuncio ocasionplus.com/coches-segunda-mano/peugeot-308-12-puretech-ss-active-con-12067km-2017-pdw4rqaf (precio alto de la ficha),12148,-4.3,sin cambios
+2026-12-04,BMW,X1,X1 F48,sDrive18d 150 CV,2019,81789,19790,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),22373,13.1,"k de la versión → 1,2 (ahora -0,1 %)"
+2026-12-04,BMW,X1,X1 F48,sDrive18d 150 CV,2021,72835,21480,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),24665,14.8,"k de la versión → 1,2 (ahora 4,4 %)"
+2026-12-04,BMW,X1,X1 F48,sDrive20i 192 CV,2019,90760,21980,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),21219,-3.5,sin cambios
+2026-12-04,BMW,X1,X1 F48,xDrive25d 231 CV,2017,34645,23900,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),25174,5.3,sin cambios
+2026-12-04,BMW,X1,X1 F48,sDrive18d 150 CV,2022,26703,25890,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),27962,8.0,"k de la versión → 1,2 (ahora -0,4 %)"
+2026-12-04,BMW,X1,X1 U11,sDrive18d 150 CV,2023,92007,32560,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),26840,-17.6,sin cambios
+2026-12-04,BMW,X1,X1 U11,sDrive18d 150 CV,2023,34902,33900,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),35142,3.7,sin cambios
+2026-12-04,BMW,X1,X1 U11,xDrive30e (enchufable) 326 CV,2025,19068,48790,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),44066,-9.7,sin cambios
+2026-12-04,BMW,X1,X1 E84,sDrive18d 143 CV,2014,85080,14890,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),14142,-5.0,sin cambios
+2026-12-04,BMW,X1,X1 E84,sDrive18d 143 CV,2015,94147,13400,1,anuncio ocasionplus.com/coches-segunda-mano/bmw/x1 (precio alto de la ficha),15234,13.7,sin cambios
+2026-12-04,Audi,A3,A3 8Y,35 TFSI 150 CV,2021,81735,25990,1,anuncio flexicar.es/audi/a3/segunda-mano/ (precio alto de la ficha),20914,-19.5,sin cambios
+2026-12-04,Audi,A3,A3 8Y,30 TFSI 110 CV,2022,43000,21890,1,anuncio flexicar.es/audi/a3/segunda-mano/ (precio alto de la ficha),22919,4.7,sin cambios
+2026-12-04,Audi,A3,A3 8Y,35 TDI 150 CV,2023,91762,24390,1,anuncio flexicar.es/audi/a3/segunda-mano/ (precio alto de la ficha),21878,-10.3,sin cambios
+2026-12-04,Audi,A3,A3 8Y,40 TFSIe (enchufable) 204 CV,2024,20900,25390,1,anuncio flexicar.es/audi/a3/segunda-mano/ (precio alto de la ficha),32456,27.8,sin cambios
+2026-12-04,Toyota,C-HR,C-HR II,1.8 Hybrid 140 CV,2024,13403,31750,1,anuncio coches.net/toyota/chr/segunda-mano/2024/ (precio al contado),30102,-5.2,sin cambios
+2026-12-04,Toyota,C-HR,C-HR II,1.8 Hybrid 140 CV,2024,32301,28990,1,anuncio coches.net/toyota/chr/segunda-mano/2024/ (precio al contado),28502,-1.7,sin cambios
+2026-12-04,Toyota,C-HR,C-HR II,1.8 Hybrid 140 CV,2024,61406,25490,1,anuncio coches.net/toyota/chr/segunda-mano/2024/ (precio al contado),26038,2.1,sin cambios
+2026-12-04,Toyota,C-HR,C-HR II,2.0 Hybrid 197 CV,2024,16000,30850,1,anuncio coches.net/toyota/chr/segunda-mano/2024/ (precio al contado),34702,12.5,sin cambios
+2026-12-04,Kia,Niro,Niro II,PHEV (enchufable) 183 CV,2023,37765,22700,1,anuncio coches.net/kia/niro/segunda-mano/2023/ (precio al contado),27243,20.0,"k de la versión → 1,15 (ahora 12,2 %)"
+2026-12-04,Kia,Niro,Niro II,PHEV (enchufable) 183 CV,2023,35000,22900,1,anuncio coches.net/kia/niro/segunda-mano/2023/ (precio al contado),27461,19.9,"k de la versión → 1,15 (ahora 12,1 %)"
+2026-12-04,Kia,Niro,Niro II,PHEV (enchufable) 183 CV,2023,27491,26990,1,anuncio coches.net/kia/niro/segunda-mano/2023/ (precio al contado),28052,3.9,"k de la versión → 1,15 (ahora -2,8 %)"
+2026-12-04,Kia,Niro,Niro II,PHEV (enchufable) 183 CV,2023,4546,26990,1,anuncio coches.net/kia/niro/segunda-mano/2023/ (precio al contado),29858,10.6,"k de la versión → 1,15 (ahora 3,4 %)"
+2026-12-04,Kia,Niro,Niro II,HEV 141 CV,2023,60000,23990,1,anuncio coches.net/kia/niro/segunda-mano/2023/ (precio al contado),23481,-2.1,sin cambios
+2026-12-04,MG,MG4,MG4,Standard 170 CV,2023,56065,19290,1,anuncio coches.net/mg/mg4/electrico/segunda-mano/ (precio al contado),17593,-8.8,sin cambios
+2026-12-04,MG,MG4,MG4,Comfort 204 CV,2024,9566,22999,1,anuncio coches.net/mg/mg4/electrico/segunda-mano/ (precio al contado),23877,3.8,sin cambios
+2026-12-04,MG,MG4,MG4,Comfort 204 CV,2023,19775,22950,1,anuncio coches.net/mg/mg4/electrico/segunda-mano/ (precio al contado),22146,-3.5,sin cambios
+2026-12-04,MG,MG4,MG4,Standard 170 CV,2024,38000,20975,1,anuncio coches.net/mg/mg4/electrico/segunda-mano/ (precio al contado),19401,-7.5,sin cambios
+2026-12-04,MG,MG4,MG4,Comfort 204 CV,2023,29417,26790,1,anuncio coches.net/mg/mg4/electrico/segunda-mano/ (precio al contado),21560,-19.5,sin cambios
+2026-12-04,Renault,Captur,Captur II,1.0 TCe 90 CV,2020,58090,13990,1,anuncio flexicar.es/renault/captur/segunda-mano/ (precio alto de la ficha),14527,3.8,sin cambios
+2026-12-04,Renault,Captur,Captur II,1.0 TCe 90 CV,2024,51875,17390,1,anuncio flexicar.es/renault/captur/segunda-mano/ (precio alto de la ficha),15801,-9.1,sin cambios
+2026-12-04,Renault,Captur,Captur II,E-Tech Hybrid 145 CV,2023,14666,22490,1,anuncio flexicar.es/renault/captur/segunda-mano/ (precio alto de la ficha),23198,3.1,sin cambios
+2026-12-04,Renault,Captur,Captur II,1.3 TCe 140 CV,2021,78975,17490,1,anuncio flexicar.es/renault/captur/segunda-mano/ (precio alto de la ficha),15849,-9.4,sin cambios
+2026-12-04,Renault,Captur,Captur II,1.0 TCe 90 CV,2025,25040,24490,1,anuncio flexicar.es/renault/captur/segunda-mano/ (precio alto de la ficha),17407,-28.9,sin cambios
+2026-12-04,Renault,Captur,Captur II,1.0 TCe GLP 100 CV,2023,56129,14990,1,anuncio flexicar.es/renault/captur/segunda-mano/ (precio alto de la ficha),16171,7.9,sin cambios
+2026-12-04,Renault,Captur,Captur II,1.0 TCe 90 CV,2024,41893,16790,1,anuncio flexicar.es/renault/captur/segunda-mano/ (precio alto de la ficha),16298,-2.9,sin cambios
+2026-12-04,Renault,Captur,Captur I,0.9 TCe 90 CV,2018,95865,10490,1,anuncio flexicar.es/renault/captur/segunda-mano/ (precio alto de la ficha),9075,-13.5,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2018,65009,9790,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland-x (precio alto de la ficha),14202,45.1,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.5 Diesel 130 CV,2018,66100,12790,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland-x (precio alto de la ficha),15429,20.6,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2018,83751,11290,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland-x (precio alto de la ficha),13222,17.1,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.5 Diesel 130 CV,2020,75384,18000,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland-x (precio alto de la ficha),17834,-0.9,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2019,46717,14190,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland-x (precio alto de la ficha),15371,8.3,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2021,92508,13090,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland-x (precio alto de la ficha),13688,4.6,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2020,92684,13550,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland-x (precio alto de la ficha),13280,-2.0,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.5 Diesel 130 CV,2020,84946,14200,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland-x (precio alto de la ficha),16782,18.2,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2021,99652,12490,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland-x (precio alto de la ficha),12905,3.3,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2024,33351,18950,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland (precio alto de la ficha),19980,5.4,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2024,19471,19200,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland (precio alto de la ficha),20807,8.4,sin cambios
+2026-12-04,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2024,27149,18990,1,anuncio ocasionplus.com/coches-segunda-mano/opel/grandland (precio alto de la ficha),20349,7.2,sin cambios
+2026-12-04,Dacia,Spring,Spring,Electric 45 45 CV,2021,33218,10990,1,anuncio coches.net/dacia/spring/electrico/segunda-mano/ (precio al contado),11551,5.1,sin cambios
+2026-12-04,Dacia,Spring,Spring,Electric 65 65 CV,2025,2272,17400,1,anuncio coches.net/dacia/spring/electrico/segunda-mano/ (precio al contado),15794,-9.2,sin cambios
+2026-12-04,Dacia,Spring,Spring,Electric 45 45 CV,2022,91255,9990,1,anuncio coches.net/dacia/spring/electrico/segunda-mano/ (precio al contado),9173,-8.2,sin cambios
+2026-12-04,Dacia,Spring,Spring,Electric 45 45 CV,2022,47052,10490,1,anuncio coches.net/dacia/spring/electrico/segunda-mano/ (precio al contado),11555,10.2,sin cambios
+2026-12-04,Dacia,Spring,Spring,Electric 65 65 CV,2024,64500,13980,1,anuncio coches.net/dacia/spring/electrico/segunda-mano/ (precio al contado),12634,-9.6,sin cambios
+2026-12-04,Dacia,Spring,Spring,Electric 65 65 CV,2023,37500,13500,1,anuncio coches.net/dacia/spring/electrico/segunda-mano/ (precio al contado),13284,-1.6,sin cambios
+2026-12-04,Dacia,Spring,Spring,Electric 45 45 CV,2022,79258,11375,1,anuncio coches.net/dacia/spring/electrico/segunda-mano/ (precio al contado),10092,-11.3,sin cambios
+2026-12-04,Mercedes-Benz,GLC,GLC X254,,2023,,,,flexicar.es/mercedes-benz/clase-glc/segunda-mano/ (los 12 anuncios visibles pasan de 100.000 km),,,sin datos
+2026-12-04,Hyundai,Tucson,Tucson TL,,2019,,,,coches.net/hyundai/tucson/segunda-mano/ (ningún TL ≤100.000 km en la primera página),,,sin datos
+2026-12-04,Seat,León,León III,1.5 TSI 130 CV,2019,99064,12890,1,anuncio ocasionplus.com/coches-segunda-mano/seat/leon,,,sin datos (la versión 1.5 TSI 130 CV de 2018-2020 no está en la base)
+2026-12-04,BMW,X1,X1,,,,,,autouncle.es (error de acceso; AutoUncle sigue sin poder leerse),,,sin datos

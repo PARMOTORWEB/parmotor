@@ -25,6 +25,8 @@ Formato: una línea por caso comprobado. Los «Pendientes» se vuelven a comprob
 - Porsche 911 992 Carrera S 2020: +4/+14 % (4 anuncios). BMW 530e G30 2019: +29 % (1 anuncio). Mercedes E W213 2019: −18 % (solo un Cabrio y un E 53 Coupé). Repetir.
 - Volvo XC60 II: faltan en la base los D3 150 y T4 190 (los más anunciados de 2019). Audi A4 B9 y Q5 FY 2019: ningún anuncio ≤100.000 km; probar con 2021–2022.
 
+- 04/12/2026: BMW X1 F48 sDrive18d k 1,05→1,2 (3 anuncios 2019-2022 a +8/+15 %; ahora −0/+4 %); Kia Niro II PHEV k 1→1,15 (4 anuncios +4/+20 %; ahora −3/+12 %, repetir y quizá subir algo más). Pendientes: Peugeot 308 II PureTech 110 2019 +17/+21 % (2 anuncios); Opel Grandland X 2018 +17/+45 % pero 2020-2024 −2/+8 % (efecto edad, no se toca); falta en la base el León III 1.5 TSI 130 CV (2018-2020, muy anunciado). AutoUncle sigue dando error de acceso; ocasionplus, flexicar y coches.net sí se leen si la URL sale antes en una búsqueda.
+
 ## Historial
 - 19/11/2026 · Opel Corsa, Kia Sportage, Audi A3, Skoda Octavia, Mazda MX-5, Tesla Model 3 · sin cambios.
 - 20/11/2026 · VW T-Roc 2024 (coches.net, 194 anuncios, media 24.613 €, 53.354 km): −10 % (1.5 TSI) a +4 % (2.0 TDI) · sin cambios.
