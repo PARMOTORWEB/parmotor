@@ -415,3 +415,125 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-04,Hyundai,Tucson,Tucson TL,,2019,,,,coches.net/hyundai/tucson/segunda-mano/ (ningún TL ≤100.000 km en la primera página),,,sin datos
 2026-12-04,Seat,León,León III,1.5 TSI 130 CV,2019,99064,12890,1,anuncio ocasionplus.com/coches-segunda-mano/seat/leon,,,sin datos (la versión 1.5 TSI 130 CV de 2018-2020 no está en la base)
 2026-12-04,BMW,X1,X1,,,,,,autouncle.es (error de acceso; AutoUncle sigue sin poder leerse),,,sin datos
+2026-12-05,Kia,Picanto,Picanto III,1.0 67 CV,2021,34000,10990,1,anuncio coches.net/kia/picanto/segunda-mano/2021/,9423,-14.3,"k versión modelo(0,95)→0,8 (tras ajuste -5,7 %)"
+2026-12-05,Kia,Picanto,Picanto III,1.0 67 CV,2021,43959,11490,1,anuncio coches.net/kia/picanto/segunda-mano/2021/,9176,-20.1,"k versión modelo(0,95)→0,8 (tras ajuste -12,1 %)"
+2026-12-05,Kia,Picanto,Picanto III,1.0 67 CV,2021,19144,11100,1,anuncio coches.net/kia/picanto/segunda-mano/2021/,9506,-14.4,"k versión modelo(0,95)→0,8 (tras ajuste -5,8 %)"
+2026-12-05,Kia,Picanto,Picanto III,1.0 67 CV,2021,42375,10490,1,anuncio coches.net/kia/picanto/segunda-mano/2021/,9215,-12.2,"k versión modelo(0,95)→0,8 (tras ajuste -3,4 %)"
+2026-12-05,Kia,Picanto,Picanto III,1.0 67 CV,2021,30814,10490,1,anuncio coches.net/kia/picanto/segunda-mano/2021/,9502,-9.4,"k versión modelo(0,95)→0,8 (tras ajuste -0,4 %)"
+2026-12-05,Kia,Picanto,Picanto III,1.0 67 CV,2021,48000,9250,1,anuncio coches.net/kia/picanto/segunda-mano/2021/,9075,-1.9,"k versión modelo(0,95)→0,8 (tras ajuste +7,9 %)"
+2026-12-05,Kia,Picanto,Picanto III,1.0 67 CV,2021,61000,10980,1,anuncio coches.net/kia/picanto/segunda-mano/2021/,8753,-20.3,"k versión modelo(0,95)→0,8 (tras ajuste -12,3 %)"
+2026-12-05,Kia,Picanto,Picanto III,1.0 67 CV,2021,52289,10764,varios,media FAQ coches.net/kia/picanto/segunda-mano/2021/,8969,-16.7,"k versión modelo(0,95)→0,8 (tras ajuste -8,3 %)"
+2026-12-05,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2021,68195,15490,1,anuncio coches.net/nissan/juke/segunda-mano/2021/,14081,-9.1,sin cambios
+2026-12-05,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2021,59754,14490,1,anuncio coches.net/nissan/juke/segunda-mano/2021/,14425,-0.4,sin cambios
+2026-12-05,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2021,90000,15995,1,anuncio coches.net/nissan/juke/segunda-mano/2021/,12107,-24.3,sin cambios
+2026-12-05,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2021,58596,15500,1,anuncio coches.net/nissan/juke/segunda-mano/2021/,14472,-6.6,sin cambios
+2026-12-05,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2021,47619,18400,1,anuncio coches.net/nissan/juke/segunda-mano/2021/,14919,-18.9,sin cambios
+2026-12-05,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2021,52262,14990,1,anuncio coches.net/nissan/juke/segunda-mano/2021/,14730,-1.7,sin cambios
+2026-12-05,Skoda,Scala,Scala,1.5 TSI 150 CV,2021,47440,19990,1,anuncio coches.net/skoda/scala/segunda-mano/2021/,18844,-5.7,sin cambios
+2026-12-05,Skoda,Scala,Scala,1.5 TSI 150 CV,2021,62383,19990,1,anuncio coches.net/skoda/scala/segunda-mano/2021/,18076,-9.6,sin cambios
+2026-12-05,Skoda,Scala,Scala,1.0 TSI 110 CV,2021,98000,12490,1,anuncio coches.net/skoda/scala/segunda-mano/2021/,11834,-5.3,sin cambios
+2026-12-05,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2023,15705,31990,1,anuncio coches.net/toyota/corolla_cross/segunda-mano/2023/,29773,-6.9,"k modelo 0,9→0,75 (tras ajuste -0,5 %)"
+2026-12-05,Toyota,Corolla Cross,Corolla Cross,2.0 Hybrid 197 CV,2023,85500,27505,1,anuncio coches.net/toyota/corolla_cross/segunda-mano/2023/,24565,-10.7,"k modelo 0,9→0,75 (tras ajuste -4,5 %)"
+2026-12-05,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2023,46000,33900,1,anuncio coches.net/toyota/corolla_cross/segunda-mano/2023/,27324,-19.4,"k modelo 0,9→0,75 (tras ajuste -13,8 %)"
+2026-12-05,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2023,69632,30990,1,anuncio coches.net/toyota/corolla_cross/segunda-mano/2023/,25413,-18.0,"k modelo 0,9→0,75 (tras ajuste -12,3 %)"
+2026-12-05,Volkswagen,ID.3,ID.3,Pure 150 CV,2021,68750,17990,1,anuncio coches.net/volkswagen/id3/segunda-mano/2021/,19379,7.7,sin cambios
+2026-12-05,Volkswagen,ID.3,ID.3,Pro 204 CV,2021,60000,18995,1,anuncio coches.net/volkswagen/id3/segunda-mano/2021/,24085,26.8,"k versión 1,0 (1,15×0,87)→1,15 (tras ajuste +15,3 %)"
+2026-12-05,Volkswagen,ID.3,ID.3,Pro 204 CV,2021,54000,19990,1,anuncio coches.net/volkswagen/id3/segunda-mano/2021/,24493,22.5,"k versión 1,0 (1,15×0,87)→1,15 (tras ajuste +11,4 %)"
+2026-12-05,Volkswagen,ID.3,ID.3,Pro 204 CV,2021,100000,18890,1,anuncio coches.net/volkswagen/id3/segunda-mano/2021/,18641,-1.3,"k versión 1,0 (1,15×0,87)→1,15 (tras ajuste -10,3 %)"
+2026-12-05,Volkswagen,ID.3,ID.3,Pure 150 CV,2021,54000,20890,1,anuncio coches.net/volkswagen/id3/segunda-mano/2021/,20207,-3.3,sin cambios
+2026-12-05,Volkswagen,ID.4,ID.4,GTX 299 CV,2022,53171,33900,1,anuncio coches.net/volkswagen/id4/segunda-mano/2022/,35317,4.2,sin cambios
+2026-12-05,Volkswagen,ID.4,ID.4,GTX 299 CV,2022,65000,27900,1,anuncio coches.net/volkswagen/id4/segunda-mano/2022/,34109,22.3,sin cambios
+2026-12-05,Volkswagen,ID.4,ID.4,Pro 204 CV,2022,48000,30500,1,anuncio coches.net/volkswagen/id4/segunda-mano/2022/,30724,0.7,sin cambios
+2026-12-05,Volkswagen,ID.4,ID.4,Pro 204 CV,2022,75331,24890,1,anuncio coches.net/volkswagen/id4/segunda-mano/2022/,27709,11.3,sin cambios
+2026-12-05,Volkswagen,ID.4,ID.4,Pro 204 CV,2022,11900,28900,1,anuncio coches.net/volkswagen/id4/segunda-mano/2022/,33558,16.1,sin cambios
+2026-12-05,Volkswagen,ID.4,ID.4,Pro 204 CV,2022,83508,25980,1,anuncio coches.net/volkswagen/id4/segunda-mano/2022/,26039,0.2,sin cambios
+2026-12-05,Hyundai,Bayon,Bayon,1.2 84 CV,2022,43000,13800,1,anuncio coches.net/hyundai/bayon/segunda-mano/2022/,13344,-3.3,sin cambios
+2026-12-05,Hyundai,Bayon,Bayon,1.2 84 CV,2022,83347,13490,1,anuncio coches.net/hyundai/bayon/segunda-mano/2022/,11164,-17.2,sin cambios
+2026-12-05,Hyundai,Bayon,Bayon,1.2 84 CV,2022,32600,13500,1,anuncio coches.net/hyundai/bayon/segunda-mano/2022/,13734,1.7,sin cambios
+2026-12-05,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2022,15000,15900,1,anuncio coches.net/hyundai/bayon/segunda-mano/2022/,15638,-1.6,sin cambios
+2026-12-05,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2022,35000,14990,1,anuncio coches.net/hyundai/bayon/segunda-mano/2022/,14848,-0.9,sin cambios
+2026-12-05,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2022,58444,15490,1,anuncio coches.net/hyundai/bayon/segunda-mano/2022/,13891,-10.3,sin cambios
+2026-12-05,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2022,28568,16900,1,anuncio coches.net/hyundai/bayon/segunda-mano/2022/,15110,-10.6,sin cambios
+2026-12-05,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2022,47000,16900,1,anuncio coches.net/hyundai/bayon/segunda-mano/2022/,14358,-15.0,sin cambios
+2026-12-05,Mercedes-Benz,Clase C,Clase C W206,C 200 d 163 CV,2022,88866,27900,1,anuncio coches.net/mercedes-benz/clase_c/segunda-mano/2022/,29841,7.0,sin cambios
+2026-12-05,Mercedes-Benz,Clase C,Clase C W206,C 200 d 163 CV,2022,72512,33300,1,anuncio coches.net/mercedes-benz/clase_c/segunda-mano/2022/,33552,0.8,sin cambios
+2026-12-05,Mercedes-Benz,Clase C,Clase C W206,C 200 204 CV,2022,57000,34000,1,anuncio coches.net/mercedes-benz/clase_c/segunda-mano/2022/,35716,5.0,sin cambios
+2026-12-05,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2022,69853,39490,1,anuncio coches.net/mercedes-benz/clase_c/segunda-mano/2022/,36981,-6.4,sin cambios
+2026-12-05,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2022,89999,34799,1,anuncio coches.net/mercedes-benz/clase_c/segunda-mano/2022/,32049,-7.9,sin cambios
+2026-12-05,Mercedes-Benz,CLA,CLA C118,CLA 250 e (enchufable) 218 CV,2020,84000,32900,1,anuncio coches.net/mercedes-benz/cla/segunda-mano/2020/,24320,-26.1,"k generación C118 1,05→0,9 (tras ajuste -17,5 %)"
+2026-12-05,Mercedes-Benz,CLA,CLA C118,CLA 200 163 CV,2020,47754,27000,1,anuncio coches.net/mercedes-benz/cla/segunda-mano/2020/,26080,-3.4,"k generación C118 1,05→0,9 (tras ajuste +7,8 %)"
+2026-12-05,Mercedes-Benz,CLA,CLA C118,CLA 200 d 150 CV,2020,73000,31500,1,anuncio coches.net/mercedes-benz/cla/segunda-mano/2020/,26777,-15.0,"k generación C118 1,05→0,9 (tras ajuste -5,2 %)"
+2026-12-05,Mercedes-Benz,CLA,CLA C118,CLA 200 163 CV,2020,100000,29000,1,anuncio coches.net/mercedes-benz/cla/segunda-mano/2020/,19769,-31.8,"k generación C118 1,05→0,9 (tras ajuste -23,9 %)"
+2026-12-05,BMW,Serie 4,Serie 4 G22 y G26,420i 184 CV,2021,78000,35990,1,anuncio coches.net/bmw/serie_4/segunda-mano/2021/,31542,-12.4,sin cambios
+2026-12-05,BMW,Serie 4,Serie 4 G22 y G26,420i 184 CV,2021,42800,38500,1,anuncio coches.net/bmw/serie_4/segunda-mano/2021/,35989,-6.5,sin cambios
+2026-12-05,BMW,Serie 4,Serie 4 G22 y G26,420d 190 CV,2021,74800,36900,1,anuncio coches.net/bmw/serie_4/segunda-mano/2021/,35178,-4.7,sin cambios
+2026-12-05,BMW,X5,X5 G05,xDrive45e (enchufable) 394 CV,2020,73000,44950,1,anuncio coches.net/bmw/x5/segunda-mano/2020/,48772,8.5,sin cambios
+2026-12-05,BMW,X5,X5 G05,xDrive30d 286 CV,2020,88000,46000,1,anuncio coches.net/bmw/x5/segunda-mano/2020/,46436,0.9,sin cambios
+2026-12-05,Audi,Q2,Q2,1.6 TDI 116 CV,2020,56800,22900,1,anuncio coches.net/audi/q2/segunda-mano/2020/,19441,-15.1,"k modelo 1→0,88 (tras ajuste -7,3 %)"
+2026-12-05,Audi,Q2,Q2,1.6 TDI 116 CV,2020,67300,20800,1,anuncio coches.net/audi/q2/segunda-mano/2020/,19441,-6.5,"k modelo 1→0,88 (tras ajuste +2,0 %)"
+2026-12-05,Audi,Q2,Q2,1.6 TDI 116 CV,2020,82602,20790,1,anuncio coches.net/audi/q2/segunda-mano/2020/,18330,-11.8,"k modelo 1→0,88 (tras ajuste -3,8 %)"
+2026-12-05,Audi,Q2,Q2,1.0 TFSI 116 CV,2020,52000,19890,1,anuncio coches.net/audi/q2/segunda-mano/2020/,18301,-8.0,"k modelo 1→0,88 (tras ajuste +0,4 %)"
+2026-12-05,Audi,Q2,Q2,1.0 TFSI 116 CV,2020,62533,21490,1,anuncio coches.net/audi/q2/segunda-mano/2020/,17790,-17.2,"k modelo 1→0,88 (tras ajuste -9,6 %)"
+2026-12-05,Audi,A6,A6 C8,40 TDI 204 CV,2020,99190,31990,1,anuncio coches.net/audi/a6/segunda-mano/2020/,28815,-9.9,sin cambios
+2026-12-05,Audi,A6,A6 C8,35 TDI 163 CV,2020,90000,27850,1,anuncio coches.net/audi/a6/segunda-mano/2020/,29053,4.3,sin cambios
+2026-12-05,Audi,A6,A6 C8,RS6 4.0 TFSI 600 CV,2020,62000,94890,1,anuncio coches.net/audi/a6/segunda-mano/2020/,103210,8.8,sin cambios
+2026-12-05,Cupra,León,Cupra León,e-Hybrid (enchufable) 204 CV,2021,77790,22490,1,anuncio coches.net/cupra/leon/segunda-mano/2021/,24227,7.7,sin cambios
+2026-12-05,Cupra,León,Cupra León,VZ e-Hybrid (enchufable) 245 CV,2021,86990,24900,1,anuncio coches.net/cupra/leon/segunda-mano/2021/,25012,0.4,sin cambios
+2026-12-05,Cupra,León,Cupra León,VZ e-Hybrid (enchufable) 245 CV,2021,65890,25500,1,anuncio coches.net/cupra/leon/segunda-mano/2021/,28609,12.2,sin cambios
+2026-12-05,Cupra,León,Cupra León,VZ e-Hybrid (enchufable) 245 CV,2021,61300,26490,1,anuncio coches.net/cupra/leon/segunda-mano/2021/,28986,9.4,sin cambios
+2026-12-05,Cupra,León,Cupra León,VZ e-Hybrid (enchufable) 245 CV,2021,77000,25990,1,anuncio coches.net/cupra/leon/segunda-mano/2021/,26928,3.6,sin cambios
+2026-12-05,Cupra,León,Cupra León,VZ 2.0 TSI 245 CV,2021,56271,29900,1,anuncio coches.net/cupra/leon/segunda-mano/2021/,31110,4.0,sin cambios
+2026-12-05,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2020,68000,13500,1,anuncio coches.net/suzuki/swift/segunda-mano/2020/,11800,-12.6,"k versión 0,9→0,75 (tras ajuste -2,5 %)"
+2026-12-05,Suzuki,Swift,Swift (2017),Sport 1.4 Mild Hybrid 129 CV,2020,81210,17990,1,anuncio coches.net/suzuki/swift/segunda-mano/2020/,15442,-14.2,sin cambios
+2026-12-05,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2020,88239,17890,1,anuncio coches.net/suzuki/swift/segunda-mano/2020/,10344,-42.2,"k versión 0,9→0,75 (tras ajuste -35,5 %)"
+2026-12-05,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2020,91000,15290,1,anuncio coches.net/suzuki/swift/segunda-mano/2020/,10133,-33.7,"k versión 0,9→0,75 (tras ajuste -26,1 %)"
+2026-12-05,Honda,Civic,Civic X,1.6 i-DTEC 120 CV,2019,89017,19900,1,anuncio coches.net/honda/civic/segunda-mano/2019/,16129,-18.9,"k generación Civic X 0,95→0,8 (tras ajuste -8,3 %)"
+2026-12-05,Honda,Civic,Civic X,Type R 2.0 Turbo 320 CV,2019,69900,38900,1,anuncio coches.net/honda/civic/segunda-mano/2019/,37765,-2.9,sin cambios
+2026-12-05,Honda,Civic,Civic X,Type R 2.0 Turbo 320 CV,2019,77000,38990,1,anuncio coches.net/honda/civic/segunda-mano/2019/,36106,-7.4,sin cambios
+2026-12-05,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,86500,17000,1,anuncio coches.net/honda/civic/segunda-mano/2019/,13395,-21.2,"k generación Civic X 0,95→0,8 (tras ajuste -10,8 %)"
+2026-12-05,Honda,Civic,Civic X,1.5 VTEC Turbo Sport 182 CV,2019,61752,23000,1,anuncio coches.net/honda/civic/segunda-mano/2019/,18730,-18.6,"k generación Civic X 0,95→0,8 (tras ajuste -7,8 %)"
+2026-12-05,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,98294,16990,1,anuncio coches.net/honda/civic/segunda-mano/2019/,12296,-27.6,"k generación Civic X 0,95→0,8 (tras ajuste -18,1 %)"
+2026-12-05,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,60000,16490,1,anuncio coches.net/honda/civic/segunda-mano/2019/,15307,-7.2,"k generación Civic X 0,95→0,8 (tras ajuste +5,0 %)"
+2026-12-05,Citroën,C3 Aircross,C3 Aircross I,1.5 BlueHDi 110 CV,2019,93747,9999,1,anuncio coches.net/citroen/c3_aircross/segunda-mano/2019/,11813,18.1,"k generación I 1,05→1,12 (tras ajuste +11,5 %)"
+2026-12-05,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2019,77900,8490,1,anuncio coches.net/citroen/c3_aircross/segunda-mano/2019/,10993,29.5,"k generación I 1,05→1,12 (tras ajuste +22,2 %)"
+2026-12-05,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2019,70886,10990,1,anuncio coches.net/citroen/c3_aircross/segunda-mano/2019/,11499,4.6,"k generación I 1,05→1,12 (tras ajuste -1,2 %)"
+2026-12-05,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 130 CV,2019,70239,10990,1,anuncio coches.net/citroen/c3_aircross/segunda-mano/2019/,12794,16.4,"k generación I 1,05→1,12 (tras ajuste +9,9 %)"
+2026-12-05,MG,HS,HS I,1.5 T-GDI 162 CV,2022,95484,20490,1,anuncio coches.net/mg/hs/segunda-mano/2022/,13332,-34.9,sin cambios
+2026-12-05,Opel,Astra,Astra L,Hybrid (enchufable) 180 CV,2023,11729,23990,1,anuncio coches.net/opel/astra_phev/segunda-mano/2023/,27137,13.1,"k versión 1,05→1,2 (tras ajuste +5,8 %)"
+2026-12-05,Opel,Astra,Astra L,GSe Hybrid (enchufable) 225 CV,2023,30600,21950,1,anuncio coches.net/opel/astra_phev/segunda-mano/2023/,30055,36.9,"k versión 1,05→1,2 (tras ajuste +28,0 %)"
+2026-12-05,Opel,Astra,Astra L,Hybrid (enchufable) 180 CV,2023,44688,18990,1,anuncio coches.net/opel/astra_phev/segunda-mano/2023/,24734,30.2,"k versión 1,05→1,2 (tras ajuste +21,8 %)"
+2026-12-05,Opel,Astra,Astra L,Hybrid (enchufable) 180 CV,2023,26255,23900,1,anuncio coches.net/opel/astra_phev/segunda-mano/2023/,26078,9.1,"k versión 1,05→1,2 (tras ajuste +2,0 %)"
+2026-12-05,Opel,Astra,Astra L,Hybrid (enchufable) 180 CV,2023,93146,18990,1,anuncio coches.net/opel/astra_phev/segunda-mano/2023/,18951,-0.2,"k versión 1,05→1,2 (tras ajuste -6,7 %)"
+2026-12-05,Opel,Astra,Astra L,GSe Hybrid (enchufable) 225 CV,2023,64000,19990,1,anuncio coches.net/opel/astra_phev/segunda-mano/2023/,27214,36.1,"k versión 1,05→1,2 (tras ajuste +27,3 %)"
+2026-12-05,Skoda,Kodiaq,Kodiaq I,1.5 TSI 150 CV,2020,71000,19990,1,anuncio coches.net/skoda/kodiaq/segunda-mano/,24187,21.0,sin cambios
+2026-12-05,Skoda,Kodiaq,Kodiaq I,1.5 TSI 150 CV,2023,55435,26700,1,anuncio coches.net/skoda/kodiaq/segunda-mano/,26141,-2.1,sin cambios
+2026-12-05,Ford,Mustang Mach-E,Mustang Mach-E,RWD Extended Range 294 CV,2024,23778,38850,1,anuncio coches.net/ford/mustang_mache/electrico/segunda-mano/,39816,2.5,sin cambios
+2026-12-05,Ford,Mustang Mach-E,Mustang Mach-E,AWD Extended Range 351 CV,2024,30000,48900,1,anuncio coches.net/ford/mustang_mache/electrico/segunda-mano/,43817,-10.4,sin cambios
+2026-12-05,Ford,Mustang Mach-E,Mustang Mach-E,RWD 269 CV,2023,80000,28900,1,anuncio coches.net/ford/mustang_mache/electrico/segunda-mano/,26577,-8.0,sin cambios
+2026-12-05,Peugeot,307 y 308,308 III,1.5 BlueHDi 130 CV,2023,30815,23490,1,anuncio coches.net/peugeot/308/segunda-mano/,22613,-3.7,sin cambios
+2026-12-05,Opel,Crossland,Crossland X,1.2 Turbo 110 CV,2020,70000,9800,1,anuncio coches.net/opel/crossland_x/gasolina/segunda-mano/,12279,25.3,"k modelo 1,05→1,13 (tras ajuste +18,2 %)"
+2026-12-05,Opel,Crossland,Crossland X,1.2 Turbo 130 CV,2018,74320,9990,1,anuncio coches.net/opel/crossland_x/gasolina/segunda-mano/,12346,23.6,"k modelo 1,05→1,13 (tras ajuste +14,8 %)"
+2026-12-05,Opel,Crossland,Crossland X,1.2 Turbo 130 CV,2020,93245,10500,1,anuncio coches.net/opel/crossland_x/gasolina/segunda-mano/,11521,9.7,"k modelo 1,05→1,13 (tras ajuste +3,5 %)"
+2026-12-05,Opel,Crossland,Crossland X,1.2 Turbo 130 CV,2017,74000,8490,1,anuncio coches.net/opel/crossland_x/gasolina/segunda-mano/,11596,36.6,"k modelo 1,05→1,13 (tras ajuste +25,9 %)"
+2026-12-05,Renault,Austral,Austral,1.3 mHEV 160 CV,2022,51600,25490,1,anuncio coches.net/renault/austral/segunda-mano/automaticos/,23219,-8.9,sin cambios
+2026-12-05,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2023,24513,25990,1,anuncio coches.net/renault/austral/segunda-mano/automaticos/,32271,24.2,"k versión 1,05→1,2 (tras ajuste +16,1 %)"
+2026-12-05,Renault,Austral,Austral,1.3 mHEV 160 CV,2024,28837,23985,1,anuncio coches.net/renault/austral/segunda-mano/automaticos/,26380,10.0,sin cambios
+2026-12-05,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2025,19955,29900,1,anuncio coches.net/renault/austral/segunda-mano/automaticos/,34793,16.4,"k versión 1,05→1,2 (tras ajuste +11,9 %)"
+2026-12-05,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2025,9652,28600,1,anuncio coches.net/renault/austral/segunda-mano/automaticos/,35867,25.4,"k versión 1,05→1,2 (tras ajuste +20,6 %)"
+2026-12-05,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2020,78000,14450,1,anuncio coches.net/peugeot/508/segunda-mano/,21146,46.3,"k versión 1,15→1,22 (tras ajuste +39,1 %)"
+2026-12-05,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2020,65166,13900,1,anuncio coches.net/peugeot/508/segunda-mano/,21781,56.7,"k versión 1,15→1,22 (tras ajuste +48,9 %)"
+2026-12-05,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2024,87849,22450,1,anuncio coches.net/peugeot/508/segunda-mano/,21382,-4.8,"k versión 1,15→1,22 (tras ajuste -7,1 %)"
+2026-12-05,Jeep,Compass,Compass II,1.6 Multijet 120 CV,2022,45352,19990,1,anuncio coches.net/jeep/compass/diesel/segunda-mano/,22064,10.4,"k modelo 1,05→1,17 (tras ajuste +3,4 %)"
+2026-12-05,Jeep,Compass,Compass II,2.0 Multijet 4x4 170 CV,2019,59500,19800,1,anuncio coches.net/jeep/compass/diesel/segunda-mano/,22373,13.0,"k modelo 1,05→1,17 (tras ajuste +2,4 %)"
+2026-12-05,Jeep,Compass,Compass II,1.6 Multijet 120 CV,2021,67000,18250,1,anuncio coches.net/jeep/compass/diesel/segunda-mano/,20393,11.7,"k modelo 1,05→1,17 (tras ajuste +3,5 %)"
+2026-12-05,Jeep,Compass,Compass II,1.6 Multijet 120 CV,2023,22000,19985,1,anuncio coches.net/jeep/compass/diesel/segunda-mano/,23979,20.0,"k modelo 1,05→1,17 (tras ajuste +13,7 %)"
+2026-12-05,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2019,99401,9803,varios,media FAQ coches.net/citroen/c3_aircross/segunda-mano/2019/,9442,-3.7,"k generación I 1,05→1,12 (tras ajuste -9,1 %)"
+2026-12-05,Opel,Crossland,Crossland X,1.2 Turbo 110 CV,2019,89040,10321,varios,media FAQ coches.net/opel/crossland_x/gasolina/segunda-mano/,10465,1.4,"k modelo 1,05→1,13 (tras ajuste -5,1 %)"
+2026-12-05,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2020,64909,14751,varios,media FAQ coches.net/suzuki/swift/segunda-mano/2020/,11901,-19.3,"k versión 0,9→0,75 (tras ajuste -10,0 %)"
+2026-12-05,Opel,Astra,Astra L,Hybrid (enchufable) 180 CV,2023,39535,22130,varios,media FAQ coches.net/opel/astra_phev/segunda-mano/2023/,25110,13.5,"k versión 1,05→1,2 (tras ajuste +6,1 %)"
+2026-12-05,Volkswagen,ID.3,ID.3,Pro 204 CV,2021,80742,19213,varios,media FAQ coches.net/volkswagen/id3/segunda-mano/2021/,21699,12.9,"k versión 1,0 (1,15×0,87)→1,15 (tras ajuste +2,7 %)"
+2026-12-05,Volkswagen,ID.4,ID.4,Pro 204 CV,2022,80193,26319,varios,media FAQ coches.net/volkswagen/id4/segunda-mano/2022/,26716,1.5,sin cambios
+2026-12-05,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2023,43520,30847,varios,media FAQ coches.net/toyota/corolla_cross/segunda-mano/2023/,27524,-10.8,"k modelo 0,9→0,75 (tras ajuste -4,6 %)"
+2026-12-05,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2022,83994,35226,varios,media FAQ coches.net/mercedes-benz/clase_c/segunda-mano/2022/,33525,-4.8,sin cambios
+2026-12-05,MG,HS,HS I,,2022,,,,"solo 1 anuncio en coches.net/mg/hs/segunda-mano/2022/ (1.5 T-GDI 162 CV, 95.484 km, 20.490 €; tasador −35 %)",,,sin datos suficientes
+2026-12-05,Skoda,Kodiaq,Kodiaq I,,2020,,,,"2 anuncios contradictorios (2020 +21 %, 2023 −2 %)",,,sin datos suficientes
