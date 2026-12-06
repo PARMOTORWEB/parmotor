@@ -27,6 +27,8 @@ Formato: una línea por caso comprobado. Los «Pendientes» se vuelven a comprob
 
 - 04/12/2026: BMW X1 F48 sDrive18d k 1,05→1,2 (3 anuncios 2019-2022 a +8/+15 %; ahora −0/+4 %); Kia Niro II PHEV k 1→1,15 (4 anuncios +4/+20 %; ahora −3/+12 %, repetir y quizá subir algo más). Pendientes: Peugeot 308 II PureTech 110 2019 +17/+21 % (2 anuncios); Opel Grandland X 2018 +17/+45 % pero 2020-2024 −2/+8 % (efecto edad, no se toca); falta en la base el León III 1.5 TSI 130 CV (2018-2020, muy anunciado). AutoUncle sigue dando error de acceso; ocasionplus, flexicar y coches.net sí se leen si la URL sale antes en una búsqueda.
 
+- 06/12/2026: Kia Rio IV k 1→0,85 (media coches.net 2020 −23 % y 4 anuncios −16/−31 %; tras el ajuste −6/−22 %, repetir y seguir bajando k si se confirma); Nissan Micra V 1.0/0.9 IG-T k 1→0,85 (media 2020 −21 %; ahora −12 %); Audi Q4 e-tron k modelo 1,15→1 (media 2022 −10 % → −2 %); Discovery Sport k modelo 1,1→1,25 (3 anuncios 2019 +19/+58 %; sigue +5/+39 %, repetir). Pendientes sin tocar (≤2 datos): XC90 II B5/T8 +18/+25 %, Superb III 2.0 TDI 150 2019 +32 % (1 anuncio), Countryman F60 Cooper SE +12/+32 %, X2 sDrive16d 2023 +22 %, Clase B W247 B 200 −13 % (2), Corsa E 1.4 90 −11/−28 %, Kadjar −8/−18 %, Sandero II −14/−39 %. A5 F5, CX-3 y Berlingo III: solo copias de coches.net de más de 2 meses (sin datos).
+
 ## Historial
 - 19/11/2026 · Opel Corsa, Kia Sportage, Audi A3, Skoda Octavia, Mazda MX-5, Tesla Model 3 · sin cambios.
 - 20/11/2026 · VW T-Roc 2024 (coches.net, 194 anuncios, media 24.613 €, 53.354 km): −10 % (1.5 TSI) a +4 % (2.0 TDI) · sin cambios.
