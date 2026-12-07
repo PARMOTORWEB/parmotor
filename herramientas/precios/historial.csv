@@ -609,3 +609,144 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-06,Audi,A5,A5 F5 (Coupé y Sportback),,,,,,"coches.net/audi/a5/segunda-mano/2019/ (copia del 20/09, >2 meses; media 132.447 km)",,,sin datos
 2026-12-06,Mazda,CX-3,CX-3,,,,,,"coches.net/mazda/cx3/segunda-mano/2019/ (copia del 28/09, >2 meses)",,,sin datos
 2026-12-06,Citroën,Berlingo,Berlingo III,,,,,,"coches.net/citroen/berlingo/monovolumen/segunda-mano/ (copia del 05/10, >2 meses)",,,sin datos
+2026-12-07,Fiat,Panda,Panda III,1.2 69 CV,2019,48970,8699,1,anuncio autohero.com/es/fiat-panda,7933,-8.8,sin cambios
+2026-12-07,Fiat,Panda,Panda III,1.2 69 CV,2020,62445,7490,1,anuncio carnovo.com/es/stock/fiat/panda,8018,7.0,sin cambios
+2026-12-07,Fiat,Panda,Panda III,1.0 Hybrid 70 CV,2022,76073,7990,1,anuncio flexicar.es (contado),10387,30.0,sin cambios
+2026-12-07,Fiat,Panda,Panda III,1.0 Hybrid 70 CV,2023,83983,9490,1,anuncio flexicar.es (contado),9813,3.4,sin cambios
+2026-12-07,Fiat,Panda,Panda III,1.0 Hybrid 70 CV,2023,57500,9890,1,anuncio flexicar.es (contado),11387,15.1,sin cambios
+2026-12-07,Toyota,Aygo,Aygo II,1.0 VVT-i (2018) 72 CV,2019,33942,11350,1,anuncio ocasionplus.com,8689,-23.4,"k versión 0,85→0,70"
+2026-12-07,Toyota,Aygo,Aygo II,1.0 VVT-i (2018) 72 CV,2019,61683,12250,1,anuncio ocasionplus.com,8665,-29.3,"k versión 0,85→0,70"
+2026-12-07,Toyota,Aygo,Aygo II,1.0 VVT-i (2018) 72 CV,2019,23908,11990,1,anuncio ocasionplus.com,8689,-27.5,"k versión 0,85→0,70"
+2026-12-07,Hyundai,i20,i20 II,1.2 84 CV,2018,70957,9900,1,anuncio ocasionplus.com,8802,-11.1,"k modelo 0,95→0,85"
+2026-12-07,Hyundai,i20,i20 II,1.2 84 CV,2018,41691,12300,1,anuncio ocasionplus.com,8802,-28.4,"k modelo 0,95→0,85"
+2026-12-07,Hyundai,i20,i20 II,1.0 T-GDi 100 CV,2019,56431,12490,1,anuncio ocasionplus.com,11132,-10.9,"k modelo 0,95→0,85"
+2026-12-07,Hyundai,i20,i20 II,1.0 T-GDi 100 CV,2019,99143,11850,1,anuncio ocasionplus.com,8885,-25.0,"k modelo 0,95→0,85"
+2026-12-07,Mazda,Mazda2,Mazda2 DJ,1.5 90 CV,2019,62411,14990,1,anuncio flexicar.es (contado),11080,-26.1,"k 1.5 90 CV 0,95→0,80"
+2026-12-07,Mazda,Mazda2,Mazda2 DJ,1.5 90 CV,2018,80000,13990,1,anuncio flexicar.es (contado),9951,-28.9,"k 1.5 90 CV 0,95→0,80"
+2026-12-07,Mazda,Mazda2,Mazda2 DJ,1.5 90 CV,2020,74869,13790,1,anuncio flexicar.es (contado),10771,-21.9,"k 1.5 90 CV 0,95→0,80"
+2026-12-07,Honda,Jazz,Jazz IV,e:HEV 109 CV,2023,48117,19999,1,anuncio autohero.com,19089,-4.6,sin cambios
+2026-12-07,Honda,Jazz,Jazz IV,e:HEV 109 CV,2022,20026,20399,1,anuncio autohero.com (Crosstar),20376,-0.1,sin cambios
+2026-12-07,Honda,Jazz,Jazz IV,e:HEV 109 CV,2022,80000,17490,1,anuncio flexicar.es (contado; Crosstar),16434,-6.0,sin cambios
+2026-12-07,Skoda,Fabia,Fabia IV,1.0 TSI 95 CV,2022,75583,12850,1,anuncio ocasionplus.com,12663,-1.5,sin cambios
+2026-12-07,Skoda,Fabia,Fabia IV,1.0 TSI 95 CV,2022,53711,13350,1,anuncio ocasionplus.com,13838,3.7,sin cambios
+2026-12-07,Skoda,Fabia,Fabia IV,1.0 TSI 95 CV,2022,20011,15600,1,anuncio flexicar.es (contado),15188,-2.6,sin cambios
+2026-12-07,Skoda,Fabia,Fabia IV,1.0 TSI 95 CV,2023,17800,14290,1,anuncio flexicar.es (contado),15478,8.3,sin cambios
+2026-12-07,Skoda,Fabia,Fabia IV,1.0 TSI 116 CV,2022,62224,15200,1,anuncio ocasionplus.com (110 CV DSG),14687,-3.4,sin cambios
+2026-12-07,Skoda,Fabia,Fabia IV,1.0 MPI 80 CV,2022,92000,11490,1,anuncio ocasionplus.com,10473,-8.9,sin cambios
+2026-12-07,Suzuki,Ignis,Ignis,1.2 Mild Hybrid 83 CV,2021,71400,13190,1,anuncio ocasionplus.com,11066,-16.1,"k 1.2 Mild Hybrid 0,9→0,78"
+2026-12-07,Suzuki,Ignis,Ignis,1.2 Mild Hybrid 83 CV,2022,52075,13990,1,anuncio flexicar.es (contado),11966,-14.5,"k 1.2 Mild Hybrid 0,9→0,78"
+2026-12-07,Suzuki,Ignis,Ignis,1.2 Mild Hybrid 83 CV,2020,99952,12750,1,anuncio ocasionplus.com,8841,-30.7,"k 1.2 Mild Hybrid 0,9→0,78"
+2026-12-07,Suzuki,Ignis,Ignis,1.2 Mild Hybrid 4x4 83 CV,2020,43043,12990,1,anuncio flexicar.es (contado),13340,2.7,sin cambios
+2026-12-07,Ford,EcoSport,EcoSport,1.0 EcoBoost 125 CV,2019,87541,9980,1,anuncio ocasionplus.com,10576,6.0,sin cambios
+2026-12-07,Ford,EcoSport,EcoSport,1.0 EcoBoost 125 CV,2019,59367,12900,1,anuncio ocasionplus.com,12173,-5.6,sin cambios
+2026-12-07,Ford,EcoSport,EcoSport,1.0 EcoBoost 125 CV,2018,78378,10890,1,anuncio ocasionplus.com,10891,0.0,sin cambios
+2026-12-07,Ford,EcoSport,EcoSport,1.0 EcoBoost 125 CV,2018,87437,12990,1,anuncio ocasionplus.com,10268,-21.0,sin cambios
+2026-12-07,Ford,EcoSport,EcoSport,1.0 EcoBoost 125 CV,2020,71738,13900,1,anuncio ocasionplus.com,12140,-12.7,sin cambios
+2026-12-07,Ford,EcoSport,EcoSport,1.0 EcoBoost 125 CV,2020,79447,9700,1,anuncio ocasionplus.com,11525,18.8,sin cambios
+2026-12-07,Ford,EcoSport,EcoSport,1.0 EcoBoost 100 CV,2019,78000,11900,1,anuncio coches.net/ford/ecosport,10689,-10.2,sin cambios
+2026-12-07,Ford,Kuga,Kuga II,1.5 EcoBoost 150 CV,2018,64474,15190,1,anuncio ocasionplus.com,15465,1.8,sin cambios
+2026-12-07,Ford,Kuga,Kuga II,1.5 EcoBoost 150 CV,2018,87635,14600,1,anuncio ocasionplus.com,14032,-3.9,sin cambios
+2026-12-07,Ford,Kuga,Kuga II,1.5 EcoBoost 150 CV,2018,82901,12799,1,anuncio autohero.com,14477,13.1,sin cambios
+2026-12-07,Ford,Kuga,Kuga II,1.5 EcoBoost 150 CV,2019,49444,17800,1,anuncio ocasionplus.com,16658,-6.4,sin cambios
+2026-12-07,Hyundai,Ioniq,Ioniq,Hybrid 141 CV,2020,86329,15480,1,anuncio ocasionplus.com,15205,-1.8,sin cambios
+2026-12-07,Hyundai,Ioniq,Ioniq,Hybrid 141 CV,2022,95508,14490,1,anuncio flexicar.es (contado),14955,3.2,sin cambios
+2026-12-07,Hyundai,Ioniq,Ioniq,Eléctrico 136 CV,2020,62800,13390,1,anuncio flexicar.es,19449,45.3,sin cambios
+2026-12-07,Hyundai,Ioniq,Ioniq,Eléctrico 136 CV,2021,66458,17900,1,anuncio coches.net/hyundai/ioniq/segunda-mano/2021,19976,11.6,sin cambios
+2026-12-07,Toyota,Prius,Prius IV,1.8 Hybrid 122 CV,2018,68950,18900,1,anuncio coches.net/toyota/prius,20788,10.0,sin cambios
+2026-12-07,Toyota,Prius,Prius IV,1.8 Hybrid 122 CV,2020,98992,19799,1,anuncio motor.es/segunda-mano/toyota/prius,17818,-10.0,sin cambios
+2026-12-07,Lexus,UX,UX,2.0 Hybrid 184 CV,2020,90374,24125,41,media coches.net/lexus/ux/segunda-mano/2020,22798,-5.5,sin cambios
+2026-12-07,Lexus,UX,UX,2.0 Hybrid 184 CV,2020,89349,24990,1,anuncio coches.net/lexus/ux/segunda-mano/2020,22973,-8.1,sin cambios
+2026-12-07,Lexus,UX,UX,2.0 Hybrid 184 CV,2020,83227,26990,1,anuncio coches.net/lexus/ux/segunda-mano/2020,24019,-11.0,sin cambios
+2026-12-07,Lexus,UX,UX,2.0 Hybrid 184 CV,2020,63000,23790,1,anuncio coches.net/lexus/ux/segunda-mano/2020,26791,12.6,sin cambios
+2026-12-07,Lexus,UX,UX,2.0 Hybrid 184 CV,2020,72000,23990,1,anuncio coches.net/lexus/ux/segunda-mano/2020,25937,8.1,sin cambios
+2026-12-07,Lexus,UX,UX,2.0 Hybrid 184 CV,2021,62000,22500,1,anuncio coches.net/lexus/ux/segunda-mano,27494,22.2,sin cambios
+2026-12-07,Lexus,UX,UX,2.0 Hybrid 184 CV,2022,65000,23990,1,anuncio coches.net/lexus/ux/segunda-mano,27837,16.0,sin cambios
+2026-12-07,Honda,CR-V,CR-V V,Hybrid 184 CV,2021,61635,26890,1,anuncio coches.net/honda/crv/hibrido/segunda-mano,29200,8.6,sin cambios
+2026-12-07,Honda,CR-V,CR-V V,Hybrid 184 CV,2022,49605,27790,1,anuncio coches.net/honda/crv/hibrido/segunda-mano,30750,10.7,sin cambios
+2026-12-07,Honda,CR-V,CR-V V,Hybrid 184 CV,2022,84947,25750,1,anuncio coches.net/honda/crv/hibrido/segunda-mano,25885,0.5,sin cambios
+2026-12-07,Honda,CR-V,CR-V V,Hybrid 184 CV,2021,52897,31990,1,anuncio coches.net/honda/crv/hibrido/segunda-mano (4x4 Executive),29925,-6.5,sin cambios
+2026-12-07,Honda,CR-V,CR-V V,1.5 Turbo 193 CV,2020,71448,21740,1,anuncio coches.net/honda/crv/segunda-mano/2020 (173 CV),23571,8.4,sin cambios
+2026-12-07,Honda,CR-V,CR-V V,1.5 Turbo 193 CV,2020,82669,20390,1,anuncio flexicar.es (contado; 173 CV),21835,7.1,sin cambios
+2026-12-07,Mazda,CX-60,CX-60,2.5 e-Skyactiv PHEV (enchufable) 327 CV,2022,60919,33188,27,media coches.net/mazda/cx60/segunda-mano/2022,33954,2.3,sin cambios
+2026-12-07,Mazda,CX-60,CX-60,2.5 e-Skyactiv PHEV (enchufable) 327 CV,2023,72572,29790,1,anuncio coches.net/mazda/cx60/segunda-mano/2023,33163,11.3,sin cambios
+2026-12-07,Mazda,CX-60,CX-60,2.5 e-Skyactiv PHEV (enchufable) 327 CV,2023,60762,36890,1,anuncio coches.net/mazda/cx60/segunda-mano/2023,34804,-5.7,sin cambios
+2026-12-07,Mazda,CX-60,CX-60,2.5 e-Skyactiv PHEV (enchufable) 327 CV,2023,73000,33100,1,anuncio coches.net/mazda/cx60/segunda-mano/2023,33055,-0.1,sin cambios
+2026-12-07,Mazda,CX-60,CX-60,3.3 e-Skyactiv D 200 CV,2023,52000,30750,1,anuncio coches.net/mazda/cx60/segunda-mano/2023,37372,21.5,"k 3.3 D 1→1,15"
+2026-12-07,Mazda,CX-60,CX-60,3.3 e-Skyactiv D 200 CV,2023,73000,29450,1,anuncio coches.net/mazda/cx60/segunda-mano/2023,34694,17.8,"k 3.3 D 1→1,15"
+2026-12-07,Mazda,CX-60,CX-60,3.3 e-Skyactiv D 200 CV,2023,45000,31850,1,anuncio coches.net/mazda/cx60/segunda-mano/2023,38122,19.7,"k 3.3 D 1→1,15"
+2026-12-07,Volvo,S60 y V60,S60 y V60 III,D3 2.0 150 CV,2020,79990,23990,1,anuncio coches.net/volvo/v60/segunda-mano/2020,25371,5.8,sin cambios
+2026-12-07,Volvo,S60 y V60,S60 y V60 III,D3 2.0 150 CV,2020,80265,23490,1,anuncio motor.es/volvo-v-60-segunda-mano,25327,7.8,sin cambios
+2026-12-07,Volvo,S60 y V60,S60 y V60 III,B4 2.0 Diesel (microhíbrido) 197 CV,2023,67104,26900,1,anuncio coches.net/volvo/v60/hibrido/segunda-mano,32766,21.8,sin cambios
+2026-12-07,Volvo,S60 y V60,S60 y V60 III,B4 2.0 Diesel (microhíbrido) 197 CV,2022,94905,29500,1,anuncio coches.net/volvo/v60/hibrido/segunda-mano,26555,-10.0,sin cambios
+2026-12-07,Volvo,S60 y V60,S60 y V60 III,B4 2.0 (microhíbrido) 197 CV,2023,88424,25650,1,anuncio ocasionplus.com (S60),26831,4.6,sin cambios
+2026-12-07,Volvo,S60 y V60,S60 y V60 III,B4 2.0 (microhíbrido) 197 CV,2024,33667,30490,1,anuncio coches.net/volvo/s60/segunda-mano,35930,17.8,sin cambios
+2026-12-07,BMW,Serie 2 Active Tourer,Serie 2 Active Tourer F45,216d 116 CV,2020,68356,19390,1,anuncio coches.net/bmw/serie_2_active_tourer/segunda-mano/2020,19363,-0.1,sin cambios
+2026-12-07,BMW,Serie 2 Active Tourer,Serie 2 Active Tourer F45,216d 116 CV,2020,93995,15780,1,anuncio coches.net/bmw/serie_2_active_tourer/segunda-mano/2020,16914,7.2,sin cambios
+2026-12-07,BMW,Serie 2 Active Tourer,Serie 2 Active Tourer F45,218d 150 CV,2020,43880,18990,1,anuncio coches.net/bmw/serie_2_active_tourer/segunda-mano/2020,21299,12.2,sin cambios
+2026-12-07,BMW,Serie 2 Active Tourer,Serie 2 Active Tourer F45,218d 150 CV,2020,97000,19950,1,anuncio coches.net/bmw/serie_2_active_tourer/segunda-mano/2020,18216,-8.7,sin cambios
+2026-12-07,BMW,Serie 2 Active Tourer,Serie 2 Active Tourer F45,218d 150 CV,2017,88184,15950,1,anuncio coches.net/bmw/serie_2_active_tourer/segunda-mano/2017,16803,5.3,sin cambios
+2026-12-07,BMW,X4,X4 G02,xDrive20d 190 CV,2022,77013,36490,1,anuncio flexicar.es (contado),39308,7.7,sin cambios
+2026-12-07,BMW,X4,X4 G02,xDrive20d 190 CV,2022,56000,35800,1,anuncio coches.net/bmw/x4/xline/segunda-mano,42876,19.8,sin cambios
+2026-12-07,Mercedes-Benz,GLB,GLB,200 163 CV,2022,45246,37890,1,anuncio coches.net/mercedes-benz/glb/gasolina/segunda-mano,32644,-13.8,sin cambios
+2026-12-07,Mercedes-Benz,CLA,CLA C117,CLA 180 122 CV,2018,91479,19590,1,anuncio coches.net/mercedes-benz/clase_cla/segunda-mano/2018,16299,-16.8,sin cambios
+2026-12-07,Mercedes-Benz,CLA,CLA C117,CLA 180 122 CV,2018,85969,23990,1,anuncio coches.net/mercedes-benz/clase_cla/segunda-mano/2018,16917,-29.5,sin cambios
+2026-12-07,Alfa Romeo,Stelvio,Stelvio,2.2 Diesel Q4 190 CV,2021,77149,26904,36,media coches.net/alfa_romeo/stelvio/segunda-mano/2021 (mezcla 190/210),31258,16.2,"k 2.2 Diesel Q4 190/210 1,15→1,3"
+2026-12-07,Alfa Romeo,Stelvio,Stelvio,2.2 Diesel Q4 190 CV,2021,86000,21250,1,anuncio coches.net/alfa_romeo/stelvio/segunda-mano/2021,29435,38.5,"k 2.2 Diesel Q4 190/210 1,15→1,3"
+2026-12-07,Alfa Romeo,Stelvio,Stelvio,2.2 Diesel Q4 190 CV,2021,41871,27900,1,anuncio coches.net/alfa_romeo/stelvio/segunda-mano/2021,33834,21.3,"k 2.2 Diesel Q4 190/210 1,15→1,3"
+2026-12-07,Alfa Romeo,Stelvio,Stelvio,2.2 Diesel Q4 210 CV,2021,93815,26990,1,anuncio coches.net/alfa_romeo/stelvio/segunda-mano/2021,30608,13.4,"k 2.2 Diesel Q4 190/210 1,15→1,3"
+2026-12-07,Alfa Romeo,Stelvio,Stelvio,2.2 Diesel Q4 210 CV,2021,74056,27299,1,anuncio coches.net/alfa_romeo/stelvio/segunda-mano/2021,35085,28.5,"k 2.2 Diesel Q4 190/210 1,15→1,3"
+2026-12-07,Mini,Clubman,Clubman F54,Cooper 136 CV,2022,53732,23900,1,anuncio coches.net/mini/clubman/segunda-mano,20005,-16.3,sin cambios
+2026-12-07,Mini,Clubman,Clubman F54,Cooper 136 CV,2023,72263,20500,1,anuncio coches.net/mini/clubman/segunda-mano,19177,-6.5,sin cambios
+2026-12-07,Volkswagen,Touran,Touran II,2.0 TDI 150 CV,2021,67122,24690,1,anuncio coches.net/volkswagen/touran/segunda-mano/2021,25223,2.2,sin cambios
+2026-12-07,Volkswagen,Touran,Touran II,2.0 TDI 150 CV,2021,85000,29995,1,anuncio coches.net/volkswagen/touran/segunda-mano/2021,22667,-24.4,sin cambios
+2026-12-07,Volkswagen,Touran,Touran II,2.0 TDI 150 CV,2020,52000,24999,1,anuncio coches.net/volkswagen/touran/segunda-mano/2020,24430,-2.3,sin cambios
+2026-12-07,Volkswagen,Touran,Touran II,2.0 TDI 150 CV,2020,92712,24990,1,anuncio coches.net/volkswagen/touran/segunda-mano/2020,21531,-13.8,sin cambios
+2026-12-07,Volkswagen,Touran,Touran II,1.5 TSI 150 CV,2021,95588,22950,1,anuncio ocasionplus.com,17924,-21.9,sin cambios
+2026-12-07,Volkswagen,Touran,Touran II,1.5 TSI 150 CV,2021,70150,23490,1,anuncio flexicar.es (contado),21667,-7.8,sin cambios
+2026-12-07,BMW,i3,i3,i3 (120 Ah) 170 CV,2021,71000,19500,1,anuncio coches.net/bmw/i3/segunda-mano/2021,19836,1.7,sin cambios
+2026-12-07,BMW,i3,i3,i3 (120 Ah) 170 CV,2021,81594,18990,1,anuncio coches.net/bmw/i3/segunda-mano/2021,18400,-3.1,sin cambios
+2026-12-07,BMW,i3,i3,i3 (120 Ah) 170 CV,2021,38000,21900,1,anuncio coches.net/bmw/i3/segunda-mano/2021,21829,-0.3,sin cambios
+2026-12-07,BMW,i3,i3,i3s (42 kWh) 184 CV,2019,74000,18900,1,anuncio coches.net/bmw/i3/s/segunda-mano,18889,-0.1,sin cambios
+2026-12-07,BMW,i3,i3,i3s (42 kWh) 184 CV,2020,35000,20990,1,anuncio coches.net/bmw/i3/s/segunda-mano,21798,3.8,sin cambios
+2026-12-07,BMW,i3,i3,i3s (42 kWh) 184 CV,2018,92000,16990,1,anuncio coches.net/bmw/i3/s/segunda-mano,15934,-6.2,sin cambios
+2026-12-07,BMW,i4,i4,eDrive40 340 CV,2022,75087,38490,1,anuncio coches.net/bmw/i4/segunda-mano/2022,33067,-14.1,sin cambios
+2026-12-07,BMW,i4,i4,eDrive40 340 CV,2022,39000,36900,1,anuncio coches.net/bmw/i4/segunda-mano/2022,37538,1.7,sin cambios
+2026-12-07,BMW,i4,i4,eDrive40 340 CV,2022,55000,38500,1,anuncio coches.net/bmw/i4/segunda-mano/2022,35870,-6.8,sin cambios
+2026-12-07,BMW,i4,i4,eDrive40 340 CV,2023,46000,38990,1,anuncio coches.net/bmw/i4/segunda-mano/2023,38323,-1.7,sin cambios
+2026-12-07,BMW,i4,i4,eDrive35 286 CV,2023,16500,43900,1,anuncio coches.net/bmw/i4/segunda-mano/2023,40324,-8.1,sin cambios
+2026-12-07,BMW,i4,i4,eDrive35 286 CV,2023,39218,36890,1,anuncio coches.net/bmw/i4/segunda-mano/2023,37831,2.6,sin cambios
+2026-12-07,BMW,i4,i4,eDrive35 286 CV,2023,70000,40000,1,anuncio coches.net/bmw/i4/segunda-mano/2023,34453,-13.9,sin cambios
+2026-12-07,Polestar,2,Polestar 2,Long Range Single Motor 231 CV,2023,56000,31000,1,anuncio coches.net/polestar/2/segunda-mano/2023,29915,-3.5,sin cambios
+2026-12-07,Polestar,2,Polestar 2,Long Range Single Motor 231 CV,2023,81000,29300,1,anuncio coches.net/polestar/2/segunda-mano/2023,26297,-10.2,sin cambios
+2026-12-07,Polestar,2,Polestar 2,Long Range Single Motor 231 CV,2023,57000,28400,1,anuncio coches.net/polestar/2/segunda-mano/2023,29824,5.0,sin cambios
+2026-12-07,Fiat,500,500e,500e 95 CV,2022,25010,14599,1,anuncio autohero.com/es/auto/fiat-500-e,17523,20.0,"k 500e 0,95→1,1"
+2026-12-07,Fiat,500,500e,500e 95 CV,2022,24264,14699,1,anuncio autohero.com/es/auto/fiat-500-e,17558,19.5,"k 500e 0,95→1,1"
+2026-12-07,Fiat,500,500e,500e 95 CV,2022,57771,12599,1,anuncio autohero.com/es/auto/fiat-500-e,15988,26.9,"k 500e 0,95→1,1"
+2026-12-07,Fiat,500,500e,500e 118 CV,2022,47144,13990,1,anuncio coches.net/fiat/500/electrico/segunda-mano,19783,41.4,"k 500e 0,95→1,1"
+2026-12-07,Fiat,500,500e,500e 118 CV,2022,42200,14900,1,anuncio coches.net/fiat/500/electrico/segunda-mano,20061,34.6,"k 500e 0,95→1,1"
+2026-12-07,Fiat,500,500e,500e 118 CV,2022,40564,15299,1,anuncio autohero.com/es/auto/fiat-500-e,20153,31.7,"k 500e 0,95→1,1"
+2026-12-07,BYD,Atto 3,Atto 3,60 kWh 204 CV,2025,6120,30990,1,anuncio coches.net/byd/atto_3/segunda-mano,29321,-5.4,sin cambios
+2026-12-07,BYD,Atto 3,Atto 3,60 kWh 204 CV,2025,14984,27900,1,anuncio coches.net/byd/atto_3/segunda-mano,28574,2.4,sin cambios
+2026-12-07,BYD,Atto 3,Atto 3,60 kWh 204 CV,2025,28180,28500,1,anuncio coches.net/byd/atto_3/segunda-mano,27461,-3.6,sin cambios
+2026-12-07,BYD,Atto 3,Atto 3,60 kWh 204 CV,2024,26303,28490,1,anuncio coches.net/byd/atto_3/segunda-mano,26314,-7.6,sin cambios
+2026-12-07,BYD,Atto 3,Atto 3,60 kWh 204 CV,2024,34933,29450,1,anuncio coches.net/byd/atto_3/segunda-mano,25651,-12.9,sin cambios
+2026-12-07,Toyota,GR Yaris,GR Yaris,1.6 Turbo 261 CV,2021,34929,34911,12,media coches.net/toyota/gr_yaris/segunda-mano/2021,43812,25.5,sin cambios
+2026-12-07,Toyota,GR Yaris,GR Yaris,1.6 Turbo 261 CV,2021,47660,35990,1,anuncio coches.net/toyota/gr_yaris/segunda-mano/2021,42340,17.6,sin cambios
+2026-12-07,Toyota,GR Yaris,GR Yaris,1.6 Turbo 261 CV,2021,81990,33900,1,anuncio coches.net/toyota/gr_yaris/segunda-mano/2021,36524,7.7,sin cambios
+2026-12-07,Toyota,GR Yaris,GR Yaris,1.6 Turbo 261 CV,2023,30607,42972,7,media coches.net/toyota/gr_yaris/segunda-mano/2023,41139,-4.3,sin cambios
+2026-12-07,Suzuki,Jimny,Jimny (2018),1.5 102 CV,2020,18500,38990,1,anuncio coches.net/suzuki/jimny/segunda-mano/2020,20878,-46.5,"k 0,55→0,4"
+2026-12-07,Suzuki,Jimny,Jimny (2018),1.5 102 CV,2020,62000,32990,1,anuncio coches.net/suzuki/jimny/segunda-mano/2020,19986,-39.4,"k 0,55→0,4"
+2026-12-07,Suzuki,Jimny,Jimny (2018),1.5 102 CV,2020,63500,33500,1,anuncio coches.net/suzuki/jimny/segunda-mano/2020,19904,-40.6,"k 0,55→0,4"
+2026-12-07,Suzuki,Jimny,Jimny (2018),1.5 102 CV,2020,99000,29999,1,anuncio coches.net/suzuki/jimny/segunda-mano/2020,15865,-47.1,"k 0,55→0,4"
+2026-12-07,Jeep,Wrangler,Wrangler JL,2.2 Multijet 200 CV,2019,67521,42900,1,anuncio motor.es/jeep-wrangler-segunda-mano,43212,0.7,sin cambios
+2026-12-07,Jeep,Wrangler,Wrangler JL,2.2 Multijet 200 CV,2019,59656,40900,1,anuncio motor.es/jeep-wrangler-segunda-mano,43212,5.7,sin cambios
+2026-12-07,Jeep,Wrangler,Wrangler JL,2.2 Multijet 200 CV,2019,75974,39900,1,anuncio motor.es/jeep-wrangler-segunda-mano,43212,8.3,sin cambios
+2026-12-07,Jeep,Wrangler,Wrangler JL,2.2 Multijet 200 CV,2019,86208,43990,1,anuncio coches.net/jeep/wrangler_unlimited (Rubicon),42049,-4.4,sin cambios
+2026-12-07,Jeep,Wrangler,Wrangler JL,4xe (enchufable) 380 CV,2022,29000,59999,1,anuncio motor.es/jeep-wrangler-segunda-mano,60461,0.8,sin cambios
+2026-12-07,Jeep,Wrangler,Wrangler JL,4xe (enchufable) 380 CV,2022,53796,55900,1,anuncio motor.es/jeep-wrangler-segunda-mano,56409,0.9,sin cambios
+2026-12-07,Jeep,Wrangler,Wrangler JL,4xe (enchufable) 380 CV,2022,19200,63000,1,anuncio motor.es/jeep-wrangler-segunda-mano,62063,-1.5,sin cambios
+2026-12-07,Jeep,Wrangler,Wrangler JL,4xe (enchufable) 380 CV,2021,62500,48900,1,anuncio motor.es/jeep-wrangler-segunda-mano,55373,13.2,sin cambios
+2026-12-07,Volkswagen,up!,up!,,,,,,solo 1 anuncio válido,,,sin datos
+2026-12-07,Alfa Romeo,Giulia,Giulia,,,,,,solo precios de oferta de Flexicar,,,sin datos
+2026-12-07,Mercedes-Benz,GLB,GLB,,,,,,1 anuncio al contado; resto ofertas Flexicar,,,sin datos
+2026-12-07,BMW,X4,X4 G02,,,,,,2 anuncios al contado (+8/+20 %); resto ofertas Flexicar,,,sin datos
