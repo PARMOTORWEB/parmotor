@@ -1459,3 +1459,272 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-10,Audi,e-tron y Q8 e-tron,e-tron,S 503 CV,,,,,sin anuncios fiables ≤100.000 km,,,sin datos
 2026-12-10,Kia,Sorento,Sorento III,2.4 GDi,,,,,sin anuncios fiables ≤100.000 km,,,sin datos
 2026-12-10,BMW,Serie 1,Serie 1 F70,"118, M135",,,,,sin anuncios fiables ≤100.000 km,,,sin datos
+2026-12-11,BMW,Serie 4,Serie 4 F32 y F36,420d 190 CV,2019,91150,24990,1,anuncio coches.com Gran Coupé,26958,7.9,"k → ajustado (ahora 23823 €, -4,7 %)"
+2026-12-11,BMW,Serie 4,Serie 4 F32 y F36,420d 190 CV,2019,77818,25990,1,anuncio autouncle.es,28588,10.0,"k → ajustado (ahora 25263 €, -2,8 %)"
+2026-12-11,BMW,Serie 4,Serie 4 F32 y F36,420d 190 CV,2019,80796,26591,1,anuncio autouncle.es,28588,7.5,"k → ajustado (ahora 25263 €, -5,0 %)"
+2026-12-11,BMW,Serie 4,Serie 4 F32 y F36,420d 190 CV,2020,81578,25490,1,anuncio autouncle.es,29226,14.7,"k → ajustado (ahora 26195 €, +2,8 %)"
+2026-12-11,BMW,Serie 4,Serie 4 F32 y F36,420d 190 CV,2017,95900,20290,1,anuncio autouncle.es,24639,21.4,"k → ajustado (ahora 21165 €, +4,3 %)"
+2026-12-11,BMW,Serie 4,Serie 4 F32 y F36,420i 184 CV,2018,69897,23990,1,anuncio ocasionplus Gran Coupé,26171,9.1,"k → ajustado (ahora 23874 €, -0,5 %)"
+2026-12-11,BMW,Serie 4,Serie 4 F32 y F36,420i 184 CV,2020,99753,26819,1,anuncio autouncle.es,22936,-14.5,"k → ajustado (ahora 21321 €, -20,5 %)"
+2026-12-11,BMW,Serie 4,Serie 4 F32 y F36,420i 184 CV,2020,90747,21470,1,anuncio autouncle.es,24600,14.6,"k → ajustado (ahora 22868 €, +6,5 %)"
+2026-12-11,Volkswagen,Caddy,Caddy IV,2.0 TDI 102 CV,2019,67098,21490,1,anuncio coches.com Trendline,16264,-24.3,sin cambios
+2026-12-11,Volkswagen,Caddy,Caddy IV,2.0 TDI 102 CV,2019,67000,16490,1,anuncio coches.net Edition,16264,-1.4,sin cambios
+2026-12-11,Volkswagen,Caddy,Caddy IV,2.0 TDI 102 CV,2020,91000,15850,1,anuncio coches.net Edition,15234,-3.9,sin cambios
+2026-12-11,Volkswagen,Caddy,Caddy IV,2.0 TDI 102 CV,2018,95335,19490,1,anuncio coches.com Beach,15015,-23.0,sin cambios
+2026-12-11,Opel,Combo,Combo Life,1.5 Diesel 100 CV,2021,74272,14699,1,anuncio autohero,14255,-3.0,"k → ajustado (ahora 15682 €, +6,7 %)"
+2026-12-11,Opel,Combo,Combo Life,1.5 Diesel 100 CV,2021,93897,14490,1,anuncio coches.net,12446,-14.1,"k → ajustado (ahora 13692 €, -5,5 %)"
+2026-12-11,Opel,Combo,Combo Life,1.5 Diesel 100 CV,2021,54000,18900,1,anuncio coches.net XL 7 plazas,15143,-19.9,"k → ajustado (ahora 16658 €, -11,9 %)"
+2026-12-11,Opel,Combo,Combo Life,1.5 Diesel 100 CV,2023,82802,15500,1,anuncio autoscout24,13795,-11.0,"k → ajustado (ahora 14752 €, -4,8 %)"
+2026-12-11,Opel,Combo,Combo Life,1.5 Diesel 130 CV,2023,85619,21990,1,anuncio autouncle.es,15100,-31.3,"k → ajustado (ahora 16147 €, -26,6 %)"
+2026-12-11,Renault,Mégane E-Tech,Mégane E-Tech,EV60 220 CV,2022,36000,21990,1,anuncio autouncle.es,25641,16.6,sin cambios
+2026-12-11,Renault,Mégane E-Tech,Mégane E-Tech,EV60 220 CV,2023,53529,24490,1,anuncio autouncle.es,25383,3.6,sin cambios
+2026-12-11,Renault,Mégane E-Tech,Mégane E-Tech,EV60 220 CV,2023,39525,22190,1,anuncio autouncle.es,26458,19.2,sin cambios
+2026-12-11,Renault,Mégane E-Tech,Mégane E-Tech,EV60 220 CV,2024,35520,26270,1,anuncio autouncle.es,27852,6.0,sin cambios
+2026-12-11,Renault,Mégane E-Tech,Mégane E-Tech,EV60 220 CV,2024,30550,26150,1,anuncio autouncle.es,28267,8.1,sin cambios
+2026-12-11,Renault,Mégane E-Tech,Mégane E-Tech,EV40 130 CV,2022,9240,19990,1,anuncio autouncle.es,23212,16.1,sin cambios
+2026-12-11,Renault,Mégane E-Tech,Mégane E-Tech,EV40 130 CV,2022,43589,18360,1,anuncio autouncle.es,21518,17.2,sin cambios
+2026-12-11,Renault,Mégane E-Tech,Mégane E-Tech,EV40 130 CV,2023,33409,23900,1,anuncio autouncle.es,23081,-3.4,sin cambios
+2026-12-11,Renault,Mégane E-Tech,Mégane E-Tech,EV40 130 CV,2023,81056,20990,1,anuncio autouncle.es,18973,-9.6,sin cambios
+2026-12-11,Toyota,Camry,Camry,2.5 Hybrid 218 CV,2019,68900,24842,N,media autouncle.es (km mediano),27161,9.3,"k → ajustado (ahora 24002 €, -3,4 %)"
+2026-12-11,Toyota,Camry,Camry,2.5 Hybrid 218 CV,2022,89900,25305,N,media autouncle.es (km mediano),24858,-1.8,"k → ajustado (ahora 22919 €, -9,4 %)"
+2026-12-11,Toyota,Camry,Camry,2.5 Hybrid 218 CV,2019,40000,24890,1,anuncio autouncle.es,27761,11.5,"k → ajustado (ahora 24532 €, -1,4 %)"
+2026-12-11,Toyota,Camry,Camry,2.5 Hybrid 218 CV,2019,55000,23500,1,anuncio autouncle.es,27761,18.1,"k → ajustado (ahora 24532 €, +4,4 %)"
+2026-12-11,Toyota,Camry,Camry,2.5 Hybrid 218 CV,2019,95628,21490,1,anuncio autouncle.es,22751,5.9,"k → ajustado (ahora 20105 €, -6,4 %)"
+2026-12-11,Toyota,Camry,Camry,2.5 Hybrid 218 CV,2020,89163,22082,1,anuncio autouncle.es,24283,10.0,"k → ajustado (ahora 21764 €, -1,4 %)"
+2026-12-11,Toyota,Camry,Camry,2.5 Hybrid 218 CV,2022,89937,27995,1,anuncio autouncle.es,24851,-11.2,"k → ajustado (ahora 22912 €, -18,2 %)"
+2026-12-11,Lexus,NX,NX I,2.5 Hybrid 197 CV,2020,71862,26899,1,anuncio autohero,32451,20.6,"k → ajustado (ahora 29085 €, +8,1 %)"
+2026-12-11,Lexus,NX,NX I,2.5 Hybrid AWD 197 CV,2018,94938,22799,1,anuncio autohero,28947,27.0,"k → ajustado (ahora 25221 €, +10,6 %)"
+2026-12-11,Lexus,NX,NX I,2.5 Hybrid 197 CV,2019,79731,26850,1,anuncio coches.com,30123,12.2,"k → ajustado (ahora 26619 €, -0,9 %)"
+2026-12-11,Lexus,NX,NX I,2.5 Hybrid AWD 197 CV,2019,79213,28173,1,anuncio autouncle.es,32914,16.8,"k → ajustado (ahora 29085 €, +3,2 %)"
+2026-12-11,Lexus,NX,NX I,2.5 Hybrid AWD 197 CV,2019,38448,25790,1,anuncio autouncle.es,35796,38.8,"k → ajustado (ahora 31633 €, +22,7 %)"
+2026-12-11,Lexus,NX,NX I,2.5 Hybrid 197 CV,2018,98000,24990,1,anuncio autouncle.es,26010,4.1,"k → ajustado (ahora 22661 €, -9,3 %)"
+2026-12-11,Lexus,NX,NX I,2.5 Hybrid AWD 197 CV,2021,95392,26690,1,anuncio autouncle.es,30272,13.4,"k → ajustado (ahora 27518 €, +3,1 %)"
+2026-12-11,Kia,Soul,e-Soul,64 kWh 204 CV,2020,22889,23990,1,anuncio coches.com,22291,-7.1,sin cambios
+2026-12-11,Kia,Soul,e-Soul,64 kWh 204 CV,2021,14746,22990,1,anuncio coches.com,24012,4.4,sin cambios
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2023,31430,17790,1,anuncio autouncle.es,22068,24.0,"k → ajustado (ahora 20636 €, +16,0 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2023,25200,18990,1,anuncio autouncle.es,22458,18.3,"k → ajustado (ahora 21001 €, +10,6 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2023,26977,18690,1,anuncio autouncle.es,22347,19.6,"k → ajustado (ahora 20897 €, +11,8 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2023,45120,17390,1,anuncio autouncle.es,21211,22.0,"k → ajustado (ahora 19835 €, +14,1 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2023,54425,17790,1,anuncio autouncle.es,20628,16.0,"k → ajustado (ahora 19290 €, +8,4 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2023,33404,19000,1,anuncio autouncle.es,21944,15.5,"k → ajustado (ahora 20521 €, +8,0 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2023,41000,16300,1,anuncio autouncle.es,21469,31.7,"k → ajustado (ahora 20076 €, +23,2 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2021,22363,17490,1,anuncio coches.com,20104,14.9,"k → ajustado (ahora 18276 €, +4,5 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2021,93545,15999,1,anuncio coches.com,15158,-5.3,"k → ajustado (ahora 13779 €, -13,9 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2022,83218,16490,1,anuncio coches.com,17081,3.6,"k → ajustado (ahora 15749 €, -4,5 %)"
+2026-12-11,Mazda,MX-30,MX-30,e-Skyactiv 145 CV,2022,30669,18099,1,anuncio motor.es,21102,16.6,"k → ajustado (ahora 19456 €, +7,5 %)"
+2026-12-11,Mazda,MX-30,MX-30,R-EV (enchufable) 170 CV,2023,19458,19600,1,anuncio autouncle.es,26230,33.8,"k → ajustado (ahora 24529 €, +25,1 %)"
+2026-12-11,Mazda,MX-30,MX-30,R-EV (enchufable) 170 CV,2023,33000,19490,1,anuncio autouncle.es,25256,29.6,"k → ajustado (ahora 23617 €, +21,2 %)"
+2026-12-11,Mazda,MX-30,MX-30,R-EV (enchufable) 170 CV,2023,64380,22900,1,anuncio autouncle.es,22998,0.4,"k → ajustado (ahora 21506 €, -6,1 %)"
+2026-12-11,Mazda,MX-30,MX-30,R-EV (enchufable) 170 CV,2024,62000,21990,1,anuncio coches.com,24133,9.7,"k → ajustado (ahora 22889 €, +4,1 %)"
+2026-12-11,Mazda,MX-30,MX-30,R-EV (enchufable) 170 CV,2024,31459,19900,1,anuncio motor.es,26534,33.3,"k → ajustado (ahora 25166 €, +26,5 %)"
+2026-12-11,Mazda,MX-30,MX-30,R-EV (enchufable) 170 CV,2024,21000,23200,1,anuncio motor.es,27356,17.9,"k → ajustado (ahora 25946 €, +11,8 %)"
+2026-12-11,Mazda,MX-30,MX-30,R-EV (enchufable) 170 CV,2024,22001,24990,1,anuncio motor.es,27278,9.2,"k → ajustado (ahora 25872 €, +3,5 %)"
+2026-12-11,Mazda,MX-30,MX-30,R-EV (enchufable) 170 CV,2024,11675,25990,1,anuncio motor.es,28090,8.1,"k → ajustado (ahora 26642 €, +2,5 %)"
+2026-12-11,Jaguar,E-Pace,E-Pace,D150 2.0 150 CV,2019,75461,16199,1,anuncio autohero,21968,35.6,"k → ajustado (ahora 19412 €, +19,8 %)"
+2026-12-11,Jaguar,E-Pace,E-Pace,D150 2.0 150 CV,2019,59300,17490,1,anuncio autouncle.es,21968,25.6,"k → ajustado (ahora 19412 €, +11,0 %)"
+2026-12-11,Jaguar,E-Pace,E-Pace,D180 2.0 180 CV,2018,92700,16690,1,anuncio autouncle.es,21803,30.6,"k → ajustado (ahora 18996 €, +13,8 %)"
+2026-12-11,Jaguar,E-Pace,E-Pace,D180 2.0 180 CV,2019,95830,16990,1,anuncio autouncle.es,22099,30.1,"k → ajustado (ahora 19528 €, +14,9 %)"
+2026-12-11,Jaguar,E-Pace,E-Pace,P200 2.0 200 CV,2019,78046,18991,1,anuncio autouncle.es,23607,24.3,"k → ajustado (ahora 20861 €, +9,8 %)"
+2026-12-11,Jaguar,E-Pace,E-Pace,P250 2.0 249 CV,2018,64213,21990,1,anuncio autouncle.es,25393,15.5,"k → ajustado (ahora 22124 €, +0,6 %)"
+2026-12-11,Jaguar,E-Pace,E-Pace,P250 2.0 249 CV,2018,96258,20900,1,anuncio autouncle.es,21707,3.9,"k → ajustado (ahora 18913 €, -9,5 %)"
+2026-12-11,Jaguar,I-Pace,I-Pace,EV400 400 CV,2019,89000,26094,N,media autouncle.es (km mediano),28074,7.6,sin cambios
+2026-12-11,Jaguar,I-Pace,I-Pace,EV400 400 CV,2020,82900,29404,N,media autouncle.es (km mediano),31182,6.0,sin cambios
+2026-12-11,Jaguar,I-Pace,I-Pace,EV400 400 CV,2021,54500,38158,N,media autouncle.es (km mediano),37946,-0.6,sin cambios
+2026-12-11,Jaguar,I-Pace,I-Pace,EV400 400 CV,2022,56600,33845,N,media autouncle.es (km mediano),40236,18.9,sin cambios
+2026-12-11,Mercedes-Benz,EQB,EQB,250 190 CV,2022,73400,32936,N,media autouncle.es (km mediano),29431,-10.6,"k → ajustado (ahora 31921 €, -3,1 %)"
+2026-12-11,Mercedes-Benz,EQB,EQB,250 190 CV,2023,41900,38144,N,media autouncle.es (km mediano),34260,-10.2,"k → ajustado (ahora 36636 €, -4,0 %)"
+2026-12-11,Mercedes-Benz,EQB,EQB,300 4MATIC 228 CV,2022,75800,34972,N,media autouncle.es (km mediano),30983,-11.4,"k → ajustado (ahora 33604 €, -3,9 %)"
+2026-12-11,Mercedes-Benz,EQB,EQB,300 4MATIC 228 CV,2023,31300,39065,N,media autouncle.es (km mediano),37845,-3.1,"k → ajustado (ahora 40470 €, +3,6 %)"
+2026-12-11,Mercedes-Benz,EQB,EQB,250 190 CV,2024,70196,35500,1,anuncio autoscout24,32663,-8.0,"k → ajustado (ahora 34438 €, -3,0 %)"
+2026-12-11,Mercedes-Benz,EQB,EQB,EQB 250+ 190 CV,2024,12239,38900,1,anuncio autoscout24,39731,2.1,"k → ajustado (ahora 41890 €, +7,7 %)"
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2022,52000,41500,1,anuncio autouncle.es,46991,13.2,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2022,31852,48300,1,anuncio autouncle.es,49719,2.9,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2022,57000,43900,1,anuncio autouncle.es,46313,5.5,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2022,59900,42900,1,anuncio autouncle.es,45921,7.0,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2022,40457,51900,1,anuncio autouncle.es,48554,-6.4,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2022,42000,53900,1,anuncio autouncle.es,48345,-10.3,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2022,77984,40000,1,anuncio autouncle.es,42030,5.1,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2022,79900,36900,1,anuncio autouncle.es,41424,12.3,sin cambios
+2026-12-11,BMW,iX,iX,xDrive50 523 CV,2022,70383,52990,1,anuncio motor.es,54886,3.6,sin cambios
+2026-12-11,BMW,iX,iX,xDrive50 523 CV,2022,33574,54800,1,anuncio autouncle.es,61130,11.6,sin cambios
+2026-12-11,BMW,iX,iX,xDrive50 523 CV,2022,76900,52900,1,anuncio autouncle.es,52342,-1.1,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2023,40416,51900,1,anuncio autouncle.es,51073,-1.6,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2023,75738,42460,1,anuncio autouncle.es,44684,5.2,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2023,29100,47500,1,anuncio motor.es,52755,11.1,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2023,22787,51900,1,anuncio motor.es,53693,3.5,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2023,21831,51900,1,anuncio motor.es,53835,3.7,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2023,60000,38850,1,anuncio autouncle.es,48161,24.0,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2023,79526,48900,1,anuncio autouncle.es,43370,-11.3,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2024,29000,50800,1,anuncio autouncle.es,55476,9.2,sin cambios
+2026-12-11,BMW,iX,iX,xDrive40 326 CV,2024,11018,59900,1,anuncio autouncle.es,58411,-2.5,sin cambios
+2026-12-11,BMW,iX,iX,xDrive50 523 CV,2024,29335,64440,1,anuncio autouncle.es,68462,6.2,sin cambios
+2026-12-11,BYD,Seal,Seal,RWD 313 CV,2024,69990,33990,1,anuncio autouncle.es,26403,-22.3,"k → ajustado (ahora 27837 €, -18,1 %)"
+2026-12-11,BYD,Seal,Seal,RWD 313 CV,2024,23825,32490,1,anuncio coches.com,30479,-6.2,"k → ajustado (ahora 32136 €, -1,1 %)"
+2026-12-11,BYD,Seal,Seal,AWD 530 CV,2024,35000,38500,1,anuncio autouncle.es,33339,-13.4,"k → ajustado (ahora 35151 €, -8,7 %)"
+2026-12-11,BYD,Seal,Seal,AWD 530 CV,2024,39000,37900,1,anuncio autouncle.es,32940,-13.1,"k → ajustado (ahora 34730 €, -8,4 %)"
+2026-12-11,BYD,Seal,Seal,RWD 313 CV,2025,16500,36000,1,anuncio autouncle.es,32713,-9.1,"k → ajustado (ahora 34006 €, -5,5 %)"
+2026-12-11,BYD,Seal,Seal,RWD 313 CV,2025,15450,37791,1,anuncio autouncle.es,32814,-13.2,"k → ajustado (ahora 34112 €, -9,7 %)"
+2026-12-11,BYD,Seal,Seal,RWD 313 CV,2025,12395,34900,1,anuncio autouncle.es,33111,-5.1,"k → ajustado (ahora 34420 €, -1,4 %)"
+2026-12-11,BYD,Seal,Seal,RWD 313 CV,2025,14197,40000,1,anuncio autouncle.es,32936,-17.7,"k → ajustado (ahora 34238 €, -14,4 %)"
+2026-12-11,BYD,Seal,Seal,RWD 313 CV,2025,16455,36900,1,anuncio autouncle.es,32717,-11.3,"k → ajustado (ahora 34011 €, -7,8 %)"
+2026-12-11,BYD,Seal,Seal,AWD 530 CV,2025,36091,38900,1,anuncio autouncle.es,34833,-10.5,"k → ajustado (ahora 36210 €, -6,9 %)"
+2026-12-11,BYD,Seal,Seal,AWD 530 CV,2025,9500,37890,1,anuncio autouncle.es,37747,-0.4,"k → ajustado (ahora 39239 €, +3,6 %)"
+2026-12-11,BYD,Seal,Seal,AWD 530 CV,2025,34000,39900,1,anuncio autouncle.es,35062,-12.1,"k → ajustado (ahora 36448 €, -8,7 %)"
+2026-12-11,BYD,Seal,Seal,AWD 530 CV,2025,25091,38490,1,anuncio autouncle.es,36038,-6.4,"k → ajustado (ahora 37463 €, -2,7 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2018,64182,9250,1,anuncio ocasionplus,7509,-18.8,"k → ajustado (ahora 8619 €, -6,8 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2018,18500,9900,1,anuncio coches.net,7509,-24.2,"k → ajustado (ahora 8619 €, -12,9 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2018,36681,10500,1,anuncio autoscout24,7509,-28.5,"k → ajustado (ahora 8619 €, -17,9 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2019,89301,8082,1,anuncio ocasionplus,6843,-15.3,"k → ajustado (ahora 7744 €, -4,2 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2019,41604,10446,1,anuncio ocasionplus,7975,-23.7,"k → ajustado (ahora 9025 €, -13,6 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2019,40000,10990,1,anuncio mundiauto,7975,-27.4,"k → ajustado (ahora 9025 €, -17,9 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2019,87500,8790,1,anuncio autoscout24,6931,-21.1,"k → ajustado (ahora 7843 €, -10,8 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2020,71855,8250,1,anuncio coches.com,7836,-5.0,"k → ajustado (ahora 8743 €, +6,0 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2021,93592,7900,1,anuncio coches.net,6780,-14.2,"k → ajustado (ahora 7458 €, -5,6 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2021,13400,9250,1,anuncio autouncle.es,8996,-2.7,"k → ajustado (ahora 9896 €, +7,0 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2021,35852,9900,1,anuncio spoticar,8873,-10.4,"k → ajustado (ahora 9761 €, -1,4 %)"
+2026-12-11,Peugeot,108,108,1.0 72 CV,2021,94493,7000,1,anuncio autoscout24,6730,-3.9,"k → ajustado (ahora 7404 €, +5,8 %)"
+2026-12-11,Citroën,C1,C1 II,1.0 VTi 68 CV,2018,61481,9990,1,anuncio coches.com,6846,-31.5,"k → ajustado (ahora 7858 €, -21,3 %)"
+2026-12-11,Citroën,C1,C1 II,1.0 VTi 68 CV,2019,66758,8600,N,media autouncle.es (km medio),7189,-16.4,"k → ajustado (ahora 8135 €, -5,4 %)"
+2026-12-11,Citroën,C1,C1 II,1.0 VTi 68 CV,2020,55777,8485,N,media autouncle.es (km medio),7589,-10.6,"k → ajustado (ahora 8467 €, -0,2 %)"
+2026-12-11,Citroën,C1,C1 II,1.0 VTi 68 CV,2021,71773,9490,1,anuncio coches.com,7374,-22.3,"k → ajustado (ahora 8112 €, -14,5 %)"
+2026-12-11,Citroën,C1,C1 II,1.0 VTi 68 CV,2021,29000,9495,1,anuncio coches.com,8318,-12.4,"k → ajustado (ahora 9150 €, -3,6 %)"
+2026-12-11,Citroën,C1,C1 II,1.0 VTi 68 CV,2021,95588,8490,1,anuncio coches.net,6168,-27.3,"k → ajustado (ahora 6785 €, -20,1 %)"
+2026-12-11,Citroën,C1,C1 II,1.0 VTi 68 CV,2021,88000,9490,1,anuncio coches.net,6552,-31.0,"k → ajustado (ahora 7208 €, -24,0 %)"
+2026-12-11,Citroën,C1,C1 II,1.0 VTi 68 CV,2021,32090,11490,1,anuncio coches.com Airscape,8286,-27.9,"k → ajustado (ahora 9115 €, -20,7 %)"
+2026-12-11,Renault,Twingo,Twingo III,1.0 SCe 70 CV,2018,54607,8790,1,anuncio autoscout24,7498,-14.7,"k → ajustado (ahora 8606 €, -2,1 %)"
+2026-12-11,Renault,Twingo,Twingo III,1.0 SCe 70 CV,2018,70000,8975,1,anuncio coches.net,7498,-16.5,"k → ajustado (ahora 8606 €, -4,1 %)"
+2026-12-11,Renault,Twingo,Twingo III,1.0 SCe 70 CV,2018,36158,9900,1,anuncio autouncle.es,7498,-24.3,"k → ajustado (ahora 8606 €, -13,1 %)"
+2026-12-11,Renault,Twingo,Twingo III,1.0 SCe 70 CV,2018,85283,8466,1,anuncio autouncle.es,6911,-18.4,"k → ajustado (ahora 7932 €, -6,3 %)"
+2026-12-11,Renault,Twingo,Twingo III,1.0 SCe 65 CV,2021,73285,7790,1,anuncio coches.com,7645,-1.9,sin cambios
+2026-12-11,Renault,Twingo,Twingo III,1.0 SCe 65 CV,2021,73450,7990,1,anuncio autoscout24,7636,-4.4,sin cambios
+2026-12-11,Renault,Twingo,Twingo III,1.0 SCe 70 CV,2021,73450,9490,1,anuncio coches.net,7983,-15.9,"k → ajustado (ahora 8782 €, -7,5 %)"
+2026-12-11,Renault,Twingo,Twingo III,0.9 TCe 90 CV,2018,33634,10250,1,anuncio coches.net,8802,-14.1,"k → ajustado (ahora 9919 €, -3,2 %)"
+2026-12-11,Renault,Twingo,Twingo III,0.9 TCe 90 CV,2018,41111,8990,1,anuncio autouncle.es,8802,-2.1,"k → ajustado (ahora 9919 €, +10,3 %)"
+2026-12-11,Renault,Twingo,Twingo III,0.9 TCe 90 CV,2018,79186,9300,1,anuncio coches.net,8439,-9.3,"k → ajustado (ahora 9510 €, +2,3 %)"
+2026-12-11,Renault,Twingo,Twingo III,0.9 TCe 90 CV,2018,25192,10990,1,anuncio motor.es,8802,-19.9,"k → ajustado (ahora 9919 €, -9,7 %)"
+2026-12-11,Renault,Twingo,Twingo III,0.9 TCe 90 CV,2019,70849,10900,1,anuncio motor.es,9114,-16.4,"k → ajustado (ahora 10145 €, -6,9 %)"
+2026-12-11,Renault,Twingo,Twingo III,0.9 TCe 90 CV,2019,62436,10900,1,anuncio motor.es,9348,-14.2,"k → ajustado (ahora 10406 €, -4,5 %)"
+2026-12-11,Renault,Twingo,Twingo III,0.9 TCe 90 CV,2019,61000,9790,1,anuncio autouncle.es,9383,-4.2,"k → ajustado (ahora 10445 €, +6,7 %)"
+2026-12-11,Renault,Twingo,Twingo III,0.9 TCe 90 CV,2020,55290,10990,1,anuncio motor.es,9770,-11.1,"k → ajustado (ahora 10742 €, -2,3 %)"
+2026-12-11,Renault,Twingo,Twingo III,Electric 82 CV,2021,26001,10390,1,anuncio coches.com,14814,42.6,"k → ajustado (ahora 13466 €, +29,6 %)"
+2026-12-11,Renault,Twingo,Twingo III,Electric 82 CV,2021,14700,12400,1,anuncio coches.com,14814,19.5,"k → ajustado (ahora 13466 €, +8,6 %)"
+2026-12-11,Renault,Twingo,Twingo III,Electric 82 CV,2021,58000,10500,1,anuncio coches.net,13756,31.0,"k → ajustado (ahora 12505 €, +19,1 %)"
+2026-12-11,Renault,Twingo,Twingo III,Electric 82 CV,2021,42226,9200,1,anuncio coches.net,14366,56.2,"k → ajustado (ahora 13059 €, +41,9 %)"
+2026-12-11,Renault,Twingo,Twingo III,Electric 82 CV,2021,45619,9900,1,anuncio autoscout24,14234,43.8,"k → ajustado (ahora 12940 €, +30,7 %)"
+2026-12-11,Renault,Twingo,Twingo III,Electric 82 CV,2022,50000,10990,1,anuncio coches.com,14390,30.9,"k → ajustado (ahora 13267 €, +20,7 %)"
+2026-12-11,Renault,Twingo,Twingo III,Electric 82 CV,2022,67000,11990,1,anuncio Renault Cádiz,13689,14.2,"k → ajustado (ahora 12621 €, +5,3 %)"
+2026-12-11,Renault,Twingo,Twingo III,Electric 82 CV,2022,29416,12400,1,anuncio autoscout24,15239,22.9,"k → ajustado (ahora 14050 €, +13,3 %)"
+2026-12-11,Renault,Twingo,Twingo III,Electric 82 CV,2022,19101,11999,1,anuncio motor.es,15664,30.5,"k → ajustado (ahora 14442 €, +20,4 %)"
+2026-12-11,Ford,Mondeo,Mondeo V,2.0 TDCi 150 CV,2018,84635,16900,1,anuncio motor.es,16842,-0.3,sin cambios
+2026-12-11,Ford,Mondeo,Mondeo V,2.0 TDCi 150 CV,2018,92100,14990,1,anuncio autouncle.es,16663,11.2,sin cambios
+2026-12-11,Ford,Mondeo,Mondeo V,2.0 TDCi 150 CV,2019,86964,16990,1,anuncio motor.es,17736,4.4,sin cambios
+2026-12-11,Ford,Mondeo,Mondeo V,2.0 TDCi 150 CV,2019,85949,18995,1,anuncio motor.es,17849,-6.0,sin cambios
+2026-12-11,Ford,Mondeo,Mondeo V,2.0 TDCi 150 CV,2019,61000,16990,1,anuncio motor.es,18314,7.8,sin cambios
+2026-12-11,Ford,Mondeo,Mondeo V,2.0 TDCi 150 CV,2019,48000,16990,1,anuncio motor.es,18314,7.8,sin cambios
+2026-12-11,Ford,Mondeo,Mondeo V,2.0 TDCi 150 CV,2020,90594,14999,1,anuncio autohero,17807,18.7,sin cambios
+2026-12-11,Ford,Mondeo,Mondeo V,2.0 TDCi 150 CV,2021,92117,16999,1,anuncio coches.com,18032,6.1,sin cambios
+2026-12-11,Ford,Mondeo,Mondeo V,Hybrid 187 CV,2019,46221,15900,1,anuncio autouncle.es,21063,32.5,sin cambios
+2026-12-11,Ford,Mondeo,Mondeo V,Hybrid 187 CV,2021,96219,15690,1,anuncio autouncle.es,18372,17.1,sin cambios
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2020,67009,10819,1,anuncio ocasionplus,8412,-22.2,"k → ajustado (ahora 9385 €, -13,3 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2020,17324,11990,1,anuncio coches.com,8909,-25.7,"k → ajustado (ahora 9940 €, -17,1 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2022,24143,10900,1,anuncio ocasionplus (1.2 71 CV),9918,-9.0,"k → ajustado (ahora 10757 €, -1,3 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2022,58080,10273,1,anuncio ocasionplus (1.2 71 CV),9020,-12.2,"k → ajustado (ahora 9783 €, -4,8 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2022,39503,12790,1,anuncio coches.com (1.2 71 CV),9512,-25.6,"k → ajustado (ahora 10317 €, -19,3 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2022,43979,12490,1,anuncio coches.com (1.2 71 CV),9393,-24.8,"k → ajustado (ahora 10188 €, -18,4 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2022,66332,12490,1,anuncio coches.com (1.2 71 CV),8802,-29.5,"k → ajustado (ahora 9547 €, -23,6 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2022,94000,11490,1,anuncio coches.com (1.2 71 CV),7223,-37.1,"k → ajustado (ahora 7834 €, -31,8 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2023,76000,10990,1,anuncio mundiauto (1.2 71 CV),8470,-22.9,"k → ajustado (ahora 9057 €, -17,6 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2023,50293,11099,1,anuncio autohero (1.2 71 CV),9421,-15.1,"k → ajustado (ahora 10075 €, -9,2 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2023,43629,11173,1,anuncio ocasionplus (1.2 71 CV),9610,-14.0,"k → ajustado (ahora 10276 €, -8,0 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2023,77696,11290,1,anuncio coches.com (1.2 71 CV),8358,-26.0,"k → ajustado (ahora 8938 €, -20,8 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2023,46461,12490,1,anuncio coches.com (1.2 71 CV),9530,-23.7,"k → ajustado (ahora 10191 €, -18,4 %)"
+2026-12-11,Mitsubishi,Space Star,Space Star (2013),1.2 80 CV,2023,65000,10790,1,anuncio coches.com (1.2 71 CV),9006,-16.5,"k → ajustado (ahora 9631 €, -10,7 %)"
+2026-12-11,SsangYong,Tivoli,Tivoli,1.5 T-GDi 163 CV,2021,49121,12500,1,anuncio ocasionplus,15338,22.7,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.5 T-GDi 163 CV,2021,61327,13490,1,anuncio coches.com,14825,9.9,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.5 T-GDi 163 CV,2021,43551,14490,1,anuncio coches.com,15572,7.5,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.5 T-GDi 163 CV,2021,26790,15523,1,anuncio buscocoches,16115,3.8,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.2 T-GDi 128 CV,2021,40000,12900,1,anuncio coches.com,13850,7.4,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.2 T-GDi 128 CV,2021,32000,12500,1,anuncio coches.net,14146,13.2,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.2 T-GDi 128 CV,2021,49292,13490,1,anuncio coches.com,13506,0.1,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.2 T-GDi 128 CV,2021,83000,13600,1,anuncio coches.net,11615,-14.6,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.5 T-GDi 163 CV,2022,69957,14390,1,anuncio coches.com,14829,3.1,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.5 T-GDi 163 CV,2022,42062,15490,1,anuncio coches.net,16086,3.8,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.5 T-GDi 163 CV,2022,56938,15800,1,anuncio coches.com,15415,-2.4,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.5 T-GDi 163 CV,2022,39770,17200,1,anuncio coches.net,16189,-5.9,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.5 T-GDi 163 CV,2022,82140,13890,1,anuncio coches.com,13550,-2.4,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.2 T-GDi 128 CV,2022,22900,13800,1,anuncio coches.net,14932,8.2,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.2 T-GDi 128 CV,2022,47500,13500,1,anuncio coches.net,13955,3.4,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.2 T-GDi 128 CV,2022,27530,13950,1,anuncio autoscout24,14748,5.7,sin cambios
+2026-12-11,SsangYong,Tivoli,Tivoli,1.2 T-GDi 128 CV,2022,19658,15650,1,anuncio motoreto,15060,-3.8,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,1.6 114 CV,2019,47083,16990,1,anuncio coches.com,17394,2.4,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,1.6 114 CV,2019,51079,17490,1,anuncio coches.com,17394,-0.5,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,1.6 114 CV,2019,82000,19500,1,anuncio coches.net,15698,-19.5,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,2.0 156 CV,2019,47153,18499,1,anuncio buscocoches,19481,5.3,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,2.0 156 CV,2019,56000,21500,1,anuncio coches.net,19481,-9.4,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,2.0 e-Boxer 150 CV,2020,53500,15990,1,anuncio autouncle.es,23669,48.0,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,2.0 e-Boxer 150 CV,2022,39000,22900,1,anuncio coches.net,25837,12.8,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,2.0 e-Boxer 150 CV,2022,72900,23000,1,anuncio autoscout24,23126,0.5,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,1.6 114 CV,2022,70211,17900,1,anuncio ocasionplus,18108,1.2,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,1.6 114 CV,2022,98242,17264,1,anuncio ocasionplus,14502,-16.0,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,1.6 114 CV,2022,79781,16990,1,anuncio coches.com,16877,-0.7,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,1.6 114 CV,2022,55680,17990,1,anuncio coches.com,18925,5.2,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,1.6 114 CV,2022,83251,16990,1,anuncio coches.com,16431,-3.3,sin cambios
+2026-12-11,Subaru,Impreza y XV,XV II,1.6 114 CV,2022,39000,19499,1,anuncio coches.net,19844,1.8,sin cambios
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2023,15788,40490,1,anuncio coches.com,37484,-7.4,"k → ajustado (ahora 40084 €, -1,0 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2023,29706,42820,1,anuncio autouncle.es,36067,-15.8,"k → ajustado (ahora 38569 €, -9,9 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2023,14640,37850,1,anuncio autoscout24,37600,-0.7,"k → ajustado (ahora 40209 €, +6,2 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2023,43000,38500,1,anuncio coches.net,34713,-9.8,"k → ajustado (ahora 37121 €, -3,6 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2023,9000,40500,1,anuncio coches.net,38175,-5.7,"k → ajustado (ahora 40823 €, +0,8 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2023,19000,42990,1,anuncio coches.net,37157,-13.6,"k → ajustado (ahora 39734 €, -7,6 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2023,14700,43900,1,anuncio coches.net,37594,-14.4,"k → ajustado (ahora 40202 €, -8,4 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2023,33420,39990,1,anuncio coches.net,35688,-10.8,"k → ajustado (ahora 38164 €, -4,6 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2024,13000,49990,1,anuncio coches.net,37415,-25.2,"k → ajustado (ahora 39448 €, -21,1 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2024,4000,49999,1,anuncio coches.net,38361,-23.3,"k → ajustado (ahora 40446 €, -19,1 %)"
+2026-12-11,Toyota,GT86 y GR86,GR86,2.4 Bóxer 234 CV,2024,30000,45000,1,anuncio coches.net,35628,-20.8,"k → ajustado (ahora 37564 €, -16,5 %)"
+2026-12-11,Smart,ForTwo y ForFour,ForTwo y ForFour 453,EQ 82 CV,2019,55545,11900,N,media autouncle.es ForTwo EQ (km medio),13620,14.5,"k → ajustado (ahora 12036 €, +1,1 %)"
+2026-12-11,Smart,ForTwo y ForFour,ForTwo y ForFour 453,EQ 82 CV,2021,38482,14350,N,media autouncle.es ForTwo EQ (km medio),15334,6.9,"k → ajustado (ahora 13939 €, -2,9 %)"
+2026-12-11,Smart,ForTwo y ForFour,ForTwo y ForFour 453,EQ 82 CV,2020,34086,11990,N,media autouncle.es ForFour EQ (km medio),14602,21.8,"k → ajustado (ahora 13088 €, +9,2 %)"
+2026-12-11,Smart,ForTwo y ForFour,ForTwo y ForFour 453,EQ 82 CV,2021,36368,13990,1,anuncio coches.net,15420,10.2,"k → ajustado (ahora 14018 €, +0,2 %)"
+2026-12-11,Smart,ForTwo y ForFour,ForTwo y ForFour 453,EQ 82 CV,2021,30700,14500,1,anuncio coches.net,15652,7.9,"k → ajustado (ahora 14228 €, -1,9 %)"
+2026-12-11,Smart,ForTwo y ForFour,ForTwo y ForFour 453,EQ 82 CV,2021,41000,11990,1,anuncio coches.net,15231,27.0,"k → ajustado (ahora 13846 €, +15,5 %)"
+2026-12-11,Smart,ForTwo y ForFour,ForTwo y ForFour 453,EQ 82 CV,2021,61757,10990,1,anuncio clicars,14384,30.9,"k → ajustado (ahora 13075 €, +19,0 %)"
+2026-12-11,Skoda,Superb,Superb IV,2.0 TDI 150 CV,2025,30000,35990,1,anuncio coches.com,37742,4.9,sin cambios
+2026-12-11,Skoda,Superb,Superb IV,2.0 TDI 150 CV,2024,79825,27950,1,anuncio coches.com,31015,11.0,sin cambios
+2026-12-11,Skoda,Superb,Superb IV,1.5 TSI 150 CV,2024,31654,28099,1,anuncio autohero,36588,30.2,"k → ajustado (ahora 34948 €, +24,4 %)"
+2026-12-11,Skoda,Superb,Superb IV,1.5 TSI 150 CV,2024,25000,33490,1,anuncio coches.com Combi,37310,11.4,"k → ajustado (ahora 35637 €, +6,4 %)"
+2026-12-11,Skoda,Superb,Superb IV,1.5 TSI 150 CV,2025,29500,33990,1,anuncio coches.com Combi,37273,9.7,"k → ajustado (ahora 36041 €, +6,0 %)"
+2026-12-11,Skoda,Superb,Superb IV,1.5 TSI 150 CV,2025,27620,32900,1,anuncio coches.com,37488,13.9,"k → ajustado (ahora 36250 €, +10,2 %)"
+2026-12-11,Volkswagen,ID.7,ID.7,Pro 286 CV,2024,39900,38900,1,anuncio autouncle.es,40012,2.9,sin cambios
+2026-12-11,Volkswagen,ID.7,ID.7,Pro 286 CV,2024,29700,38900,1,anuncio autouncle.es,41253,6.0,sin cambios
+2026-12-11,Volkswagen,ID.7,ID.7,Pro 286 CV,2024,56007,25650,1,anuncio autouncle.es,38054,48.4,sin cambios
+2026-12-11,Volkswagen,ID.7,ID.7,Pro 286 CV,2025,23000,38990,1,anuncio autouncle.es,43147,10.7,sin cambios
+2026-12-11,Suzuki,S-Cross,SX4 S-Cross,1.4 Boosterjet 140 CV,2019,93491,18350,1,anuncio ocasionplus,13612,-25.8,"k → ajustado (ahora 15404 €, -16,1 %)"
+2026-12-11,Suzuki,S-Cross,SX4 S-Cross,1.4 Boosterjet 140 CV,2019,72765,16490,1,anuncio autouncle.es,15675,-4.9,"k → ajustado (ahora 17738 €, +7,6 %)"
+2026-12-11,Suzuki,S-Cross,SX4 S-Cross,1.4 Boosterjet 140 CV,2020,41636,20900,1,anuncio ocasionplus,17447,-16.5,"k → ajustado (ahora 19466 €, -6,9 %)"
+2026-12-11,Honda,HR-V,HR-V II,1.5 130 CV,2021,56356,18995,1,anuncio coches.com,16021,-15.7,"k → ajustado (ahora 17623 €, -7,2 %)"
+2026-12-11,Honda,HR-V,HR-V II,1.5 130 CV,2019,71283,17990,1,anuncio ocasionplus,14734,-18.1,"k → ajustado (ahora 16674 €, -7,3 %)"
+2026-12-11,Honda,HR-V,HR-V II,1.5 130 CV,2018,95373,16100,1,anuncio ocasionplus,12332,-23.4,"k → ajustado (ahora 14155 €, -12,1 %)"
+2026-12-11,Honda,HR-V,HR-V II,1.5 130 CV,2018,77278,15833,1,anuncio autouncle.es,13912,-12.1,"k → ajustado (ahora 15967 €, +0,8 %)"
+2026-12-11,Porsche,Panamera,Panamera 971,4 E-Hybrid (enchufable) 462 CV,2018,51568,62990,1,anuncio coches.com,67485,7.1,sin cambios
+2026-12-11,Porsche,Panamera,Panamera 971,4 E-Hybrid (enchufable) 462 CV,2019,64271,62190,1,anuncio coches.com,71325,14.7,sin cambios
+2026-12-11,Porsche,Panamera,Panamera 971,4 E-Hybrid (enchufable) 462 CV,2018,70400,67700,1,anuncio autouncle.es,67485,-0.3,sin cambios
+2026-12-11,Porsche,Panamera,Panamera 971,4 E-Hybrid (enchufable) 462 CV,2018,69000,69000,1,anuncio autouncle.es,67485,-2.2,sin cambios
+2026-12-11,Porsche,Panamera,Panamera 971,4 E-Hybrid (enchufable) 462 CV,2019,73800,69990,1,anuncio autouncle.es,68584,-2.0,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,220d 194 CV,2021,89000,41800,1,anuncio autouncle.es,41648,-0.4,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,220d 194 CV,2021,96000,45500,1,anuncio autouncle.es,39564,-13.0,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,220d 194 CV,2022,93000,39500,1,anuncio autouncle.es,41024,3.9,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,220d 194 CV,2022,84574,48400,1,anuncio autouncle.es,43738,-9.6,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,220d 194 CV,2022,41160,48200,1,anuncio autouncle.es,52414,8.7,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,220d 194 CV,2023,36000,53999,1,anuncio autouncle.es,54508,0.9,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,300d 265 CV,2022,98802,43500,1,anuncio autouncle.es,42511,-2.3,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,300d 265 CV,2022,50000,52000,1,anuncio autouncle.es,55582,6.9,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,300d 265 CV,2022,55000,51950,1,anuncio autouncle.es,54832,5.5,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,300d 265 CV,2022,81265,50990,1,anuncio autouncle.es,48644,-4.6,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,300d 265 CV,2022,91000,53900,1,anuncio autouncle.es,45240,-16.1,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,300d 265 CV,2023,30000,59425,1,anuncio autouncle.es,60154,1.2,sin cambios
+2026-12-11,Mercedes-Benz,CLS,CLS C257,300d 265 CV,2023,38000,59900,1,anuncio autouncle.es,58856,-1.7,sin cambios
+2026-12-11,Land Rover,Range Rover Sport,Range Rover Sport L494,TDV6 3.0 258 CV,2020,90100,53950,1,anuncio motor.es (SDV6 249 CV),43432,-19.5,sin cambios
+2026-12-11,Lexus,IS,IS (2020),2.5 Hybrid 223 CV,,,,,"un solo anuncio ≤100.000 km (2020, 70.000 km)",,,sin datos
+2026-12-11,Volkswagen,Caddy,Caddy IV,2.0 TDI 102 CV,,,,,4 anuncios muy dispersos (−24 % a −1 %),,,sin cambios (repetir)
+2026-12-11,Land Rover,Range Rover Sport,Range Rover Sport L494,P400e / SDV6,,,,,un solo anuncio ≤100.000 km,,,sin datos
+2026-12-11,Porsche,Panamera,Panamera 971,2.9 V6 330 CV,,,,,sin anuncios del Panamera base,,,sin datos
