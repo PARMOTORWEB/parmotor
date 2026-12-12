@@ -1728,3 +1728,232 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-11,Volkswagen,Caddy,Caddy IV,2.0 TDI 102 CV,,,,,4 anuncios muy dispersos (−24 % a −1 %),,,sin cambios (repetir)
 2026-12-11,Land Rover,Range Rover Sport,Range Rover Sport L494,P400e / SDV6,,,,,un solo anuncio ≤100.000 km,,,sin datos
 2026-12-11,Porsche,Panamera,Panamera 971,2.9 V6 330 CV,,,,,sin anuncios del Panamera base,,,sin datos
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2018,88777,11399,1,anuncio autouncle,11253,-1.3,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2018,69100,12500,1,anuncio autouncle,12498,0,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2018,91462,9676,1,anuncio ocasionplus,11049,14.2,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2018,98417,10990,1,anuncio autouncle,10520,-4.3,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2017,92367,11945,1,anuncio ocasionplus,10597,-11.3,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2017,91172,8990,1,anuncio autouncle,10681,18.8,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2017,69306,10780,1,anuncio autouncle,11548,7.1,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2017,99349,9499,1,anuncio autouncle,10106,6.4,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2019,56638,11991,1,anuncio ocasionplus,13526,12.8,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2019,23793,12046,1,anuncio ocasionplus,13526,12.3,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2019,39247,11990,1,anuncio autouncle,13526,12.8,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2019,86639,11500,1,anuncio autouncle,11825,2.8,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2016,82011,9980,1,anuncio autouncle,10670,6.9,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2016,52620,10990,1,anuncio autouncle,10670,-2.9,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.4 Turbo 140 CV,2015,90158,8990,1,anuncio autouncle,9859,9.7,sin cambios
+2026-12-12,Opel,Mokka,Mokka (2012),1.6 CDTi 136 CV,2018,76450,11667,1,anuncio ocasionplus,13501,15.7,"k modelo→1,2 (ahora 5,6 %)"
+2026-12-12,Opel,Mokka,Mokka (2012),1.6 CDTi 136 CV,2017,62980,13417,1,anuncio ocasionplus,12475,-7,"k modelo→1,2 (ahora -16 %)"
+2026-12-12,Opel,Mokka,Mokka (2012),1.6 CDTi 136 CV,2019,83000,10990,1,anuncio autouncle,14503,32,"k modelo→1,2 (ahora 21,5 %)"
+2026-12-12,Opel,Mokka,Mokka (2012),1.6 CDTi 136 CV,2016,76000,12000,1,anuncio autouncle,11527,-3.9,"k modelo→1,2 (ahora -14 %)"
+2026-12-12,Opel,Mokka,Mokka (2012),1.6 CDTi 136 CV,2015,99081,8900,1,anuncio autouncle,10650,19.7,"k modelo→1,2 (ahora 6,1 %)"
+2026-12-12,Seat,Toledo,Toledo IV,1.6 TDI 105 CV,2016,51357,9713,1,anuncio autouncle (115 CV),10925,12.5,sin cambios
+2026-12-12,Seat,Toledo,Toledo IV,1.6 TDI 105 CV,2016,91800,9510,9,media autouncle (mezcla TDI),10925,14.9,sin cambios
+2026-12-12,Skoda,Rapid,Rapid,1.0 TSI 110 CV,2018,82000,13500,1,anuncio motor.es (95 CV),11234,-16.8,sin cambios
+2026-12-12,Skoda,Rapid,Rapid,1.0 TSI 110 CV,2018,83700,13900,1,anuncio autouncle (95 CV),11110,-20.1,sin cambios
+2026-12-12,Skoda,Rapid,Rapid,1.0 TSI 110 CV,2019,35000,13990,1,anuncio autouncle,12634,-9.7,sin cambios
+2026-12-12,Skoda,Rapid,Rapid,1.0 TSI 110 CV,2018,99100,10459,28,media autouncle (mezcla),9992,-4.5,sin cambios
+2026-12-12,Skoda,Rapid,Rapid,1.2 TSI 105 CV,2017,69400,11750,1,anuncio motor.es (110 CV),10602,-9.8,sin cambios
+2026-12-12,Skoda,Rapid,Rapid,1.6 TDI 116 CV,2017,89011,10950,1,anuncio motor.es,11891,8.6,sin cambios
+2026-12-12,Hyundai,i10,i10 II,1.0 66 CV,2019,65454,9600,44,media autouncle (mezcla),7213,-24.9,"k modelo→0,8 (ahora -15 %)"
+2026-12-12,Hyundai,i10,i10 II,1.0 66 CV,2019,42288,9082,1,anuncio autouncle,7305,-19.6,"k modelo→0,8 (ahora -9 %)"
+2026-12-12,Hyundai,i10,i10 II,1.0 66 CV,2019,49564,8470,1,anuncio autouncle,7305,-13.8,"k modelo→0,8 (ahora -2,4 %)"
+2026-12-12,Hyundai,i10,i10 II,1.0 66 CV,2019,86000,9490,1,anuncio autouncle,6415,-32.4,"k modelo→0,8 (ahora -23,5 %)"
+2026-12-12,Hyundai,i10,i10 II,1.0 66 CV,2019,53175,9299,1,anuncio autouncle,7305,-21.4,"k modelo→0,8 (ahora -11,1 %)"
+2026-12-12,Hyundai,i10,i10 II,1.0 66 CV,2018,90269,8390,1,anuncio autouncle,6102,-27.3,"k modelo→0,8 (ahora -16,5 %)"
+2026-12-12,Hyundai,i10,i10 II,1.0 66 CV,2017,44200,9190,1,anuncio autouncle,6416,-30.2,"k modelo→0,8 (ahora -18,7 %)"
+2026-12-12,Hyundai,i10,i10 II,1.0 66 CV,2016,55300,8120,1,anuncio autouncle,6013,-25.9,"k modelo→0,8 (ahora -12,6 %)"
+2026-12-12,Hyundai,i10,i10 II,1.0 66 CV,2016,42574,8099,1,anuncio autouncle,6013,-25.8,"k modelo→0,8 (ahora -12,3 %)"
+2026-12-12,Hyundai,i10,i10 II,1.2 87 CV,2019,66948,9273,1,anuncio autouncle,8211,-11.5,"k modelo→0,8 (ahora 0,2 %)"
+2026-12-12,Hyundai,i10,i10 II,1.2 87 CV,2016,48014,8699,1,anuncio coches.com,6872,-21,"k modelo→0,8 (ahora -6,7 %)"
+2026-12-12,Hyundai,i10,i10 II,1.2 87 CV,2016,52465,7500,1,anuncio autouncle,6872,-8.4,"k modelo→0,8 (ahora 8,2 %)"
+2026-12-12,Seat,Mii,Mii,1.0 75 CV,2019,60000,8276,15,media autouncle (mezcla),8474,2.4,sin cambios
+2026-12-12,Seat,Mii,Mii,1.0 75 CV,2019,46788,8173,1,anuncio autouncle,8474,3.7,sin cambios
+2026-12-12,Seat,Mii,Mii,1.0 75 CV,2019,60010,8091,1,anuncio ocasionplus,8474,4.7,sin cambios
+2026-12-12,Seat,Mii,Mii,1.0 75 CV,2019,32395,7799,1,anuncio autouncle,8474,8.7,sin cambios
+2026-12-12,Seat,Mii,Mii,1.0 60 CV,2016,89500,6687,9,media autouncle (mezcla),6397,-4.3,sin cambios
+2026-12-12,Seat,Mii,Mii,1.0 60 CV,2015,86700,6765,12,media autouncle (mezcla),6225,-8,sin cambios
+2026-12-12,Seat,Mii,Mii,electric 83 CV,2020,75000,10500,1,anuncio autouncle,13139,25.1,"k modelo→0,95 (ahora 14,3 %)"
+2026-12-12,Seat,Mii,Mii,electric 83 CV,2020,77690,9800,1,anuncio autouncle,12901,31.6,"k modelo→0,95 (ahora 20,3 %)"
+2026-12-12,Seat,Mii,Mii,electric 83 CV,2020,57000,10500,1,anuncio autouncle,14072,34,"k modelo→0,95 (ahora 22,5 %)"
+2026-12-12,Seat,Mii,Mii,electric 83 CV,2020,75037,10299,1,anuncio motor.es,13136,27.5,"k modelo→0,95 (ahora 16,5 %)"
+2026-12-12,Seat,Mii,Mii,electric 83 CV,2020,61394,10999,1,anuncio motor.es,13906,26.4,"k modelo→0,95 (ahora 15,5 %)"
+2026-12-12,Ford,C-Max,C-Max II,1.0 EcoBoost 125 CV,2019,97900,11093,29,media autouncle (mezcla),10403,-6.2,sin cambios
+2026-12-12,Ford,C-Max,C-Max II,1.0 EcoBoost 125 CV,2018,94200,10656,65,media autouncle (mezcla),10348,-2.9,sin cambios
+2026-12-12,Ford,C-Max,C-Max II,1.0 EcoBoost 125 CV,2018,89463,9899,1,anuncio autouncle,10692,8,sin cambios
+2026-12-12,Ford,C-Max,C-Max II,1.0 EcoBoost 125 CV,2018,70589,9167,1,anuncio autouncle,11930,30.1,sin cambios
+2026-12-12,Ford,C-Max,C-Max II,1.0 EcoBoost 125 CV,2018,76000,8690,1,anuncio autouncle,11669,34.3,sin cambios
+2026-12-12,Ford,C-Max,C-Max II,1.0 EcoBoost 125 CV,2017,83691,10500,1,anuncio autouncle,10698,1.9,sin cambios
+2026-12-12,Ford,C-Max,C-Max II,1.0 EcoBoost 125 CV,2017,74160,9490,1,anuncio autouncle,11023,16.2,sin cambios
+2026-12-12,Ford,C-Max,C-Max II,1.0 EcoBoost 125 CV,2017,90876,9000,1,anuncio autouncle,10216,13.5,sin cambios
+2026-12-12,Ford,C-Max,C-Max II,1.0 EcoBoost 125 CV,2019,95734,10437,1,anuncio ocasionplus,10573,1.3,sin cambios
+2026-12-12,Volkswagen,Golf Plus y Sportsvan,Golf Sportsvan,1.0 TSI 110 CV,2018,92168,15290,1,anuncio ocasionplus (contado),13273,-13.2,sin cambios
+2026-12-12,Volkswagen,Golf Plus y Sportsvan,Golf Sportsvan,1.6 TDI 110 CV,2018,92000,16200,1,anuncio autouncle (115 CV),16174,-0.2,sin cambios
+2026-12-12,Fiat,500L,500L,1.4 95 CV,2021,68400,12818,9,media autouncle (mezcla),10387,-19,"k modelo→0,95 (ahora -10,9 %)"
+2026-12-12,Fiat,500L,500L,1.4 95 CV,2020,76300,10970,9,media autouncle (mezcla),9561,-12.8,"k modelo→0,95 (ahora -2,8 %)"
+2026-12-12,Fiat,500L,500L,1.4 95 CV,2019,74900,10347,11,media autouncle (mezcla),9303,-10.1,"k modelo→0,95 (ahora 1,7 %)"
+2026-12-12,Fiat,500L,500L,1.4 95 CV,2017,99600,9027,22,media autouncle (mezcla),7337,-18.7,"k modelo→0,95 (ahora -5,4 %)"
+2026-12-12,Fiat,500L,500L,1.4 95 CV,2019,20390,10699,1,anuncio autouncle,9837,-8.1,"k modelo→0,95 (ahora 4 %)"
+2026-12-12,Fiat,500L,500L,1.3 Multijet 95 CV,2019,94558,8850,1,anuncio autouncle,10175,15,sin cambios
+2026-12-12,Fiat,500L,500L,1.3 Multijet 95 CV,2017,99746,10990,1,anuncio autouncle,9373,-14.7,sin cambios
+2026-12-12,Fiat,500L,500L,1.6 Multijet 120 CV,2018,96804,11990,1,anuncio autouncle,10853,-9.5,sin cambios
+2026-12-12,Dacia,Logan,Logan II,MCV 0.9 TCe 90 CV,2020,64100,10303,9,media autouncle,8742,-15.2,"k modelo→0,75 (ahora -8,7 %)"
+2026-12-12,Dacia,Logan,Logan II,MCV 0.9 TCe 90 CV,2019,88000,8397,12,media autouncle,7524,-10.4,"k modelo→0,75 (ahora -2,7 %)"
+2026-12-12,Dacia,Logan,Logan II,MCV 0.9 TCe 90 CV,2019,79000,7900,1,anuncio autouncle,8000,1.3,"k modelo→0,75 (ahora 10 %)"
+2026-12-12,Dacia,Logan,Logan II,MCV 0.9 TCe 90 CV,2019,73230,8390,1,anuncio autouncle,8305,-1,"k modelo→0,75 (ahora 7,5 %)"
+2026-12-12,Dacia,Logan,Logan II,MCV 0.9 TCe 90 CV,2018,59000,8700,1,anuncio autouncle,8220,-5.5,"k modelo→0,75 (ahora 3,6 %)"
+2026-12-12,Dacia,Logan,Logan II,MCV 0.9 TCe 90 CV,2019,71755,9485,1,anuncio autouncle,8383,-11.6,"k modelo→0,75 (ahora -4 %)"
+2026-12-12,Dacia,Logan,Logan II,MCV 0.9 TCe 90 CV,2020,77110,9890,1,anuncio autouncle,8203,-17.1,"k modelo→0,75 (ahora -10,8 %)"
+2026-12-12,Citroën,C4 Picasso y SpaceTourer,C4 Picasso II,1.2 PureTech 130 CV,2018,96400,10159,9,media autouncle,11158,9.8,"k modelo→1,2 (ahora 0,2 %)"
+2026-12-12,Citroën,C4 Picasso y SpaceTourer,C4 Picasso II,1.2 PureTech 130 CV,2019,90000,10504,9,media autouncle,12074,14.9,"k modelo→1,2 (ahora 5,8 %)"
+2026-12-12,Citroën,C4 Picasso y SpaceTourer,C4 Picasso II,1.2 PureTech 130 CV,2020,91500,11909,9,media autouncle,12328,3.5,"k modelo→1,2 (ahora -3,8 %)"
+2026-12-12,Citroën,C4 Picasso y SpaceTourer,C4 Picasso II,1.2 PureTech 130 CV,2021,83300,12026,9,media autouncle,13521,12.4,"k modelo→1,2 (ahora 5,5 %)"
+2026-12-12,Citroën,C4 Picasso y SpaceTourer,C4 Picasso II,1.2 PureTech 130 CV,2021,70266,11809,4,anuncios autouncle,14835,25.6,"k modelo→1,2 (ahora 17,9 %)"
+2026-12-12,Renault,Talisman,Talisman,1.6 dCi 130 CV,2018,66911,17690,1,anuncio ocasionplus (contado),15583,-11.9,sin cambios
+2026-12-12,Renault,Talisman,Talisman,1.6 dCi 130 CV,2018,96000,13500,1,anuncio autouncle,15048,11.5,sin cambios
+2026-12-12,Renault,Talisman,Talisman,1.7 Blue dCi 150 CV,2019,98028,18200,1,anuncio ocasionplus (160 CV contado),16331,-10.3,sin cambios
+2026-12-12,Kia,Optima,Optima,1.7 CRDi 141 CV,2018,70000,13990,1,anuncio autouncle,14878,6.3,sin cambios
+2026-12-12,Kia,Optima,Optima,1.7 CRDi 141 CV,2018,85940,13790,1,anuncio autouncle,14878,7.9,sin cambios
+2026-12-12,Kia,Optima,Optima,1.7 CRDi 141 CV,2017,79000,13850,1,anuncio autouncle,13748,-0.7,sin cambios
+2026-12-12,Kia,Optima,Optima,1.7 CRDi 141 CV,2017,91924,14490,1,anuncio autouncle,13748,-5.1,sin cambios
+2026-12-12,Kia,Optima,Optima,PHEV (enchufable) 205 CV,2020,85190,21590,1,anuncio ocasionplus (contado),19206,-11,sin cambios
+2026-12-12,Alfa Romeo,Giulietta,Giulietta,1.4 TB 120 CV,2017,54841,11699,1,anuncio autohero,11023,-5.8,sin cambios
+2026-12-12,Alfa Romeo,Giulietta,Giulietta,1.4 TB 120 CV,2019,53539,13142,1,anuncio autouncle,12911,-1.8,sin cambios
+2026-12-12,Alfa Romeo,Giulietta,Giulietta,1.4 TB 120 CV,2020,83000,11750,1,anuncio autouncle,11979,1.9,sin cambios
+2026-12-12,Honda,Jazz,Jazz III,1.3 102 CV,2017,49581,13950,1,anuncio coches.com,10481,-24.9,"k modelo→0,7 (ahora -12,5 %)"
+2026-12-12,Honda,Jazz,Jazz III,1.3 102 CV,2017,97037,13000,1,anuncio coches.com,9320,-28.3,"k modelo→0,7 (ahora -16,5 %)"
+2026-12-12,Honda,Jazz,Jazz III,1.3 102 CV,2018,73741,13750,1,anuncio coches.com,10989,-20.1,"k modelo→0,7 (ahora -8,3 %)"
+2026-12-12,Honda,Jazz,Jazz III,1.3 102 CV,2019,76652,14290,1,anuncio coches.com,10950,-23.4,"k modelo→0,7 (ahora -13,3 %)"
+2026-12-12,Audi,Q3,Q3 8U,1.4 TFSI 150 CV,2015,93487,17990,1,anuncio autouncle,14996,-16.6,"k modelo→0,9 (ahora -6 %)"
+2026-12-12,Audi,Q3,Q3 8U,1.4 TFSI 150 CV,2016,77537,19300,1,anuncio autouncle,16254,-15.8,"k modelo→0,9 (ahora -5,9 %)"
+2026-12-12,Audi,Q3,Q3 8U,1.4 TFSI 150 CV,2017,82660,17590,1,anuncio autouncle,17021,-3.2,"k modelo→0,9 (ahora 7,1 %)"
+2026-12-12,Audi,Q3,Q3 8U,1.4 TFSI 150 CV,2017,59164,19213,1,anuncio autouncle,17426,-9.3,"k modelo→0,9 (ahora 0,4 %)"
+2026-12-12,Audi,Q3,Q3 8U,2.0 TDI 150 CV,2016,57010,18990,1,anuncio autouncle,16818,-11.4,"k modelo→0,9 (ahora -1,1 %)"
+2026-12-12,Audi,Q3,Q3 8U,2.0 TDI 150 CV,2017,85919,20700,1,anuncio autouncle (quattro),18030,-12.9,"k modelo→0,9 (ahora -3,6 %)"
+2026-12-12,Audi,Q3,Q3 8U,2.0 TDI 150 CV,2018,87030,23900,1,anuncio autouncle (quattro),19330,-19.1,"k modelo→0,9 (ahora -11,3 %)"
+2026-12-12,Audi,A6,A6 C7,2.0 TDI 190 CV,2018,50043,22408,1,anuncio autouncle,24210,8,sin cambios
+2026-12-12,Audi,A6,A6 C7,2.0 TDI 190 CV,2018,83395,22547,1,anuncio autouncle,24210,7.4,sin cambios
+2026-12-12,Mercedes-Benz,GLA,GLA X156,GLA 180 122 CV,2017,87500,18039,9,media autouncle,16215,-10.1,"k modelo→0,9 (ahora 4,6 %)"
+2026-12-12,Mercedes-Benz,GLA,GLA X156,GLA 180 122 CV,2018,99000,19667,9,media autouncle,15454,-21.4,"k modelo→0,9 (ahora -9,8 %)"
+2026-12-12,Mercedes-Benz,GLA,GLA X156,GLA 180 122 CV,2019,99000,19740,9,media autouncle,15870,-19.6,"k modelo→0,9 (ahora -9 %)"
+2026-12-12,Mercedes-Benz,GLA,GLA X156,GLA 200 d 136 CV,2017,81322,18490,1,anuncio ocasionplus (contado),18747,1.4,sin cambios
+2026-12-12,Mercedes-Benz,GLA,GLA X156,GLA 200 d 136 CV,2017,82990,20090,1,anuncio ocasionplus (contado),18747,-6.7,sin cambios
+2026-12-12,Mercedes-Benz,GLA,GLA X156,GLA 200 d 136 CV,2017,72655,21099,1,anuncio autohero,18747,-11.1,sin cambios
+2026-12-12,Mercedes-Benz,GLA,GLA X156,GLA 220 d 177 CV,2016,93558,19799,1,anuncio autouncle,19393,-2.1,sin cambios
+2026-12-12,Mercedes-Benz,GLA,GLA X156,GLA 220 d 177 CV,2018,74086,22500,1,anuncio coches.com,22501,0,sin cambios
+2026-12-12,Mercedes-Benz,GLA,GLA X156,GLA 220 d 177 CV,2018,99000,23200,1,anuncio coches.net,21317,-8.1,sin cambios
+2026-12-12,Mercedes-Benz,Clase B,Clase B W246,B 180 d 109 CV,2015,48000,15900,1,anuncio coches.net,12607,-20.7,"k modelo→1 (ahora -10,6 %)"
+2026-12-12,Mercedes-Benz,Clase B,Clase B W246,B 180 d 109 CV,2017,64499,16390,1,anuncio ocasionplus (contado),14766,-9.9,"k modelo→1 (ahora -0,3 %)"
+2026-12-12,Mercedes-Benz,Clase B,Clase B W246,B 180 d 109 CV,2017,54975,18500,1,anuncio ocasionplus (contado),14766,-20.2,"k modelo→1 (ahora -11,7 %)"
+2026-12-12,Mercedes-Benz,Clase B,Clase B W246,B 180 d 109 CV,2017,97050,15099,1,anuncio autohero,14766,-2.2,"k modelo→1 (ahora 8,2 %)"
+2026-12-12,Mercedes-Benz,Clase B,Clase B W246,B 200 d 136 CV,2016,93886,17799,1,anuncio coches.com,15055,-15.4,sin cambios
+2026-12-12,Mercedes-Benz,Clase B,Clase B W246,B 200 d 136 CV,2016,97691,16190,1,anuncio autoscout24,15055,-7,sin cambios
+2026-12-12,Mercedes-Benz,Clase B,Clase B W246,B 200 d 136 CV,2018,81335,16099,1,anuncio coches.com,17634,9.5,sin cambios
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218i 136 CV,2018,61000,19990,1,anuncio autouncle,19928,-0.3,"k modelo→0,9 (ahora 9,3 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218i 136 CV,2018,60000,19990,1,anuncio autouncle,19928,-0.3,"k modelo→0,9 (ahora 9,3 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218i 136 CV,2017,99000,17490,1,anuncio coches.net,16307,-6.8,"k modelo→0,9 (ahora 3,2 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218i 136 CV,2019,75509,23546,1,anuncio autouncle (Cabrio),20126,-14.5,"k modelo→0,9 (ahora -7,2 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218i 136 CV,2019,80680,21990,1,anuncio autouncle (Cabrio),19454,-11.5,"k modelo→0,9 (ahora -3,9 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218i 136 CV,2019,87500,22900,1,anuncio autouncle (Cabrio),18567,-18.9,"k modelo→0,9 (ahora -12 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218i 136 CV,2021,90125,23150,1,anuncio autouncle (Cabrio),19026,-17.8,"k modelo→0,9 (ahora -12,4 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218i 136 CV,2021,95966,22350,1,anuncio autouncle (Cabrio),18153,-18.8,"k modelo→0,9 (ahora -13,4 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218d 150 CV,2018,93000,20600,1,anuncio autouncle,20802,1,sin cambios
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218d 150 CV,2019,87348,21082,1,anuncio autouncle,21900,3.9,sin cambios
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218d 150 CV,2021,75635,20900,1,anuncio autouncle,24310,16.3,sin cambios
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,218d 150 CV,2016,49280,18990,1,anuncio autouncle (Cabrio),18395,-3.1,sin cambios
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,220i 184 CV,2018,65000,25900,1,anuncio autouncle,23042,-11,"k modelo→0,9 (ahora -2,5 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,220i 184 CV,2018,89000,26900,1,anuncio autouncle (Cabrio),20715,-23,"k modelo→0,9 (ahora -15,6 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,220i 184 CV,2018,48495,23499,1,anuncio autouncle (Cabrio),23042,-1.9,"k modelo→0,9 (ahora 7,5 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,220i 184 CV,2021,44127,30455,1,anuncio autouncle (Cabrio),27394,-10.1,"k modelo→0,9 (ahora -4,1 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,220i 184 CV,2021,43438,29290,1,anuncio autouncle (Cabrio),27445,-6.3,"k modelo→0,9 (ahora -0,2 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,220i 184 CV,2021,94627,26950,1,anuncio autouncle (Cabrio),21221,-21.3,"k modelo→0,9 (ahora -16,1 %)"
+2026-12-12,BMW,Serie 2 Coupé,Serie 2 F22,M240i 340 CV,2020,92630,33264,1,anuncio autouncle (Cabrio),34439,3.5,sin cambios
+2026-12-12,Lexus,IS,IS III,2.5 Hybrid 223 CV,2018,76700,22990,1,anuncio coches.net,26747,16.3,"k modelo→1,12 (ahora 4,2 %)"
+2026-12-12,Lexus,IS,IS III,2.5 Hybrid 223 CV,2018,68600,24995,1,anuncio coches.net,27464,9.9,"k modelo→1,12 (ahora -1,6 %)"
+2026-12-12,Lexus,IS,IS III,2.5 Hybrid 223 CV,2018,50300,24490,1,anuncio coches.net,27464,12.1,"k modelo→1,12 (ahora 0,4 %)"
+2026-12-12,Lexus,IS,IS III,2.5 Hybrid 223 CV,2017,68000,24595,1,anuncio autouncle,25617,4.2,"k modelo→1,12 (ahora -7,8 %)"
+2026-12-12,Lexus,IS,IS III,2.5 Hybrid 223 CV,2020,70000,26490,1,anuncio autouncle,29559,11.6,"k modelo→1,12 (ahora 2,2 %)"
+2026-12-12,Lexus,IS,IS III,2.5 Hybrid 223 CV,2015,99060,17900,1,anuncio autouncle,21288,18.9,"k modelo→1,12 (ahora 3 %)"
+2026-12-12,Audi,TT,TT 8S,40 TFSI 197 CV,2020,65000,29990,1,anuncio autouncle,31089,3.7,sin cambios
+2026-12-12,Audi,TT,TT 8S,40 TFSI 197 CV,2020,75000,32876,25,media autouncle (mezcla 40/45 TFSI),29665,-9.8,sin cambios
+2026-12-12,Audi,TT,TT 8S,45 TFSI 245 CV,2020,56740,28990,1,anuncio autouncle,35672,23,sin cambios
+2026-12-12,Audi,TT,TT 8S,45 TFSI 245 CV,2020,66797,32690,1,anuncio autouncle,34708,6.2,sin cambios
+2026-12-12,Audi,TT,TT 8S,45 TFSI 245 CV,2021,31921,33990,1,anuncio autouncle (Roadster quattro),38701,13.9,sin cambios
+2026-12-12,Audi,TT,TT 8S,45 TFSI 245 CV,2020,56230,35500,1,anuncio autouncle (quattro),35721,0.6,sin cambios
+2026-12-12,Audi,TT,TT 8S,2.0 TFSI 230 CV,2017,65485,29880,1,anuncio autouncle,28400,-5,sin cambios
+2026-12-12,Audi,TT,TT 8S,2.0 TFSI 230 CV,2014,68241,26990,1,anuncio autouncle,24046,-10.9,sin cambios
+2026-12-12,Audi,TT,TT 8S,2.0 TDI 184 CV,2016,99000,24900,1,anuncio autouncle,25441,2.2,sin cambios
+2026-12-12,Land Rover,Range Rover Evoque,Evoque I,TD4 2.0 150 CV,2018,84318,17890,1,anuncio coches.com,22593,26.3,"k modelo→1,25 (ahora 10 %)"
+2026-12-12,Land Rover,Range Rover Evoque,Evoque I,TD4 2.0 150 CV,2018,79975,18490,1,anuncio coches.com,22593,22.2,"k modelo→1,25 (ahora 6,5 %)"
+2026-12-12,Land Rover,Range Rover Evoque,Evoque I,TD4 2.0 150 CV,2016,50262,15650,1,anuncio autouncle,19289,23.3,"k modelo→1,25 (ahora 4,4 %)"
+2026-12-12,Land Rover,Range Rover Evoque,Evoque I,TD4 2.0 150 CV,2016,84100,17650,1,anuncio autouncle,19289,9.3,"k modelo→1,25 (ahora -7,4 %)"
+2026-12-12,Land Rover,Range Rover Evoque,Evoque I,TD4 2.0 150 CV,2016,86300,16900,1,anuncio autouncle,19289,14.1,"k modelo→1,25 (ahora -3,3 %)"
+2026-12-12,Land Rover,Range Rover Evoque,Evoque I,TD4 2.0 150 CV,2016,86000,16495,1,anuncio autouncle,19289,16.9,"k modelo→1,25 (ahora -1 %)"
+2026-12-12,Land Rover,Range Rover Evoque,Evoque I,TD4 2.0 150 CV,2017,99000,11990,1,anuncio coches.net,20867,74,"k modelo→1,25 (ahora 49,5 %)"
+2026-12-12,Land Rover,Range Rover Evoque,Evoque I,TD4 2.0 180 CV,2016,90000,14990,1,anuncio autouncle,21171,41.2,"k modelo→1,25 (ahora 19,6 %)"
+2026-12-12,Jaguar,XE,XE,20d 2.0 180 CV,2018,62137,19167,1,anuncio autouncle,19718,2.9,sin cambios
+2026-12-12,Jaguar,XE,XE,20d 2.0 180 CV,2018,99850,14990,1,anuncio autouncle,18579,23.9,sin cambios
+2026-12-12,Jaguar,XE,XE,20d 2.0 180 CV,2017,63000,16800,1,anuncio autouncle,17879,6.4,sin cambios
+2026-12-12,Jaguar,XE,XE,20d 2.0 180 CV,2017,98000,12500,1,anuncio autouncle,17879,43,sin cambios
+2026-12-12,Jaguar,XE,XE,20d 2.0 180 CV,2017,99000,16990,1,anuncio autouncle,17871,5.2,sin cambios
+2026-12-12,Jaguar,XE,XE,20d 2.0 180 CV,2017,76000,18700,1,anuncio coches.net,17879,-4.4,sin cambios
+2026-12-12,Jaguar,XE,XE,20d 2.0 180 CV,2016,63000,14900,1,anuncio coches.net,16211,8.8,sin cambios
+2026-12-12,Jaguar,XE,XE,20d 2.0 180 CV,2019,67411,16950,1,anuncio coches.net,21746,28.3,sin cambios
+2026-12-12,Jaguar,XE,XE,2.0 i4 250 CV,2019,98807,17990,1,anuncio coches.net,18774,4.4,sin cambios
+2026-12-12,Jaguar,XE,XE,2.0 i4 250 CV,2020,94000,21000,1,anuncio coches.net,20450,-2.6,sin cambios
+2026-12-12,Jaguar,XE,XE,2.0 i4 250 CV,2022,55000,30000,1,anuncio coches.net,28239,-5.9,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive20i 197 CV,2019,33000,35500,1,anuncio autouncle,36266,2.2,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive20i 197 CV,2019,55169,34990,1,anuncio autouncle,36266,3.6,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive20i 197 CV,2019,63775,33537,1,anuncio autouncle,35968,7.2,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive20i 197 CV,2019,69780,36800,1,anuncio autouncle,35400,-3.8,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive20i 197 CV,2019,89000,36900,1,anuncio coches.net,31185,-15.5,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive20i 197 CV,2023,9028,49870,1,anuncio coches.net,44283,-11.2,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive20i 197 CV,2024,24752,45500,1,anuncio autouncle,42973,-5.6,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive30i 258 CV,2020,65000,34900,1,anuncio autouncle,42463,21.7,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive30i 258 CV,2021,94000,34900,1,anuncio autouncle,35512,1.8,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,sDrive30i 258 CV,2019,90858,37990,1,anuncio autouncle,35904,-5.5,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,M40i 340 CV,2019,24500,49900,1,anuncio autouncle,49302,-1.2,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,M40i 340 CV,2019,40215,46190,1,anuncio autouncle,49302,6.7,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,M40i 340 CV,2019,58097,50000,1,anuncio autouncle,49302,-1.4,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,M40i 340 CV,2020,40000,52900,1,anuncio coches.net,52360,-1,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,M40i 340 CV,2021,72363,49082,1,anuncio autouncle,49097,0,sin cambios
+2026-12-12,BMW,Z4,Z4 G29,M40i 340 CV,2024,18023,62900,1,anuncio coches.net,60983,-3,sin cambios
+2026-12-12,Mitsubishi,Outlander,Outlander III,2.0 150 CV,2020,79800,16781,9,media autouncle (mezcla gasolina/diésel),16337,-2.6,sin cambios
+2026-12-12,Mitsubishi,Outlander,Outlander III,2.0 150 CV,2018,84280,18161,3,anuncios autohero/coches.com/ocasionplus,14899,-18,sin cambios
+2026-12-12,Mitsubishi,Outlander,Outlander III,2.0 150 CV,2017,82477,14399,1,anuncio ocasionplus,14579,1.3,sin cambios
+2026-12-12,Mitsubishi,Outlander,Outlander III,2.0 PHEV (enchufable) 203 CV,2017,85879,15980,3,anuncios autohero/coches.com,19978,25,"k modelo→1,2 (ahora 7,4 %)"
+2026-12-12,Mitsubishi,Outlander,Outlander III,2.0 PHEV (enchufable) 203 CV,2016,64781,17490,1,anuncio motor.es,19377,10.8,"k modelo→1,2 (ahora -6,2 %)"
+2026-12-12,Mitsubishi,Outlander,Outlander III,2.0 PHEV (enchufable) 203 CV,2018,72863,16890,1,anuncio coches.com,22421,32.7,"k modelo→1,2 (ahora 15,7 %)"
+2026-12-12,Mitsubishi,Outlander,Outlander III,2.4 PHEV (enchufable) 224 CV,2019,88205,19785,3,anuncios vía autouncle,21940,10.9,"k modelo→1,2 (ahora -2 %)"
+2026-12-12,Mitsubishi,Outlander,Outlander III,2.4 PHEV (enchufable) 224 CV,2020,84686,21450,1,anuncio motor.es,23149,7.9,"k modelo→1,2 (ahora -3,3 %)"
+2026-12-12,Mitsubishi,Outlander,Outlander III,2.4 PHEV (enchufable) 224 CV,2021,74305,21657,3,anuncios coches.com,25643,18.4,"k modelo→1,2 (ahora 7,6 %)"
+2026-12-12,BMW,Serie 5,Serie 5 G60,520d 197 CV,2024,48000,47168,39,media autouncle (mezcla 520d/520i),48436,2.7,sin cambios
+2026-12-12,BMW,Serie 5,Serie 5 G60,520d 197 CV,2025,22700,51222,34,media autouncle (mezcla 520d/520i),53255,4,sin cambios
+2026-12-12,BMW,Serie 5,Serie 5 G60,520d 197 CV,2026,8800,54248,33,media autouncle (mezcla 520d/520i),62227,14.7,sin cambios
+2026-12-12,BMW,Serie 5,Serie 5 G60,520d 197 CV,2024,15172,50174,4,anuncios vía autouncle,53213,6.1,sin cambios
+2026-12-12,BMW,Serie 5,Serie 5 G60,520d 197 CV,2024,51123,46867,3,anuncios vía autouncle,47981,2.4,sin cambios
+2026-12-12,BMW,Serie 5,Serie 5 G60,530e (enchufable) 299 CV,2026,8058,60995,15,mediana autouncle,65760,7.8,sin cambios
+2026-12-12,Mercedes-Benz,EQE,EQE,300 245 CV,2023,37000,44526,9,media autouncle,43692,-1.9,sin cambios
+2026-12-12,Mercedes-Benz,EQE,EQE,300 245 CV,2024,81000,48173,9,media autouncle,37776,-21.6,sin cambios
+2026-12-12,Mercedes-Benz,EQE,EQE,350+ 292 CV,2022,36300,43793,3,anuncios coches.com,46228,5.6,sin cambios
+2026-12-12,Mercedes-Benz,EQE,EQE,350+ 292 CV,2023,40202,51260,8,anuncios motor.es,48098,-6.2,sin cambios
+2026-12-12,Citroën,C3,C3 IV,1.2 Turbo 100 CV,2026,5,19283,6,anuncios motor.es km 0,18262,-5.3,sin cambios
+2026-12-12,Citroën,C3,C3 IV,1.2 Hybrid 110 CV,2026,5,21300,7,anuncios motor.es km 0,21915,2.9,sin cambios
+2026-12-12,Citroën,C3,C3 IV,1.2 Hybrid 110 CV,2025,10,21817,3,anuncios motor.es km 0,19406,-11.1,sin cambios
+2026-12-12,Peugeot,5008,5008 III,Hybrid 145 CV,2025,8500,27415,6,anuncios coches.com seminuevos,37881,38.2,sin cambios
+2026-12-12,Peugeot,5008,5008 III,Hybrid 145 CV,2025,14738,29360,3,anuncios motor.es,37197,26.7,sin cambios
+2026-12-12,Peugeot,5008,5008 III,Hybrid 145 CV,2026,10,35212,6,anuncios coches.com km 0 (Allure),43829,24.5,sin cambios
+2026-12-12,Mitsubishi,ASX,ASX II,1.0 Turbo 91 CV,2024,71000,16956,7,anuncios motor.es,16098,-5.1,sin cambios
+2026-12-12,Mitsubishi,ASX,ASX II,1.3 Turbo (microhíbrido) 140 CV,2024,27623,20350,5,anuncios motor.es/ocasionplus,21893,7.6,sin cambios
+2026-12-12,Mitsubishi,ASX,ASX II,1.6 Hybrid 143 CV,2024,29405,20365,3,anuncios vía autouncle,24627,20.9,sin cambios
+2026-12-12,Seat,Toledo,Toledo IV,1.0 TSI 95/110,,,,,sin anuncios ≤100.000 km recientes (2018 a 101.000-127.000 km),,,sin datos
+2026-12-12,Ford,C-Max,C-Max II,1.5 TDCi 120 CV,,,,,todos los anuncios >125.000 km,,,sin datos
+2026-12-12,Volkswagen,Golf Plus y Sportsvan,Golf Sportsvan,1.5 TSI 150 / 2.0 TDI 150,,,,,sin anuncios ≤100.000 km,,,sin datos
+2026-12-12,Alfa Romeo,Giulietta,Giulietta,2.0 JTDm 150/170 CV,,,,,sin anuncios recientes,,,sin datos
+2026-12-12,Honda,Jazz,Jazz III,1.5 130 CV,,,,,sin anuncios recientes,,,sin datos
+2026-12-12,Land Rover,Range Rover Evoque,Evoque I,Si4 2.0 240 CV,,,,,solo datos de septiembre (fuera de plazo),,,sin datos
+2026-12-12,Kia,Optima,Optima,2.0 GDi 163 CV,,,,,sin anuncios,,,sin datos
+2026-12-12,Mercedes-Benz,EQE,EQE,EQE SUV 350+,,,,,solo km 0 de la versión 2025 (320 CV),,,sin datos
+2026-12-12,Citroën,C3,C3 IV,ë-C3 113 CV,,,,,menos de 3 anuncios,,,sin datos
+2026-12-12,Peugeot,5008,5008 III,e-5008 231 CV,,,,,menos de 3 anuncios parecidos,,,sin datos
