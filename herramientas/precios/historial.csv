@@ -2030,3 +2030,69 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-13,Seat,Ibiza,Ibiza IV,1.0 MPI 75 CV,,,,,solo anuncios de >100.000 km,,,sin datos
 2026-12-13,Dacia,Logan,Logan III,1.0 ECO-G 100 CV,,,,,AutoUncle solo copia sin fecha,,,sin datos
 2026-12-13,Hyundai,Santa Fe,Santa Fe V,HEV 215 CV,,,,,coches.com sin acceso; 1 PHEV de >100.000 km,,,sin datos
+2026-12-14,Audi,Q5,Q5 (2024),TDI 204 CV,2025,16500,52490,7,autouncle.es fichas Q5 TDI 204 2025,49705,-5.3,sin cambios
+2026-12-14,Audi,Q5,Q5 (2024),e-hybrid (enchufable) 299 CV,2025,28876,49900,1,autouncle.es/es/d/34667060,50414,1.0,sin cambios
+2026-12-14,Audi,A5,A5 B10 (sustituto del A4),TDI 204 CV,2025,18000,45700,4,autouncle.es fichas A5 Avant TDI 204 2025,43411,-5.0,sin cambios
+2026-12-14,Audi,A5,A5 B10 (sustituto del A4),TFSI 150 CV,2025,32000,39900,1,autouncle.es/es/d/35231339,37825,-5.2,sin cambios
+2026-12-14,Audi,Q6 e-tron,Q6 e-tron,quattro 387 CV,2024,16771,58990,1,coches.com ocasion Q6 quattro,51328,-13.0,sin cambios
+2026-12-14,BMW,X2,X2 U10,sDrive18d 150 CV,2024,37000,32490,4,autouncle.es fichas X2 sDrive18d 2024,37993,16.9,ajustado (ahora 10.9 %)
+2026-12-14,BMW,X2,X2 U10,sDrive20i 170 CV,2024,66226,33190,1,autouncle.es/es/d/35602700,33019,-0.5,sin cambios
+2026-12-14,BMW,X2,X2 U10,iX2 eDrive20 204 CV,2024,16628,42800,1,motor.es/segunda-mano/bmw/ix2/,37745,-11.8,sin cambios
+2026-12-14,BMW,Serie 2 Gran Coupé,Serie 2 Gran Coupé F74,220d 163 CV,2025,29430,33950,3,autouncle.es + flexicar 220d GC 2025,36928,8.8,ajustado (ahora 6.0 %)
+2026-12-14,BMW,Serie 2 Gran Coupé,Serie 2 Gran Coupé F74,220 170 CV,2025,10377,33990,1,autouncle.es/es/d/34906521,37675,10.8,sin cambios
+2026-12-14,BMW,i5,i5,eDrive40 340 CV,2024,30000,49200,4,autouncle.es fichas i5 eDrive40 2024,49674,1.0,sin cambios
+2026-12-14,BYD,Dolphin,Dolphin Surf,43 kWh 156 CV,2025,4000,24000,6,coches.com y motor.es Dolphin Surf Comfort,16225,-32.4,ajustado (ahora -15.3 %)
+2026-12-14,BYD,Tang y Sealion 7,Sealion 7,RWD 313 CV,2025,15000,41090,4,coches.com/motor.es/flexicar Sealion 7 Comfort RWD,32858,-20.0,ajustado (ahora -16.9 %)
+2026-12-14,Cupra,Tavascan,Tavascan,Endurance 286 CV,2025,10234,36490,9,autouncle.es Tavascan Endurance 2025,40176,10.1,ajustado (ahora 6.4 %)
+2026-12-14,Cupra,Tavascan,Tavascan,VZ 340 CV,2024,19000,40332,5,autouncle.es Tavascan VZ 2024,45488,12.8,ajustado (ahora 7.7 %)
+2026-12-14,Fiat,Panda,Grande Panda,1.2 Hybrid 110 CV,2025,500,21290,3,coches.com km0 Grande Panda MHEV 110,19387,-8.9,sin cambios
+2026-12-14,Fiat,Panda,Grande Panda,1.2 Hybrid 110 CV,2026,4000,19650,2,coches.com Grande Panda MHEV 110,20897,6.3,sin cambios
+2026-12-14,Ford,Explorer EV,Explorer EV,Extended Range 286 CV,2024,22893,35950,3,coches.net anuncios Explorer Ext. Range 286,34412,-4.3,sin cambios
+2026-12-14,Ford,Mustang,Mustang VII,5.0 V8 GT 446 CV,2024,17000,46900,1,autouncle.es/es/d/35592052,58795,25.4,ajustado (ahora 18.9 %)
+2026-12-14,Ford,Mustang,Mustang VII,5.0 V8 GT 446 CV,2025,17000,51400,2,ocasionplus + autouncle Mustang GT 2025,58941,14.7,ajustado (ahora 10.3 %)
+2026-12-14,Honda,CR-V,CR-V VI,e:HEV 184 CV,2025,2650,46470,2,coches.com km0 CR-V e:HEV,44050,-5.2,sin cambios
+2026-12-14,Honda,CR-V,CR-V VI,e:PHEV (enchufable) 184 CV,2025,28127,41499,1,autohero CR-V e:PHEV,41386,-0.3,sin cambios
+2026-12-14,Honda,e:Ny1,e:Ny1,e:Ny1 204 CV,2024,30000,28900,3,autouncle.es e:Ny1 2024,31129,7.7,sin cambios
+2026-12-14,Mazda,CX-80,CX-80,3.3 e-Skyactiv D AWD 254 CV,2024,13262,50495,3,autouncle.es CX-80 3.3 D 2024,54533,8.0,sin cambios
+2026-12-14,Mazda,CX-80,CX-80,3.3 e-Skyactiv D AWD 254 CV,2025,19000,52900,4,autouncle.es CX-80 3.3 D 2025,54371,2.8,sin cambios
+2026-12-14,Mazda,CX-80,CX-80,2.5 e-Skyactiv PHEV (enchufable) 327 CV,2025,4760,53900,6,autouncle.es CX-80 PHEV 2025,48209,-10.6,ajustado (ahora -7.0 %)
+2026-12-14,Mercedes-Benz,Clase T,Clase T,180d 116 CV,2024,20000,30900,4,motor.es Clase T 180 d 2024,28493,-7.8,sin cambios
+2026-12-14,Mercedes-Benz,Clase T,Clase T,180d 116 CV,2023,70900,23146,media,autouncle.es T180 2023 precio prom.,24213,4.6,sin cambios
+2026-12-14,Mercedes-Benz,Clase T,Clase T,180d 116 CV,2022,67000,22227,media,autouncle.es T180 2022 precio prom.,24309,9.4,sin cambios
+2026-12-14,Mercedes-Benz,Clase S,Clase S W223,S 350 d 286 CV,2024,53013,82900,3,motor.es S 350 d 2024,76264,-8.0,sin cambios
+2026-12-14,Mercedes-Benz,Clase S,Clase S W223,S 580 e (enchufable) 510 CV,2022,96000,80985,3,autouncle.es S 580 e 2022,60029,-25.9,sin cambios
+2026-12-14,Opel,Frontera,Frontera (2025),1.2 Hybrid 145 CV,2025,15300,21200,2,autouncle.es Frontera Hybrid 145 2025,24138,13.9,ajustado (ahora 9.5 %)
+2026-12-14,Opel,Frontera,Frontera (2025),1.2 Hybrid 110 CV,2025,10842,19990,1,autouncle.es/es/d/34724024,22574,12.9,ajustado (ahora 8.6 %)
+2026-12-14,Opel,Frontera,Frontera (2025),Frontera Electric 113 CV,2025,5000,19490,14,autouncle.es Frontera Electric 2025,22458,15.2,ajustado (ahora 10.8 %)
+2026-12-14,Polestar,3 y 4,Polestar 4,Long Range Single Motor 272 CV,2025,17500,43900,2,coches.com Polestar 4 Single Motor 2025,42542,-3.1,sin cambios
+2026-12-14,Polestar,3 y 4,Polestar 4,Long Range Single Motor 272 CV,2026,16500,48900,2,motor.es Polestar 4 2026,49848,1.9,sin cambios
+2026-12-14,Porsche,Macan,Macan Electric,Macan 4 408 CV,2024,24000,79999,1,autouncle.es/es/d/32423160,72062,-9.9,sin cambios
+2026-12-14,Porsche,Macan,Macan Electric,Macan Turbo 639 CV,2024,28800,104995,2,autouncle.es Macan Turbo eléctrico 2024,100319,-4.5,sin cambios
+2026-12-14,Renault,Renault 4,Renault 4 E-Tech,52 kWh 150 CV,2025,9853,30311,media,autouncle.es Renault 4 E-Tech 2025 (83 anuncios),24754,-18.3,ajustado (ahora -15.1 %)
+2026-12-14,Renault,Espace,Espace VI,E-Tech Full Hybrid 200 CV,2024,47600,30395,media,autouncle.es Espace 2024 (74 anuncios),35985,18.4,ajustado (ahora 12.3 %)
+2026-12-14,Toyota,GR Yaris,GR Yaris (restyling),1.6 Turbo 280 CV,2025,12000,48000,1,autouncle.es/es/d/33497833,50938,6.1,sin cambios
+2026-12-14,Toyota,GR Yaris,GR Yaris (restyling),1.6 Turbo 280 CV,2024,20000,51500,1,autouncle.es/es/d/33626284,51794,0.6,sin cambios
+2026-12-14,Toyota,GR Yaris,GR Yaris (restyling),1.6 Turbo 280 CV,2026,7000,45900,1,coches.com km0 GR Yaris RZ,50928,11.0,sin cambios
+2026-12-14,Volkswagen,ID. Buzz,ID. Buzz,Pro 204 CV,2024,24654,44345,2,autouncle.es ID. Buzz 204 2024,46862,5.7,sin cambios
+2026-12-14,Volkswagen,ID. Buzz,ID. Buzz,Pro 204 CV,2023,15145,35990,1,flexicar ID. Buzz 1st Edition,47400,31.7,sin cambios
+2026-12-14,Volkswagen,ID. Buzz,ID. Buzz,Pro (gran batería) 286 CV,2026,8126,50490,3,autouncle/motor.es/coches.com ID. Buzz Pro 286 2026,59705,18.3,ajustado (ahora 16.9 %)
+2026-12-14,Volkswagen,T-Roc,T-Roc II,1.5 eTSI 150 CV,2026,10000,32740,2,autouncle.es T-Roc Más 150 2026,35040,7.0,sin cambios
+2026-12-14,Suzuki,Swift,Swift (2024),1.2 Mild Hybrid 83 CV,2025,35124,15650,media,autouncle.es Swift 2025 precio mediano,16809,7.4,sin cambios
+2026-12-14,Lexus,RX,RX V,2.5 Plug-in (enchufable) 309 CV,2024,24528,69995,3,coches.com/motor.es RX 450h+ 2024,66157,-5.5,sin cambios
+2026-12-14,Lexus,RX,RX V,2.5 Plug-in (enchufable) 309 CV,2025,6600,73900,4,coches.com RX 450h+ 2025,71193,-3.7,sin cambios
+2026-12-14,Lexus,RX,RX V,2.5 Hybrid 250 CV,2025,3915,67990,1,coches.com km0 RX 350h,76808,13.0,sin cambios
+2026-12-14,Mazda,MX-5,MX-5 NC,1.8 126 CV,2010,83000,13800,1,autouncle.es MX5 2010,11967,-13.3,sin cambios
+2026-12-14,Mazda,MX-5,MX-5 NC,1.8 126 CV,2009,38354,17790,1,ocasionplus MX-5 RC 2009,11375,-36.1,sin cambios
+2026-12-14,Toyota,GT86 y GR86,GT86,2.0 Bóxer 200 CV,2012,58116,28990,1,autouncle.es GT86,23023,-20.6,sin cambios
+2026-12-14,Toyota,GT86 y GR86,GT86,2.0 Bóxer 200 CV,2019,64000,28000,1,autouncle.es GT86,28529,1.9,sin cambios
+2026-12-14,Toyota,GT86 y GR86,GT86,2.0 Bóxer 200 CV,2014,99900,26900,1,autouncle.es GT86,24274,-9.8,sin cambios
+2026-12-14,Volkswagen,Multivan y California,Multivan T7,2.0 TDI 150 CV,2024,56500,42990,1,autouncle.es/es/d/35831951,49130,14.3,sin cambios
+2026-12-14,Volkswagen,Multivan y California,Multivan T7,1.5 TSI 136 CV,2022,14500,38990,1,autouncle.es/es/d/35648785,51639,32.4,sin cambios
+2026-12-14,Volkswagen,Multivan y California,Multivan T7,eHybrid (enchufable) 218 CV,2023,68179,38099,1,autohero Multivan eHybrid,47360,24.3,sin cambios
+2026-12-14,MG,Marvel R y Cyberster,Cyberster,Trophy/GT,,,,,solo km 0 (0-1.800 km),,,sin datos
+2026-12-14,Toyota,Land Cruiser,Land Cruiser J250,2.8 D-4D 204 CV,,,,,solo km 0 de 2026 (Hybrid 48V); ningún usado,,,sin datos
+2026-12-14,Audi,Q6 e-tron,Q6 e-tron,e-tron 252 CV,,,,,ningún anuncio en España,,,sin datos
+2026-12-14,Ford,Explorer EV,Explorer EV,Standard Range 170 CV,,,,,ningún anuncio en España,,,sin datos
+2026-12-14,Mercedes-Benz,Clase S,Clase S W223,S 400 d 4MATIC 330 CV,,,,,1 anuncio,,,sin datos
+2026-12-14,BYD,Tang y Sealion 7,Sealion 7,AWD 530 CV,,,,,anuncios sin año,,,sin datos
+2026-12-14,Suzuki,Swift,Swift (2024),1.2 Mild Hybrid 83 CV 2024,,,,,fichas 2024 ilegibles,,,sin datos
