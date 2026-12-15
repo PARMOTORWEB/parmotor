@@ -2096,3 +2096,179 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-14,Mercedes-Benz,Clase S,Clase S W223,S 400 d 4MATIC 330 CV,,,,,1 anuncio,,,sin datos
 2026-12-14,BYD,Tang y Sealion 7,Sealion 7,AWD 530 CV,,,,,anuncios sin año,,,sin datos
 2026-12-14,Suzuki,Swift,Swift (2024),1.2 Mild Hybrid 83 CV 2024,,,,,fichas 2024 ilegibles,,,sin datos
+2026-12-15,Audi,A1,A1 8X,1.4 TFSI 122 CV,2017,96678,14390,1,autouncle.es A1 2017,10356,-28,ajustado k 1→0.85 (ahora -16.2 %)
+2026-12-15,Audi,A1,A1 8X,1.4 TFSI 122 CV,2017,86536,14990,1,autouncle.es A1 2017,11073,-26.1,ajustado k 1→0.85 (ahora -14 %)
+2026-12-15,Audi,A1,A1 8X,1.0 TFSI 95 CV,2017,35000,13240,1,autouncle.es A1 2017,10456,-21,ajustado k 1→0.85 (ahora -8.1 %)
+2026-12-15,Audi,A1,A1 8X,1.0 TFSI 95 CV,2017,56785,13980,1,autouncle.es A1 2017,10456,-25.2,ajustado k 1→0.85 (ahora -12.9 %)
+2026-12-15,Audi,A1,A1 8X,1.0 TFSI 95 CV,2017,65270,12299,1,autouncle.es A1 2017,10456,-15,ajustado k 1→0.85 (ahora -1 %)
+2026-12-15,Audi,A1,A1 8X,1.6 TDI 116 CV,2017,99600,11890,1,autouncle.es A1 2017,12065,1.5,sin cambios
+2026-12-15,Audi,A1,A1 8X,1.6 TDI 116 CV,2017,87360,13523,1,autouncle.es A1 2017,12114,-10.4,sin cambios
+2026-12-15,Lexus,CT,CT 200h,1.8 Hybrid 136 CV,2018,69797,18790,1,coches.net CT 2018,19617,4.4,sin cambios
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,11518,22390,1,autouncle.es Junior,27801,24.2,ajustado k 1.1→1.25 (ahora 19.4 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,18300,19990,1,autouncle.es Junior,27250,36.3,ajustado k 1.1→1.25 (ahora 31.1 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,20828,21970,1,autouncle.es Junior,27045,23.1,ajustado k 1.1→1.25 (ahora 18.4 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,14500,23390,1,autouncle.es Junior,27559,17.8,ajustado k 1.1→1.25 (ahora 13.3 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,19680,20640,1,autouncle.es Junior,27138,31.5,ajustado k 1.1→1.25 (ahora 26.5 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,12000,22490,1,autouncle.es Junior,27761,23.4,ajustado k 1.1→1.25 (ahora 18.7 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,34746,20990,1,autouncle.es Junior,25915,23.5,ajustado k 1.1→1.25 (ahora 18.8 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,9000,25800,1,autouncle.es Junior,28005,8.5,ajustado k 1.1→1.25 (ahora 4.4 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,21271,19950,1,autouncle.es Junior,27009,35.4,ajustado k 1.1→1.25 (ahora 30.2 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2025,32834,21950,1,autouncle.es Junior,26070,18.8,ajustado k 1.1→1.25 (ahora 14.3 %)
+2026-12-15,Alfa Romeo,Junior,Junior,1.2 Ibrida 136 CV,2024,28865,22422,1,autouncle.es Junior,25512,13.8,ajustado k 1.1→1.25 (ahora 7.9 %)
+2026-12-15,BMW,Z4,Z4 E89,sDrive20i 184 CV,2012,44950,24500,1,autouncle.es Z4 2012,20497,-16.3,sin cambios
+2026-12-15,BMW,Z4,Z4 E89,sDrive35i 306 CV,2012,50100,41900,1,autouncle.es Z4 2012,28183,-32.7,sin cambios
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2021,55556,67590,1,autouncle.es X7 diésel,66674,-1.4,ajustado k 1.25→1.1 (ahora 8.5 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2021,97000,58900,1,autouncle.es X7 diésel,53542,-9.1,ajustado k 1.25→1.1 (ahora 0 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2021,96995,61900,1,autouncle.es X7 diésel,53544,-13.5,ajustado k 1.25→1.1 (ahora -4.8 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2022,95000,69900,1,autouncle.es X7 diésel,55845,-20.1,ajustado k 1.25→1.1 (ahora -13.3 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2022,83000,69900,1,autouncle.es X7 diésel,61191,-12.5,ajustado k 1.25→1.1 (ahora -5.1 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2022,99885,66900,1,autouncle.es X7 diésel,53668,-19.8,ajustado k 1.25→1.1 (ahora -13 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2024,99800,79900,1,autouncle.es X7 diésel,55509,-30.5,ajustado k 1.25→1.1 (ahora -26.8 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2025,37500,89890,1,autouncle.es X7 diésel,81645,-9.2,ajustado k 1.25→1.1 (ahora -5.6 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2025,30969,93995,1,autouncle.es X7 diésel,83294,-11.4,ajustado k 1.25→1.1 (ahora -7.9 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2025,1000,96900,1,autouncle.es X7 diésel,90862,-6.2,ajustado k 1.25→1.1 (ahora -2.5 %)
+2026-12-15,BMW,X7,X7 G07,xDrive40d 352 CV,2026,15000,104990,1,autouncle.es X7 diésel,100592,-4.2,ajustado k 1.25→1.1 (ahora -3.1 %)
+2026-12-15,BMW,X7,X7 G07,M50d 400 CV,2020,80500,67990,1,autouncle.es X7 diésel,69104,1.6,sin cambios
+2026-12-15,BMW,Serie 2 Coupé,Serie 2 G42,220i 184 CV,2023,47207,35390,1,autouncle.es BMW 220 coupé,33319,-5.9,sin cambios
+2026-12-15,BMW,Serie 2 Coupé,Serie 2 G42,220i 184 CV,2023,31185,35590,1,autouncle.es BMW 220 coupé,34904,-1.9,sin cambios
+2026-12-15,Seat,Alhambra,Alhambra II,2.0 TDI 150 CV,2019,91486,22546,1,autouncle.es Alhambra,22251,-1.3,sin cambios
+2026-12-15,Seat,Alhambra,Alhambra II,2.0 TDI 150 CV,2018,88941,20499,1,autouncle.es Alhambra,22237,8.5,sin cambios
+2026-12-15,Seat,Alhambra,Alhambra II,2.0 TDI 150 CV,2019,79222,22990,1,autouncle.es Alhambra,23647,2.9,sin cambios
+2026-12-15,Seat,Alhambra,Alhambra II,1.4 TSI 150 CV,2022,53249,26273,1,autouncle.es Alhambra,24104,-8.3,sin cambios
+2026-12-15,Volkswagen,Sharan,Sharan II,1.4 TSI 150 CV,2018,99990,19990,1,autouncle.es Sharan 2018 (copia 05/10),18515,-7.4,sin cambios
+2026-12-15,Volkswagen,Sharan,Sharan II,2.0 TDI 150 CV,2018,53303,34350,1,autouncle.es Sharan 2018 (copia 05/10),23545,-31.5,sin cambios
+2026-12-15,Nissan,Pulsar,Pulsar,1.5 dCi 110 CV,2016,56030,10990,1,autouncle.es Pulsar,10194,-7.2,sin cambios
+2026-12-15,Nissan,Pulsar,Pulsar,1.5 dCi 110 CV,2015,68118,9790,1,autouncle.es Pulsar,9463,-3.3,sin cambios
+2026-12-15,Nissan,Pulsar,Pulsar,1.5 dCi 110 CV,2016,43874,11500,1,autouncle.es Pulsar,10194,-11.4,sin cambios
+2026-12-15,Nissan,Pulsar,Pulsar,1.5 dCi 110 CV,2014,51477,9290,1,autouncle.es Pulsar,8785,-5.4,sin cambios
+2026-12-15,Nissan,Pulsar,Pulsar,1.2 DIG-T 115 CV,2015,85067,11500,1,autouncle.es Pulsar,8804,-23.4,ajustado k 1.05→0.97 (ahora -15.7 %)
+2026-12-15,Nissan,Pulsar,Pulsar,1.2 DIG-T 115 CV,2018,48054,11490,1,autouncle.es Pulsar,11004,-4.2,ajustado k 1.05→0.97 (ahora 3.1 %)
+2026-12-15,Nissan,Pulsar,Pulsar,1.2 DIG-T 115 CV,2015,95470,9560,1,autouncle.es Pulsar,8602,-10,ajustado k 1.05→0.97 (ahora -0.9 %)
+2026-12-15,Opel,Zafira,Zafira Tourer,1.6 CDTi 136 CV,2017,73000,12100,1,autouncle.es Zafira Tourer 2017,14511,19.9,ajustado k 1.1→1.22 (ahora 6.2 %)
+2026-12-15,Opel,Zafira,Zafira Tourer,1.4 Turbo 140 CV,2017,100000,8990,1,autouncle.es Zafira Tourer 2017,11433,27.2,sin cambios
+2026-12-15,Renault,Kangoo,Kangoo II,1.2 TCe 115 CV,2016,81000,11900,1,autouncle.es Kangoo,11197,-5.9,sin cambios
+2026-12-15,Renault,Kangoo,Kangoo II,1.5 dCi 75 CV,2021,30419,15970,1,autouncle.es Kangoo,13088,-18,sin cambios
+2026-12-15,Renault,Kangoo,Kangoo II,1.5 dCi 90 CV,2021,33705,13046,1,autouncle.es Kangoo,13882,6.4,sin cambios
+2026-12-15,Renault,Kangoo,Kangoo III,1.5 Blue dCi 95 CV,2022,78463,17990,1,autouncle.es Kangoo,18191,1.1,sin cambios
+2026-12-15,Renault,Kangoo,Kangoo III,1.5 Blue dCi 115 CV,2024,42483,22899,1,autouncle.es Kangoo,22645,-1.1,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2017,78231,26990,1,autouncle.es SLC 200,28926,7.2,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2017,84109,28790,1,autouncle.es SLC 200,27998,-2.8,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2017,84000,27500,1,autouncle.es SLC 200,28017,1.9,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2017,36263,29500,1,autouncle.es SLC 200,28926,-1.9,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2017,31000,28999,1,autouncle.es SLC 200,28926,-0.3,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2018,93980,27945,1,autouncle.es SLC 200,26687,-4.5,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2018,68662,39990,1,autouncle.es SLC 200,30721,-23.2,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2018,100000,29945,1,autouncle.es SLC 200,25562,-14.6,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2020,59000,36500,1,autouncle.es SLC 200,33441,-8.4,sin cambios
+2026-12-15,Mercedes-Benz,SLK y SLC,SLC R172,SLC 200 184 CV,2016,36700,30900,1,autouncle.es SLC 200,27237,-11.9,sin cambios
+2026-12-15,Jaguar,F-Type,F-Type,2.0 i4 300 CV,2018,69000,37900,1,autouncle.es F-Type 2018,48644,28.3,ajustado k 0.8→0.88 (ahora 19.3 %)
+2026-12-15,Jaguar,F-Type,F-Type,3.0 V6 340 CV,2018,95000,36000,1,autouncle.es F-Type 2018,51637,43.4,ajustado k 0.8→0.95 (ahora 25 %)
+2026-12-15,Jaguar,F-Type,F-Type,S 3.0 V6 380 CV,2018,54000,49900,1,autouncle.es F-Type 2018,67353,35,ajustado k 0.8→0.95 (ahora 17.6 %)
+2026-12-15,Maserati,Levante,Levante,S 3.0 V6 430 CV,2018,86300,35990,1,autouncle.es Levante 2018,41335,14.9,sin cambios
+2026-12-15,Maserati,Levante,Levante,S 3.0 V6 430 CV,2018,89900,34900,1,autouncle.es Levante 2018,40345,15.6,sin cambios
+2026-12-15,Maserati,Levante,Levante,S 3.0 V6 430 CV,2018,84000,35000,1,autouncle.es Levante 2018,41967,19.9,sin cambios
+2026-12-15,Maserati,Levante,Levante,3.0 V6 350 CV,2018,94900,38500,1,autouncle.es Levante 2018,33125,-14,sin cambios
+2026-12-15,Maserati,Levante,Levante,3.0 V6 350 CV,2018,93414,40990,1,autouncle.es Levante 2018,33472,-18.3,sin cambios
+2026-12-15,Maserati,Levante,Levante,Diesel 3.0 V6 275 CV,2018,89000,33900,1,autouncle.es Levante 2018,35914,5.9,sin cambios
+2026-12-15,Maserati,Levante,Levante,Diesel 3.0 V6 275 CV,2018,71400,36900,1,autouncle.es Levante 2018,35914,-2.7,sin cambios
+2026-12-15,Maserati,Levante,Levante,Diesel 3.0 V6 275 CV,2018,54000,39999,1,autouncle.es Levante 2018,35914,-10.2,sin cambios
+2026-12-15,Fiat,124 Spider,124 Spider,1.4 MultiAir 140 CV,2018,34905,21176,1,autouncle.es 124 Spider,18584,-12.2,sin cambios
+2026-12-15,Fiat,124 Spider,124 Spider,1.4 MultiAir 140 CV,2017,76233,18500,1,autouncle.es 124 Spider,17581,-5,sin cambios
+2026-12-15,Fiat,124 Spider,124 Spider,1.4 MultiAir 140 CV,2017,68900,17900,1,autouncle.es 124 Spider,17581,-1.8,sin cambios
+2026-12-15,Fiat,124 Spider,124 Spider,1.4 MultiAir 140 CV,2018,41948,20917,1,autouncle.es 124 Spider,18584,-11.2,sin cambios
+2026-12-15,Fiat,124 Spider,124 Spider,1.4 MultiAir 140 CV,2019,81650,16985,1,autouncle.es 124 Spider,17771,4.6,sin cambios
+2026-12-15,Fiat,124 Spider,124 Spider,1.4 MultiAir 140 CV,2017,31900,29900,1,autouncle.es 124 Spider,17581,-41.2,sin cambios
+2026-12-15,Toyota,Prius,Prius+,1.8 Hybrid 7 plazas 136 CV,2018,75035,22990,1,autouncle.es Prius+,21161,-8,sin cambios
+2026-12-15,Toyota,Prius,Prius+,1.8 Hybrid 7 plazas 136 CV,2021,55808,29890,1,autouncle.es Prius+,24068,-19.5,sin cambios
+2026-12-15,Toyota,Prius,Prius+,1.8 Hybrid 7 plazas 136 CV,2020,98992,19799,1,autouncle.es Prius+,18433,-6.9,sin cambios
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2020,66441,14299,1,autouncle.es Korando,17600,23.1,ajustado k 1→1.15 (ahora 10.3 %)
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2020,90068,14546,1,autouncle.es Korando,15154,4.2,ajustado k 1→1.15 (ahora -6.6 %)
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2020,72946,14900,1,autouncle.es Korando,17094,14.7,ajustado k 1→1.15 (ahora 2.8 %)
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2021,66565,16273,1,autouncle.es Korando,18082,11.1,ajustado k 1→1.15 (ahora 1 %)
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2022,91211,15628,1,autouncle.es Korando,15595,-0.2,ajustado k 1→1.15 (ahora -8 %)
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2024,11650,19364,1,autouncle.es Korando,22918,18.4,ajustado k 1→1.15 (ahora 12.2 %)
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2024,71181,16319,1,autouncle.es Korando,18998,16.4,ajustado k 1→1.15 (ahora 10.4 %)
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2024,71761,17719,1,autouncle.es Korando,18911,6.7,ajustado k 1→1.15 (ahora 1.2 %)
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2024,68213,16682,1,autouncle.es Korando,19290,15.6,ajustado k 1→1.15 (ahora 9.7 %)
+2026-12-15,SsangYong,Korando,Korando (2019),1.5 T-GDi 163 CV,2024,69539,16682,1,autouncle.es Korando,19205,15.1,ajustado k 1→1.15 (ahora 9.2 %)
+2026-12-15,SsangYong,Korando,Korando (2019),e-Motion 190 CV,2023,16219,18455,1,autouncle.es Korando,27331,48.1,sin cambios
+2026-12-15,SsangYong,Korando,Korando (2011),2.2 e-XDi 178 CV,2016,91517,11299,1,autouncle.es Korando,13665,20.9,sin cambios
+2026-12-15,SsangYong,Korando,Korando (2011),2.2 e-XDi 178 CV,2019,47498,14199,1,autouncle.es Korando,16838,18.6,sin cambios
+2026-12-15,Tesla,Model X,Model X,100D 525 CV,2019,92000,32390,1,autouncle.es Model X 2019,41028,26.7,ajustado k 1.3→1.45 (ahora 11.9 %)
+2026-12-15,Tesla,Model X,Model X,100D 525 CV,2019,89999,36990,1,autouncle.es Model X 2019,41622,12.5,ajustado k 1.3→1.45 (ahora -0.6 %)
+2026-12-15,Tesla,Model X,Model X,100D 525 CV,2019,58000,39899,1,autouncle.es Model X 2019,48748,22.2,ajustado k 1.3→1.45 (ahora 8 %)
+2026-12-15,Tesla,Model X,Model X,100D 525 CV,2019,63000,37500,1,autouncle.es Model X 2019,48446,29.2,ajustado k 1.3→1.45 (ahora 14.2 %)
+2026-12-15,Tesla,Model X,Model X,P100D 772 CV,2019,88000,48900,1,autouncle.es Model X 2019,57566,17.7,sin cambios
+2026-12-15,Land Rover,Discovery,Discovery 5,Sd4 2.0 240 CV,2018,63703,26950,1,autouncle.es Discovery,34165,26.8,ajustado k 1.1→1.25 (ahora 10.5 %)
+2026-12-15,Land Rover,Discovery,Discovery 5,Sd4 2.0 240 CV,2017,88810,19490,1,autouncle.es Discovery,31568,62,ajustado k 1.1→1.25 (ahora 39.1 %)
+2026-12-15,Land Rover,Discovery,Discovery 5,D300 3.0 (microhíbrido) 300 CV,2021,93270,39900,1,autouncle.es Discovery,44991,12.8,ajustado k 1.1→1.25 (ahora 2.5 %)
+2026-12-15,Land Rover,Discovery,Discovery 5,D300 3.0 (microhíbrido) 300 CV,2020,93500,38720,1,autouncle.es Discovery,44128,14,ajustado k 1.1→1.25 (ahora 2.1 %)
+2026-12-15,Volvo,XC60,XC60 I,D3 2.0 150 CV,2015,92497,16650,1,autouncle.es XC60 2015 (copia 12/10),20589,23.7,sin cambios
+2026-12-15,Volvo,XC60,XC60 I,D3 2.0 150 CV,2015,81747,18990,1,autouncle.es XC60 2015 (copia 12/10),20589,8.4,sin cambios
+2026-12-15,Volvo,XC60,XC60 I,D3 2.0 150 CV,2015,96000,15500,1,autouncle.es XC60 2015 (copia 12/10),20589,32.8,sin cambios
+2026-12-15,Dacia,Lodgy,Lodgy,1.5 Blue dCi 115 CV,2019,40378,13390,1,coches.net Lodgy Stepway,11252,-16,ajustado k 0.9→0.75 (ahora -4.9 %)
+2026-12-15,Dacia,Lodgy,Lodgy,1.5 Blue dCi 115 CV,2022,54445,16300,1,coches.net Lodgy Stepway,12883,-21,ajustado k 0.9→0.75 (ahora -14.3 %)
+2026-12-15,Dacia,Lodgy,Lodgy,1.5 Blue dCi 115 CV,2022,70000,14990,1,coches.net Lodgy Stepway,12336,-17.7,ajustado k 0.9→0.75 (ahora -10.7 %)
+2026-12-15,Dacia,Lodgy,Lodgy,1.5 Blue dCi 115 CV,2020,99480,13480,1,coches.net Lodgy Stepway,10040,-25.5,ajustado k 0.9→0.75 (ahora -16.9 %)
+2026-12-15,Ford,Tourneo Connect y Courier,Tourneo Courier,1.5 TDCi 95 CV,2021,67141,16490,1,coches.net Tourneo Courier 2021,15079,-8.6,sin cambios
+2026-12-15,Ford,Tourneo Connect y Courier,Tourneo Courier,1.5 TDCi 95 CV,2021,41222,12000,1,coches.net Tourneo Courier 2021,15468,28.9,sin cambios
+2026-12-15,Ford,Tourneo Connect y Courier,Tourneo Courier,1.5 TDCi 95 CV,2021,69000,12999,1,coches.net Tourneo Courier 2021,15004,15.4,sin cambios
+2026-12-15,Ford,Capri,Capri,Extended Range RWD 286 CV,2025,10725,35900,1,coches.net Capri 2025,36844,2.6,sin cambios
+2026-12-15,Ford,Capri,Capri,Extended Range RWD 286 CV,2025,15000,36500,1,coches.net Capri 2025,36385,-0.3,sin cambios
+2026-12-15,Ford,Capri,Capri,Extended Range RWD 286 CV,2025,20533,33850,1,coches.net Capri 2025,35791,5.7,sin cambios
+2026-12-15,Ford,Capri,Capri,Extended Range RWD 286 CV,2025,4854,39100,1,coches.net Capri 2025,37474,-4.2,sin cambios
+2026-12-15,Ford,Capri,Capri,Extended Range RWD 286 CV,2025,17453,35490,1,coches.net Capri 2025,36121,1.8,sin cambios
+2026-12-15,Ford,Capri,Capri,Extended Range RWD 286 CV,2025,11109,35890,1,coches.net Capri 2025,36802,2.5,sin cambios
+2026-12-15,Ford,Capri,Capri,AWD 340 CV,2025,16500,38850,1,coches.net Capri 2025,40659,4.7,sin cambios
+2026-12-15,Skoda,Yeti y Karoq,Yeti,1.2 TSI 105 CV,2016,100000,10990,1,coches.net Yeti 2016,12552,14.2,sin cambios
+2026-12-15,Skoda,Yeti y Karoq,Yeti,2.0 TDI 110 CV,2016,74702,13995,1,coches.net Yeti 2016,14967,6.9,sin cambios
+2026-12-15,Skoda,Yeti y Karoq,Yeti,2.0 TDI 4x4 150 CV,2016,96000,12990,1,coches.net Yeti 2016,17514,34.8,sin cambios
+2026-12-15,Skoda,Citigo,Citigo,1.0 60 CV,2019,74000,8695,1,coches.net Citigo,7215,-17,ajustado k 0.783→0.65 (ahora -7.4 %)
+2026-12-15,Skoda,Citigo,Citigo,1.0 60 CV,2019,89000,6995,1,coches.net Citigo,6522,-6.8,ajustado k 0.783→0.65 (ahora 4 %)
+2026-12-15,Skoda,Citigo,Citigo,1.0 60 CV,2020,8000,8995,1,coches.net Citigo,7967,-11.4,ajustado k 0.783→0.65 (ahora -2.4 %)
+2026-12-15,Skoda,Citigo,Citigo,1.0 75 CV,2013,86980,5500,1,coches.net Citigo,6242,13.5,sin cambios
+2026-12-15,Skoda,Citigo,Citigo,1.0 75 CV,2014,93000,8700,1,coches.net Citigo,6557,-24.6,sin cambios
+2026-12-15,Mercedes-Benz,EQS y EQC,EQC,EQC 400 4MATIC 408 CV,2022,64996,40500,1,coches.net EQC,38814,-4.2,sin cambios
+2026-12-15,Mercedes-Benz,EQS y EQC,EQC,EQC 400 4MATIC 408 CV,2023,20589,50800,1,coches.net EQC,46796,-7.9,sin cambios
+2026-12-15,Mercedes-Benz,EQS y EQC,EQC,EQC 400 4MATIC 408 CV,2022,74189,35990,1,coches.net EQC,37096,3.1,sin cambios
+2026-12-15,Mercedes-Benz,EQS y EQC,EQC,EQC 400 4MATIC 408 CV,2019,71000,30999,1,coches.net EQC,31746,2.4,sin cambios
+2026-12-15,Mercedes-Benz,EQS y EQC,EQC,EQC 400 4MATIC 408 CV,2021,20263,42990,1,coches.net EQC,40207,-6.5,sin cambios
+2026-12-15,Mercedes-Benz,EQS y EQC,EQC,EQC 400 4MATIC 408 CV,2022,80637,29985,1,coches.net EQC,35348,17.9,sin cambios
+2026-12-15,Toyota,Verso,Verso,1.6 D-4D 112 CV,2017,88500,13900,1,coches.net Verso 2017,13523,-2.7,sin cambios
+2026-12-15,Audi,e-tron GT,e-tron GT,quattro 530 CV,2021,35000,47990,1,coches.net e-tron GT,61550,28.3,ajustado k 1.15→1.25 (ahora 20.4 %)
+2026-12-15,Audi,e-tron GT,e-tron GT,quattro 530 CV,2021,85000,45900,1,coches.net e-tron GT,50181,9.3,ajustado k 1.15→1.25 (ahora 2.6 %)
+2026-12-15,Audi,e-tron GT,e-tron GT,quattro 530 CV,2022,35008,74900,1,coches.net e-tron GT,64278,-14.2,ajustado k 1.15→1.25 (ahora -18.7 %)
+2026-12-15,Audi,e-tron GT,e-tron GT,quattro 530 CV,2021,44000,48990,1,coches.net e-tron GT,60089,22.7,ajustado k 1.15→1.25 (ahora 15.1 %)
+2026-12-15,Audi,e-tron GT,e-tron GT,quattro 530 CV,2021,30000,59900,1,coches.net e-tron GT,62261,3.9,ajustado k 1.15→1.25 (ahora -2.5 %)
+2026-12-15,Audi,e-tron GT,e-tron GT,quattro 530 CV,2024,49000,59900,1,coches.net e-tron GT,66814,11.5,ajustado k 1.15→1.25 (ahora 7.7 %)
+2026-12-15,Renault,Espace,Espace V,1.6 dCi 160 CV,2018,95522,18990,1,coches.net Espace 2018,21235,11.8,sin cambios
+2026-12-15,Ford,Ka y Ka+,Ka+,1.2 Ti-VCT 85 CV,2018,70000,7490,1,coches.net Ka+ 2018,6850,-8.5,ajustado k 1→0.85 (ahora 5 %)
+2026-12-15,Ford,Ka y Ka+,Ka+,1.2 Ti-VCT 85 CV,2018,88000,9900,1,coches.net Ka+ 2018,6200,-37.4,ajustado k 1→0.85 (ahora -28.1 %)
+2026-12-15,Ford,Ka y Ka+,Ka+,1.2 Ti-VCT 85 CV,2018,74548,8890,1,coches.net Ka+ 2018,6761,-23.9,ajustado k 1→0.85 (ahora -12.7 %)
+2026-12-15,Ford,Ka y Ka+,Ka+,1.2 Ti-VCT 70 CV,2018,88000,7990,1,coches.net Ka+ 2018,5918,-25.9,ajustado k 1→0.85 (ahora -15 %)
+2026-12-15,Ford,Ka y Ka+,Ka+,1.2 Ti-VCT 70 CV,2018,77148,9990,1,coches.net Ka+ 2018,6350,-36.4,ajustado k 1→0.85 (ahora -27 %)
+2026-12-15,Ford,Ka y Ka+,Ka+,1.2 Ti-VCT 85 CV,2018,80021,9268,media,coches.net Ka+ 2018,6533,-29.5,ajustado k 1→0.85 (ahora -19.1 %)
+2026-12-15,Nissan,Note,Note II,1.5 dCi 90 CV,2015,70555,8500,1,coches.net Note,8334,-2,sin cambios
+2026-12-15,Nissan,Note,Note II,1.5 dCi 90 CV,2015,40000,10990,1,coches.net Note,8334,-24.2,sin cambios
+2026-12-15,Jaguar,F-Type,F-Type,2.0 i4 300 CV,2023,6400,54900,1,autouncle.es F-Type descapotable,61752,12.5,ajustado k 0.8→0.88 (ahora 8.5 %)
+2026-12-15,Jaguar,F-Type,F-Type,2.0 i4 300 CV,2023,21550,58500,1,autouncle.es F-Type descapotable,59274,1.3,ajustado k 0.8→0.88 (ahora -2.2 %)
+2026-12-15,Jaguar,F-Type,F-Type,2.0 i4 300 CV,2021,44000,49245,1,autouncle.es F-Type descapotable,54668,11,ajustado k 0.8→0.88 (ahora 5.5 %)
+2026-12-15,Jaguar,F-Type,F-Type,2.0 i4 300 CV,2023,11400,68900,1,autouncle.es F-Type descapotable,60934,-11.6,ajustado k 0.8→0.88 (ahora -14.7 %)
+2026-12-15,Jaguar,F-Type,F-Type,3.0 V6 340 CV,2017,58000,42900,1,autouncle.es F-Type descapotable,56906,32.6,ajustado k 0.8→0.95 (ahora 13.9 %)
+2026-12-15,Jaguar,F-Type,F-Type,3.0 V6 340 CV,2017,33100,49500,1,autouncle.es F-Type descapotable,56906,15,ajustado k 0.8→0.95 (ahora -1.2 %)
+2026-12-15,Jaguar,F-Type,F-Type,3.0 V6 340 CV,2013,80000,33000,1,autouncle.es F-Type descapotable,46450,40.8,ajustado k 0.8→0.95 (ahora 14.3 %)
+2026-12-15,Jaguar,F-Type,F-Type,S 3.0 V6 380 CV,2014,29990,48490,1,autouncle.es F-Type descapotable,54978,13.4,ajustado k 0.8→0.95 (ahora -6.7 %)
+2026-12-15,Jaguar,F-Type,F-Type,S 3.0 V6 380 CV,2013,73000,42900,1,autouncle.es F-Type descapotable,52257,21.8,ajustado k 0.8→0.95 (ahora -1.1 %)
+2026-12-15,Jaguar,F-Type,F-Type,S 3.0 V6 380 CV,2017,58000,41990,1,autouncle.es F-Type descapotable,64020,52.5,ajustado k 0.8→0.95 (ahora 31 %)
+2026-12-15,Jaguar,F-Type,F-Type,R 5.0 V8 550 CV,2019,21000,79900,1,autouncle.es F-Type descapotable,86607,8.4,sin cambios
+2026-12-15,Jaguar,F-Type,F-Type,R 5.0 V8 550 CV,2015,37900,64900,1,autouncle.es F-Type descapotable,70693,8.9,sin cambios
+2026-12-15,Opel,Zafira,Zafira Tourer,1.4 Turbo 140 CV,2013,88000,8950,1,autouncle.es Zafira Tourer,9566,6.9,sin cambios
+2026-12-15,Opel,Zafira,Zafira Tourer,1.4 Turbo 140 CV,2018,90080,11999,1,autouncle.es Zafira Tourer,12675,5.6,sin cambios
+2026-12-15,Opel,Zafira,Zafira Tourer,1.6 CDTi 120 CV,2016,89629,10500,1,autouncle.es Zafira Tourer,12703,21,ajustado k 1.1→1.22 (ahora 5.9 %)
+2026-12-15,Opel,Zafira,Zafira Tourer,2.0 CDTi 130 CV,2015,81200,10300,1,autouncle.es Zafira Tourer,12172,18.2,ajustado k 1.1→1.22 (ahora 2.3 %)
+2026-12-15,Opel,Zafira,Zafira Tourer,2.0 CDTi 130 CV,2014,90000,8999,1,autouncle.es Zafira Tourer,11247,25,ajustado k 1.1→1.22 (ahora 7 %)
+2026-12-15,Opel,Zafira,Zafira Tourer,2.0 CDTi 165 CV,2012,77703,9890,1,autouncle.es Zafira Tourer,10459,5.8,sin cambios
+2026-12-15,Audi,e-tron GT,e-tron GT,quattro 530 CV,2022,59348,54169,media,"coches.net e-tron GT media FAQ (19 anuncios, mezcla)",59979,10.7,ajustado k 1.15→1.25 (ahora 4.9 %)
+2026-12-15,Ford,Tourneo Connect y Courier,Tourneo Courier,1.0 EcoBoost 100 CV,2019,44733,12599,1,coches.net Tourneo Courier Titanium,13051,3.6,sin cambios
+2026-12-15,Audi,Q5,Q5 8R,2.0 TDI,,,,,"autouncle.es 2014: 46 anuncios, los leídos >139.000 km",,,sin datos
+2026-12-15,Dacia,Dokker,Dokker,1.5 dCi,,,,,coches.net: los 8 anuncios leídos >124.000 km,,,sin datos
