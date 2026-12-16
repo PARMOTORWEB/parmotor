@@ -2272,3 +2272,107 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-15,Ford,Tourneo Connect y Courier,Tourneo Courier,1.0 EcoBoost 100 CV,2019,44733,12599,1,coches.net Tourneo Courier Titanium,13051,3.6,sin cambios
 2026-12-15,Audi,Q5,Q5 8R,2.0 TDI,,,,,"autouncle.es 2014: 46 anuncios, los leídos >139.000 km",,,sin datos
 2026-12-15,Dacia,Dokker,Dokker,1.5 dCi,,,,,coches.net: los 8 anuncios leídos >124.000 km,,,sin datos
+2026-12-16,Audi,e-tron y Q8 e-tron,Q8 e-tron,55 quattro 408 CV,2023,92376,43890,1,coches.net Q8 e-tron 2023 (3 fichas del mismo coche),39395,-10.2,sin cambios
+2026-12-16,Audi,e-tron y Q8 e-tron,Q8 e-tron,55 quattro 408 CV,2023,58500,45990,1,coches.net Q8 e-tron 2023,48984,6.5,sin cambios
+2026-12-16,Audi,e-tron y Q8 e-tron,Q8 e-tron,55 quattro 408 CV,2023,13985,68675,1,coches.net Q8 e-tron 2023,55684,-18.9,sin cambios
+2026-12-16,Audi,e-tron y Q8 e-tron,Q8 e-tron,55 quattro 408 CV,2023,38617,50500,1,coches.net Q8 Sportback e-tron 2023,51977,2.9,sin cambios
+2026-12-16,Audi,e-tron y Q8 e-tron,Q8 e-tron,55 quattro 408 CV,2023,33573,51500,1,coches.net Q8 Sportback e-tron 2023,52736,2.4,sin cambios
+2026-12-16,Audi,e-tron y Q8 e-tron,Q8 e-tron,50 quattro 340 CV,2023,36000,65000,1,coches.net Q8 Sportback e-tron 2023,45229,-30.4,ajustado k 1.3→1.15 (ahora -25.6 %)
+2026-12-16,Audi,e-tron y Q8 e-tron,Q8 e-tron,50 quattro 340 CV,2023,60000,48500,1,coches.net Q8 Sportback e-tron 2023,42110,-13.2,ajustado k 1.3→1.15 (ahora -7.2 %)
+2026-12-16,Audi,e-tron y Q8 e-tron,Q8 e-tron,50 quattro 340 CV,2023,20000,60000,1,coches.net Q8 Sportback e-tron 2023,47309,-21.2,ajustado k 1.3→1.15 (ahora -15.7 %)
+2026-12-16,Audi,e-tron y Q8 e-tron,Q8 e-tron,SQ8 e-tron 503 CV,2023,62000,51990,1,coches.net Q8 Sportback e-tron 2023,57819,11.2,sin cambios
+2026-12-16,BMW,iX3,iX3 G08,iX3 286 CV,2022,49000,34990,1,coches.net iX3 2022,41204,17.8,sin cambios
+2026-12-16,BMW,iX3,iX3 G08,iX3 286 CV,2022,91331,34990,1,coches.net iX3 2022,32872,-6.1,sin cambios
+2026-12-16,BMW,iX3,iX3 G08,iX3 286 CV,2022,89200,32900,1,coches.net iX3 2022,33457,1.7,sin cambios
+2026-12-16,BMW,iX3,iX3 G08,iX3 286 CV,2022,67000,39900,1,coches.net iX3 2022,39085,-2,sin cambios
+2026-12-16,BMW,iX3,iX3 G08,iX3 286 CV,2022,51900,34900,1,coches.net iX3 2022,40863,17.1,sin cambios
+2026-12-16,BMW,X4,X4 F26,xDrive20i 184 CV,2018,99917,29200,1,coches.net X4 gasolina,24761,-15.2,sin cambios
+2026-12-16,BMW,X4,X4 F26,xDrive28i 245 CV,2014,97908,20990,1,coches.net X4 gasolina,23858,13.7,sin cambios
+2026-12-16,Lancia,Ypsilon,Ypsilon (2024),1.2 Hybrid 100 CV,2025,14049,18990,1,coches.net Ypsilon,21993,15.8,ajustado k 0.95→1.1 (ahora 11.4 %)
+2026-12-16,Lancia,Ypsilon,Ypsilon (2024),1.2 Hybrid 100 CV,2025,10,19590,1,coches.net Ypsilon (km 0),22901,16.9,ajustado k 0.95→1.1 (ahora 12.5 %)
+2026-12-16,Lancia,Ypsilon,Ypsilon (2024),1.2 Hybrid 100 CV,2025,32000,17990,1,coches.net Ypsilon,20831,15.8,ajustado k 0.95→1.1 (ahora 11.4 %)
+2026-12-16,Lancia,Ypsilon,Ypsilon (2024),1.2 Hybrid 100 CV,2025,7518,18990,1,coches.net Ypsilon,22415,18,ajustado k 0.95→1.1 (ahora 13.5 %)
+2026-12-16,Lancia,Ypsilon,Ypsilon (2024),1.2 Hybrid 100 CV,2025,10190,18490,1,coches.net Ypsilon (110 CV en la ficha),22242,20.3,ajustado k 0.95→1.1 (ahora 15.7 %)
+2026-12-16,Citroën,C3 Aircross,C3 Aircross II,1.2 Hybrid 136 CV,2026,15,29500,1,coches.net C3 Aircross Max Hybrid 145,26297,-10.9,ajustado k 1.05→1.2 (ahora -11.9 %)
+2026-12-16,Citroën,C3 Aircross,C3 Aircross II,1.2 Hybrid 136 CV,2026,20,23250,1,coches.net C3 Aircross Max Hybrid 145,26297,13.1,ajustado k 1.05→1.2 (ahora 11.8 %)
+2026-12-16,Citroën,C3 Aircross,C3 Aircross II,1.2 Hybrid 136 CV,2026,8762,22990,1,coches.net C3 Aircross Max Hybrid 145,25618,11.4,ajustado k 1.05→1.2 (ahora 10.1 %)
+2026-12-16,Citroën,C3 Aircross,C3 Aircross II,1.2 Hybrid 136 CV,2025,20883,20695,1,coches.net C3 Aircross Max Hybrid 145,21914,5.9,ajustado k 1.05→1.2 (ahora 1.9 %)
+2026-12-16,Kia,Picanto,Picanto II,1.0 69 CV,2015,69200,7790,1,coches.net Picanto particulares,5367,-31.1,sin cambios
+2026-12-16,Kia,Picanto,Picanto II,1.25 85 CV,2016,37000,11499,1,coches.net Picanto Sporty (automático),6299,-45.2,sin cambios
+2026-12-16,Kia,Sportage,Sportage III,1.7 CRDi 115 CV,2015,99500,11490,1,coches.net Sportage 2015,11765,2.4,sin cambios
+2026-12-16,Kia,Sportage,Sportage III,1.7 CRDi 115 CV,2015,89021,11790,1,coches.net Sportage 2015,11765,-0.2,sin cambios
+2026-12-16,Nissan,Qashqai,Qashqai I,1.6 115 CV,2013,39900,10490,1,coches.net Qashqai 2013,8794,-16.2,sin cambios
+2026-12-16,Smart,#1 y #3,#3,Brabus 428 CV,2024,21750,37900,1,coches.net Smart 3,33329,-12.1,sin cambios
+2026-12-16,Smart,#1 y #3,#3,Brabus 428 CV,2025,11638,36890,1,coches.net Smart 3,36069,-2.2,sin cambios
+2026-12-16,Smart,#1 y #3,#3,Brabus 428 CV,2025,25000,46000,1,coches.net Smart 3,34662,-24.6,sin cambios
+2026-12-16,Smart,#1 y #3,#3,Brabus 428 CV,2024,29500,29950,1,coches.net Smart 3,32585,8.8,sin cambios
+2026-12-16,Smart,#1 y #3,#3,Pro+ 272 CV,2024,25500,32500,1,coches.net Smart 3 (25th Anniversary),28353,-12.8,sin cambios
+2026-12-16,Smart,#1 y #3,#3,Pro+ 272 CV,2024,18000,34800,1,coches.net Smart 3 (25th Anniversary),28973,-16.7,sin cambios
+2026-12-16,Mitsubishi,ASX,ASX I,1.6 117 CV,2018,89430,12490,1,coches.net ASX 2018,10607,-15.1,ajustado k 1→0.85 (ahora -2.5 %)
+2026-12-16,Mitsubishi,ASX,ASX I,1.6 117 CV,2018,86000,15000,1,coches.net ASX 2018,10854,-27.6,ajustado k 1→0.85 (ahora -17 %)
+2026-12-16,Mitsubishi,ASX,ASX I,1.6 117 CV,2018,53000,15600,1,coches.net ASX gasolina,11832,-24.2,ajustado k 1→0.85 (ahora -12.9 %)
+2026-12-16,Mitsubishi,ASX,ASX I,1.6 117 CV,2019,87000,13999,1,coches.net ASX gasolina,11063,-21,ajustado k 1→0.85 (ahora -10.6 %)
+2026-12-16,Mitsubishi,ASX,ASX I,2.0 150 CV,2021,54157,17500,1,coches.net ASX gasolina,15846,-9.5,sin cambios
+2026-12-16,Volkswagen,Golf,Golf VI,1.2 TSI 105 CV,2012,45032,11990,1,coches.net Golf 2012,9202,-23.3,sin cambios
+2026-12-16,Volkswagen,Golf,Golf VI,1.4 TSI 122 CV,2012,97500,9790,1,coches.net Golf 2012 p. 2,9948,1.6,sin cambios
+2026-12-16,Volkswagen,Golf,Golf VI,1.6 TDI 105 CV,2012,76265,10990,1,coches.net Golf 2012 p. 3,10615,-3.4,sin cambios
+2026-12-16,Volkswagen,Golf,Golf VI,1.6 TDI 105 CV,2012,81200,11000,1,coches.net Golf 2012 p. 3,10615,-3.5,sin cambios
+2026-12-16,Volkswagen,Beetle,Beetle,2.0 TSI 200 CV,2013,56500,17999,1,coches.net Beetle,14750,-18.1,ajustado k 0.87→0.72 (ahora 1 %)
+2026-12-16,Volkswagen,Beetle,Beetle,1.4 TSI 160 CV,2013,60000,20900,1,coches.net Beetle (Cabrio),12643,-39.5,ajustado k 0.87→0.72 (ahora -25.5 %)
+2026-12-16,Volkswagen,Beetle,Beetle,1.4 TSI 160 CV,2012,98000,14500,1,coches.net Beetle,11938,-17.7,ajustado k 0.87→0.72 (ahora 2.9 %)
+2026-12-16,Volkswagen,Beetle,Beetle,1.2 TSI 105 CV,2016,19202,19900,1,coches.net Beetle,12514,-37.1,ajustado k 0.87→0.72 (ahora -25.8 %)
+2026-12-16,Porsche,Cayenne,Cayenne 958,Diesel 3.0 262 CV,2016,81392,41500,1,coches.net Cayenne diésel,49188,18.5,sin cambios
+2026-12-16,Maserati,Grecale,Grecale,GT 2.0 Hybrid 300 CV,2022,48559,55500,1,coches.net Grecale,53795,-3.1,sin cambios
+2026-12-16,Maserati,Grecale,Grecale,GT 2.0 Hybrid 300 CV,2023,42181,56800,1,coches.net Grecale,57597,1.4,sin cambios
+2026-12-16,Maserati,Grecale,Grecale,GT 2.0 Hybrid 300 CV,2023,23000,55990,1,coches.net Grecale,60829,8.6,sin cambios
+2026-12-16,Maserati,Grecale,Grecale,GT 2.0 Hybrid 300 CV,2024,25900,63900,1,coches.net Grecale,63459,-0.7,sin cambios
+2026-12-16,Maserati,Grecale,Grecale,GT 2.0 Hybrid 300 CV,2024,45400,74990,1,coches.net Grecale,59852,-20.2,sin cambios
+2026-12-16,Maserati,Grecale,Grecale,GT 2.0 Hybrid 300 CV,2023,86000,48990,1,coches.net Grecale,46617,-4.8,sin cambios
+2026-12-16,Maserati,Grecale,Grecale,Modena 2.0 Hybrid 330 CV,2024,15500,86900,1,coches.net Grecale,73766,-15.1,sin cambios
+2026-12-16,Maserati,Grecale,Grecale,Modena 2.0 Hybrid 330 CV,2023,67000,55800,1,coches.net Grecale,60262,8,sin cambios
+2026-12-16,Abarth,500 y 595,500 y 595 (2008),1.4 T-Jet 180 CV,2018,29000,18900,1,coches.net Abarth 500 2018,22723,20.2,ajustado k 0.75→0.85 (ahora 9.7 %)
+2026-12-16,Abarth,500 y 595,500 y 595 (2008),1.4 T-Jet 180 CV,2018,97821,16390,1,coches.net Abarth 500 2018,19208,17.2,ajustado k 0.75→0.85 (ahora 6.9 %)
+2026-12-16,Abarth,500 y 595,500 y 595 (2008),1.4 T-Jet 180 CV,2018,33000,22900,1,coches.net Abarth 500 2018,22723,-0.8,ajustado k 0.75→0.85 (ahora -9.5 %)
+2026-12-16,SsangYong,Rexton y Musso,Rexton (2017),2.2 e-XDi 181 CV,2019,50400,24990,1,coches.net Rexton 2019,24296,-2.8,sin cambios
+2026-12-16,SsangYong,Rexton y Musso,Rexton (2017),2.2 e-XDi 181 CV,2017,99000,14900,1,coches.net Rexton,21329,43.1,sin cambios
+2026-12-16,SsangYong,Rexton y Musso,Rexton (2017),2.2 e-XDi 202 CV,2023,49925,29990,1,coches.net Rexton,32037,6.8,sin cambios
+2026-12-16,SsangYong,Rexton y Musso,Rexton (2017),2.2 e-XDi 202 CV,2023,77537,29790,1,coches.net Rexton,28599,-4,sin cambios
+2026-12-16,SsangYong,Rexton y Musso,Rexton (2017),2.2 e-XDi 202 CV,2023,69451,29950,1,coches.net Rexton,30254,1,sin cambios
+2026-12-16,Jaguar,XF,XF II,20d 2.0 180 CV,2020,98827,18890,1,coches.net XF diésel,22598,19.6,ajustado k 1.3→1.45 (ahora 7.2 %)
+2026-12-16,Jaguar,XF,XF II,20d 2.0 163 CV,2020,69019,21970,1,coches.net XF diésel,25657,16.8,ajustado k 1.3→1.45 (ahora 4.7 %)
+2026-12-16,Land Rover,Range Rover Sport,Range Rover Sport L461,D250 3.0 (microhíbrido) 249 CV,2023,37500,74900,1,coches.net Range Rover Sport 2023,75998,1.5,sin cambios
+2026-12-16,Land Rover,Range Rover Sport,Range Rover Sport L461,D250 3.0 (microhíbrido) 249 CV,2023,82000,71500,1,coches.net Range Rover Sport 2023,63343,-11.4,sin cambios
+2026-12-16,Land Rover,Range Rover Sport,Range Rover Sport L461,D300 3.0 (microhíbrido) 300 CV,2023,51000,74900,1,coches.net Range Rover Sport 2023,78401,4.7,sin cambios
+2026-12-16,Land Rover,Range Rover Sport,Range Rover Sport L461,D300 3.0 (microhíbrido) 300 CV,2023,29000,74990,1,coches.net Range Rover Sport 2023,83331,11.1,sin cambios
+2026-12-16,Land Rover,Range Rover Sport,Range Rover Sport L461,P440e (enchufable) 440 CV,2023,55844,94500,1,coches.net Range Rover Sport 2023,71476,-24.4,sin cambios
+2026-12-16,Mini,Countryman,Countryman R60,Cooper D 112 CV,2015,17100,17900,1,coches.net Countryman 2015,12746,-28.8,sin cambios
+2026-12-16,Mini,Countryman,Countryman R60,Cooper D 112 CV,2015,89000,13990,1,coches.net Countryman 2015,12746,-8.9,sin cambios
+2026-12-16,Seat,León,León II,1.2 TSI 105 CV,2011,89976,8499,1,coches.net León 2011,7985,-6,sin cambios
+2026-12-16,Audi,TT,TT 8J,1.8 TFSI 160 CV,2012,79999,16500,1,coches.net TT 2012 (Roadster),16910,2.5,sin cambios
+2026-12-16,Mercedes-Benz,EQS y EQC,EQS,EQS 580 4MATIC 523 CV,2022,95000,63900,1,coches.net EQS 2022,59229,-7.3,sin cambios
+2026-12-16,Mercedes-Benz,EQS y EQC,EQS,EQS 580 4MATIC 523 CV,2022,13512,77500,1,coches.net EQS 2022,83897,8.3,sin cambios
+2026-12-16,Mercedes-Benz,EQS y EQC,EQS,EQS 580 4MATIC 523 CV,2022,56350,65700,1,coches.net EQS 2022,74983,14.1,sin cambios
+2026-12-16,Mercedes-Benz,EQS y EQC,EQS,EQS 580 4MATIC 523 CV,2022,49800,74990,1,coches.net EQS 2022,76417,1.9,sin cambios
+2026-12-16,Mercedes-Benz,EQS y EQC,EQS,EQS 450+ 333 CV,2022,74803,57300,1,coches.net EQS 2022,57553,0.4,sin cambios
+2026-12-16,Mercedes-Benz,EQS y EQC,EQS,EQS 53 AMG 658 CV,2022,59500,67000,1,coches.net EQS 2022,87103,30,sin cambios
+2026-12-16,Renault,Clio,Clio VI,E-Tech Full Hybrid 160 CV,2026,5500,23500,1,coches.net Clio 2026,25973,10.5,sin cambios
+2026-12-16,Renault,Clio,Clio VI,E-Tech Full Hybrid 160 CV,2026,4411,28450,1,coches.net Clio 2026 (esprit Alpine),26057,-8.4,sin cambios
+2026-12-16,Renault,Clio,Clio VI,E-Tech Full Hybrid 160 CV,2026,100,25000,1,coches.net Clio 2026,26393,5.6,sin cambios
+2026-12-16,Renault,Clio,Clio VI,TCe 115 CV,2026,2021,20490,1,coches.net Clio 2026,20828,1.6,sin cambios
+2026-12-16,Alfa Romeo,MiTo,MiTo,0.9 TwinAir 105 CV,2016,86391,8950,1,coches.net MiTo,8910,-0.4,sin cambios
+2026-12-16,Alfa Romeo,MiTo,MiTo,1.4 TB MultiAir 170 CV,2017,59000,12990,1,coches.net MiTo (Veloce),11872,-8.6,sin cambios
+2026-12-16,Subaru,Outback,Outback VI,2.5 169 CV,2022,67525,30900,1,coches.net Outback 2022,32889,6.4,sin cambios
+2026-12-16,Subaru,Outback,Outback VI,2.5 169 CV,2022,86000,32900,1,coches.net Outback 2022,28938,-12,sin cambios
+2026-12-16,Subaru,Outback,Outback VI,2.5 169 CV,2022,58023,27450,1,coches.net Outback 2022,33832,23.2,sin cambios
+2026-12-16,Subaru,Outback,Outback VI,2.5 169 CV,2022,72000,29990,1,coches.net Outback 2022,32180,7.3,sin cambios
+2026-12-16,Mini,Countryman,Countryman R60,One D 90 CV,2013,99000,9000,1,coches.net Countryman diésel,9809,9,sin cambios
+2026-12-16,Mini,Countryman,Countryman R60,Cooper D 112 CV,2013,40931,11450,1,coches.net Countryman diésel,11089,-3.2,sin cambios
+2026-12-16,Jaguar,XF,XF II,20d 2.0 180 CV,2017,80000,12999,1,coches.net XF diésel berlina (R-Sport),19958,53.5,ajustado k 1.3→1.45 (ahora 31.9 %)
+2026-12-16,Jaguar,XF,XF I,2.2 D 200 CV,2015,76000,16790,1,coches.net XF negro,16750,-0.2,sin cambios
+2026-12-16,Smart,#1 y #3,#3,Brabus 428 CV,2024,21000,29990,1,coches.net Smart 2024,33401,11.4,sin cambios
+2026-12-16,Audi,A5,A5 8T (Coupé y Sportback),todas,,,,,coches.net A5 2015 p. 2 y S line: los leídos >100.000 km,,,sin datos
+2026-12-16,Kia,Rio,Rio III,todas,,,,,coches.net Rio y Rio UEFA Euro2016: los leídos >100.000 km,,,sin datos
+2026-12-16,Opel,Corsa,Corsa D,todas,,,,,coches.net Corsa 2013 p. 1 y 2: sin anuncios válidos ≤100.000 km,,,sin datos
+2026-12-16,Opel,Insignia,Insignia A,todas,,,,,coches.net Insignia Selective: los leídos >100.000 km,,,sin datos
+2026-12-16,Peugeot,307 y 308,308 I,todas,,,,,coches.net 308 2012: los leídos >100.000 km,,,sin datos
+2026-12-16,Renault,Mégane,Mégane III,todas,,,,,coches.net Mégane 2015 y Limited: los leídos >100.000 km,,,sin datos
