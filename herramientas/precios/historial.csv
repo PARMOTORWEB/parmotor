@@ -2376,3 +2376,173 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-16,Opel,Insignia,Insignia A,todas,,,,,coches.net Insignia Selective: los leídos >100.000 km,,,sin datos
 2026-12-16,Peugeot,307 y 308,308 I,todas,,,,,coches.net 308 2012: los leídos >100.000 km,,,sin datos
 2026-12-16,Renault,Mégane,Mégane III,todas,,,,,coches.net Mégane 2015 y Limited: los leídos >100.000 km,,,sin datos
+2026-12-17,Audi,Q3,Q3 (2025),TFSI 150 CV,2026,18408,49900,1,coches.net Q3 2026,41612,-16.6,ajustado k 1→0.85 (ahora -15.6 %)
+2026-12-17,Audi,Q3,Q3 (2025),TFSI 150 CV,2026,9950,45800,1,coches.net Q3 2026,42710,-6.7,ajustado k 1→0.85 (ahora -5.7 %)
+2026-12-17,Audi,Q3,Q3 (2025),TFSI 150 CV,2026,21242,48900,1,coches.net Q3 2026,41244,-15.7,ajustado k 1→0.85 (ahora -14.7 %)
+2026-12-17,Audi,Q3,Q3 (2025),e-hybrid (enchufable) 272 CV,2026,6670,55900,1,coches.net Q3 2026,48066,-14,ajustado k 1→0.85 (ahora -13 %)
+2026-12-17,Audi,Q3,Q3 (2025),e-hybrid (enchufable) 272 CV,2026,9999,47990,1,coches.net Q3 2026,47584,-0.8,ajustado k 1→0.85 (ahora 0.3 %)
+2026-12-17,Audi,Q3,Q3 (2025),e-hybrid (enchufable) 272 CV,2026,24054,57520,1,coches.net Q3 2026,45551,-20.8,ajustado k 1→0.85 (ahora -19.9 %)
+2026-12-17,Audi,Q3,Q3 F3,35 TDI 150 CV,2025,20497,37900,1,coches.net Q3 2025,33495,-11.6,ajustado k 0.86→0.78 (ahora -9.8 %)
+2026-12-17,Audi,Q3,Q3 F3,35 TDI 150 CV,2025,32092,33190,1,coches.net Q3 2025,32354,-2.5,ajustado k 0.86→0.78 (ahora -0.5 %)
+2026-12-17,Audi,Q3,Q3 F3,35 TDI 150 CV,2025,25916,39845,1,coches.net Q3 2025,32962,-17.3,ajustado k 0.86→0.78 (ahora -15.5 %)
+2026-12-17,Audi,Q3,Q3 F3,35 TDI 150 CV,2025,31390,34690,1,coches.net Q3 2025,32423,-6.5,ajustado k 0.86→0.78 (ahora -4.6 %)
+2026-12-17,Audi,Q3,Q3 F3,35 TDI 150 CV,2025,10950,39900,1,coches.net Q3 2025,34435,-13.7,ajustado k 0.86→0.78 (ahora -11.9 %)
+2026-12-17,Audi,A6 e-tron,A6 e-tron,performance 367 CV,2025,6715,60900,1,coches.net A6 e-tron (381 CV con overboost),57052,-6.3,sin cambios
+2026-12-17,Audi,A6 e-tron,A6 e-tron,performance 367 CV,2026,8000,69900,1,coches.net A6 e-tron (381 CV con overboost),64705,-7.4,sin cambios
+2026-12-17,Audi,A6 e-tron,A6 e-tron,performance 367 CV,2026,7999,73900,1,coches.net A6 e-tron (381 CV con overboost),64706,-12.4,sin cambios
+2026-12-17,Audi,A6 e-tron,A6 e-tron,performance 367 CV,2026,8797,68852,1,coches.net A6 e-tron (381 CV con overboost),64550,-6.2,sin cambios
+2026-12-17,Audi,A6 e-tron,A6 e-tron,performance 367 CV,2026,15000,61490,1,coches.net A6 e-tron (381 CV con overboost),63337,3,sin cambios
+2026-12-17,Audi,A6 e-tron,A6 e-tron,performance 367 CV,2026,21000,49900,1,coches.net A6 e-tron (381 CV con overboost),62164,24.6,sin cambios
+2026-12-17,Audi,A6 e-tron,A6 e-tron,e-tron 286 CV,2026,9000,62900,1,coches.net A6 e-tron (326 CV con overboost),58489,-7,sin cambios
+2026-12-17,BMW,Serie 7,Serie 7 G70,i7 xDrive60 544 CV,2026,51,89900,1,coches.net i7,126120,40.3,ajustado k 1.3→1.45 (ahora 38.7 %)
+2026-12-17,BMW,Serie 7,Serie 7 G70,i7 xDrive60 544 CV,2024,16000,89900,1,coches.net i7,96537,7.4,ajustado k 1.3→1.45 (ahora 1.8 %)
+2026-12-17,BMW,Serie 7,Serie 7 G70,i7 xDrive60 544 CV,2023,68935,69900,1,coches.net i7,78125,11.8,ajustado k 1.3→1.45 (ahora 4.5 %)
+2026-12-17,BMW,Serie 7,Serie 7 G70,i7 eDrive50 455 CV,2024,31005,70900,1,coches.net i7,82871,16.9,ajustado k 1.3→1.45 (ahora 10.9 %)
+2026-12-17,BMW,Serie 7,Serie 7 G70,740d xDrive 299 CV,2023,65000,80900,1,coches.net Serie 7 p. 2,78657,-2.8,sin cambios
+2026-12-17,BMW,Serie 6 y Serie 8,Serie 8 G14/G15/G16,M8 Competition 625 CV,2020,89100,89000,1,coches.net Serie 8,86242,-3.1,ajustado k 1.2→1.28 (ahora -8.6 %)
+2026-12-17,BMW,Serie 6 y Serie 8,Serie 8 G14/G15/G16,M8 Competition 625 CV,2020,99700,79900,1,coches.net Serie 8,79457,-0.6,ajustado k 1.2→1.28 (ahora -6.2 %)
+2026-12-17,BMW,Serie 6 y Serie 8,Serie 8 G14/G15/G16,M8 Competition 625 CV,2020,62000,79900,1,coches.net Serie 8,100662,26,ajustado k 1.2→1.28 (ahora 18.8 %)
+2026-12-17,BMW,Serie 6 y Serie 8,Serie 8 G14/G15/G16,M8 Competition 625 CV,2021,20000,109900,1,coches.net Serie 8,114882,4.5,ajustado k 1.2→1.28 (ahora -0.7 %)
+2026-12-17,BMW,Serie 6 y Serie 8,Serie 8 G14/G15/G16,M8 Competition 625 CV,2024,17272,115890,1,coches.net Serie 8,137439,18.6,ajustado k 1.2→1.28 (ahora 15.3 %)
+2026-12-17,BMW,Serie 6 y Serie 8,Serie 8 G14/G15/G16,M8 Competition 625 CV,2026,12,139900,1,coches.net Serie 8,175340,25.3,ajustado k 1.2→1.28 (ahora 24.6 %)
+2026-12-17,BMW,Serie 6 y Serie 8,Serie 8 G14/G15/G16,M850i xDrive 530 CV,2023,99800,69900,1,coches.net Serie 8,69432,-0.7,sin cambios
+2026-12-17,Citroën,Ami,Ami,Ami 8 CV,2022,26077,6300,1,coches.net Ami,4578,-27.3,ajustado k 1.2→1.05 (ahora -21.2 %)
+2026-12-17,Citroën,Ami,Ami,Ami 8 CV,2022,30150,5900,1,coches.net Ami,4528,-23.3,ajustado k 1.2→1.05 (ahora -16.8 %)
+2026-12-17,Citroën,Ami,Ami,Ami 8 CV,2022,23000,5350,1,coches.net Ami,4616,-13.7,ajustado k 1.2→1.05 (ahora -6.4 %)
+2026-12-17,Citroën,Ami,Ami,Ami 8 CV,2022,1600,6000,1,coches.net Ami,4707,-21.6,ajustado k 1.2→1.05 (ahora -14.9 %)
+2026-12-17,Citroën,Ami,Ami,Ami 8 CV,2022,380,6495,1,coches.net Ami,4707,-27.5,ajustado k 1.2→1.05 (ahora -21.4 %)
+2026-12-17,Citroën,Ami,Ami,Ami 8 CV,2025,11500,6500,1,coches.net Ami,5483,-15.6,ajustado k 1.2→1.05 (ahora -12.3 %)
+2026-12-17,Citroën,Ami,Ami,Ami 8 CV,2026,1,8415,1,coches.net Ami,6575,-21.9,ajustado k 1.2→1.05 (ahora -20.9 %)
+2026-12-17,Citroën,C5 Aircross,C5 Aircross II,1.2 Hybrid 145 CV,2026,475,29500,1,coches.net C5 Aircross 2026,34879,18.2,ajustado k 1.1→1.25 (ahora 16.9 %)
+2026-12-17,Citroën,C5 Aircross,C5 Aircross II,1.2 Hybrid 145 CV,2026,10000,27900,1,coches.net C5 Aircross 2026,33897,21.5,ajustado k 1.1→1.25 (ahora 20.1 %)
+2026-12-17,Citroën,C5 Aircross,C5 Aircross II,1.2 Hybrid 145 CV,2026,7540,30870,1,coches.net C5 Aircross 2026,34151,10.6,ajustado k 1.1→1.25 (ahora 9.3 %)
+2026-12-17,Citroën,C5 Aircross,C5 Aircross II,1.2 Hybrid 145 CV,2026,10,30990,1,coches.net C5 Aircross 2026,34927,12.7,ajustado k 1.1→1.25 (ahora 11.4 %)
+2026-12-17,Citroën,C5 Aircross,C5 Aircross II,1.2 Hybrid 145 CV,2026,19900,27990,1,coches.net C5 Aircross 2026,32877,17.5,ajustado k 1.1→1.25 (ahora 16.1 %)
+2026-12-17,Citroën,C5 Aircross,C5 Aircross II,1.2 Hybrid 145 CV,2026,328,29995,1,coches.net C5 Aircross 2026,34894,16.3,ajustado k 1.1→1.25 (ahora 15 %)
+2026-12-17,Citroën,C5 Aircross,C5 Aircross II,1.2 Hybrid 145 CV,2026,5229,26900,1,coches.net C5 Aircross 2026,34389,27.8,ajustado k 1.1→1.25 (ahora 26.4 %)
+2026-12-17,Citroën,C5 Aircross,C5 Aircross II,1.2 Hybrid 145 CV,2026,2,30990,1,coches.net C5 Aircross 2026,34928,12.7,ajustado k 1.1→1.25 (ahora 11.4 %)
+2026-12-17,Citroën,C-Elysée,C-Elysée,1.2 PureTech 82 CV,2019,69222,7390,1,coches.net C-Elysée 2019 y gasolina,8502,15,sin cambios
+2026-12-17,Citroën,C-Elysée,C-Elysée,1.2 PureTech 82 CV,2019,68000,9900,1,coches.net C-Elysée 2019 y gasolina,8530,-13.8,sin cambios
+2026-12-17,Citroën,C-Elysée,C-Elysée,1.2 PureTech 82 CV,2016,96638,6290,1,coches.net C-Elysée 2019 y gasolina,6663,5.9,sin cambios
+2026-12-17,Citroën,C-Elysée,C-Elysée,1.2 PureTech 82 CV,2017,72663,7690,1,coches.net C-Elysée 2019 y gasolina,7638,-0.7,sin cambios
+2026-12-17,Citroën,C-Elysée,C-Elysée,1.5 BlueHDi 102 CV,2019,50000,8490,1,coches.net C-Elysée 2019,10461,23.2,sin cambios
+2026-12-17,Kia,EV4 y EV5,EV4,81 kWh 204 CV,2025,11300,36990,1,coches.net EV4,31527,-14.8,sin cambios
+2026-12-17,Kia,EV4 y EV5,EV4,81 kWh 204 CV,2025,13500,31990,1,coches.net EV4,31325,-2.1,sin cambios
+2026-12-17,Kia,EV4 y EV5,EV4,81 kWh 204 CV,2025,10050,33990,1,coches.net EV4,31642,-6.9,sin cambios
+2026-12-17,Kia,EV4 y EV5,EV4,81 kWh 204 CV,2025,5000,37990,1,coches.net EV4,32107,-15.5,sin cambios
+2026-12-17,Kia,EV4 y EV5,EV4,81 kWh 204 CV,2026,8000,35900,1,coches.net EV4,36235,0.9,sin cambios
+2026-12-17,Kia,EV4 y EV5,EV4,81 kWh 204 CV,2026,133,39990,1,coches.net EV4,37096,-7.2,sin cambios
+2026-12-17,Kia,EV4 y EV5,EV4,81 kWh 204 CV,2025,7000,33990,1,coches.net EV4,31923,-6.1,sin cambios
+2026-12-17,Kia,Soul,Soul II,1.6 GDi 132 CV,2017,52000,10990,1,coches.net Soul,9939,-9.6,ajustado k 1.05→0.95 (ahora 0.1 %)
+2026-12-17,Kia,Soul,Soul II,1.6 GDi 132 CV,2015,92000,10975,1,coches.net Soul,8550,-22.1,ajustado k 1.05→0.95 (ahora -12.1 %)
+2026-12-17,Kia,Soul,Soul II,1.6 GDi 132 CV,2017,74788,10999,1,coches.net Soul,9939,-9.6,ajustado k 1.05→0.95 (ahora 0 %)
+2026-12-17,Kia,Soul,Soul I,1.6 CRDi 128 CV,2009,83600,6990,1,coches.net Soul,5172,-26,sin cambios
+2026-12-17,Lexus,ES,ES VII,2.5 Hybrid 218 CV,2021,96811,31970,1,coches.net ES y ES 2023,29575,-7.5,sin cambios
+2026-12-17,Lexus,ES,ES VII,2.5 Hybrid 218 CV,2025,9000,39999,1,coches.net ES y ES 2023,47897,19.7,sin cambios
+2026-12-17,Lexus,ES,ES VII,2.5 Hybrid 218 CV,2024,81297,39900,1,coches.net ES y ES 2023,35305,-11.5,sin cambios
+2026-12-17,Lexus,ES,ES VII,2.5 Hybrid 218 CV,2023,95587,39900,1,coches.net ES y ES 2023,30715,-23,sin cambios
+2026-12-17,Lexus,ES,ES VII,2.5 Hybrid 218 CV,2025,41950,37999,1,coches.net ES y ES 2023,43322,14,sin cambios
+2026-12-17,Lexus,ES,ES VII,2.5 Hybrid 218 CV,2023,14000,38500,1,coches.net ES y ES 2023,44692,16.1,sin cambios
+2026-12-17,Lexus,ES,ES VII,2.5 Hybrid 218 CV,2023,21000,41999,1,coches.net ES y ES 2023,43846,4.4,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463A,G 63 AMG 585 CV,2021,69900,169900,1,coches.net Clase G 2021 y p. 2,166702,-1.9,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463A,G 63 AMG 585 CV,2021,52000,164990,1,coches.net Clase G 2021 y p. 2,175374,6.3,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463A,G 63 AMG 585 CV,2021,79656,154990,1,coches.net Clase G 2021 y p. 2,155737,0.5,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463A,G 63 AMG 585 CV,2020,38000,179000,1,coches.net Clase G 2021 y p. 2,178212,-0.4,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463A,G 63 AMG 585 CV,2026,10,274900,1,coches.net Clase G 2021 y p. 2,214483,-22,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463A,G 500 422 CV,2021,38000,139990,1,coches.net Clase G 2021,127510,-8.9,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463A,G 580 EQ (eléctrico) 587 CV,2025,38000,124990,1,coches.net Clase G p. 2,122810,-1.7,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463A,G 580 EQ (eléctrico) 587 CV,2026,2,183690,1,coches.net Clase G p. 2,145852,-20.6,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463,G 350 BlueTEC 211 CV,2012,88000,72980,1,coches.net Clase G p. 2,58996,-19.2,sin cambios
+2026-12-17,Mercedes-Benz,Clase G,Clase G W463,G 63 AMG 544 CV,2016,87000,77990,1,coches.net Clase G p. 2 (571 CV),119574,53.3,sin cambios
+2026-12-17,Mercedes-Benz,CLA,CLA (2025),CLA 250+ eléctrico 272 CV,2025,21500,44500,1,coches.net CLA 2025 y 2026,40578,-8.8,ajustado k 1.05→0.9 (ahora -5.2 %)
+2026-12-17,Mercedes-Benz,CLA,CLA (2025),CLA 250+ eléctrico 272 CV,2025,11947,51490,1,coches.net CLA 2025 y 2026,41744,-18.9,ajustado k 1.05→0.9 (ahora -15.7 %)
+2026-12-17,Mercedes-Benz,CLA,CLA (2025),CLA 250+ eléctrico 272 CV,2026,20,56890,1,coches.net CLA 2025 y 2026,48785,-14.2,ajustado k 1.05→0.9 (ahora -13.2 %)
+2026-12-17,Mercedes-Benz,CLA,CLA (2025),CLA 250+ eléctrico 272 CV,2026,10,50900,1,coches.net CLA 2025 y 2026,48786,-4.2,ajustado k 1.05→0.9 (ahora -3 %)
+2026-12-17,Mercedes-Benz,CLA,CLA C118,CLA 200 d 150 CV,2025,27000,33490,1,coches.net CLA 2025,35154,5,sin cambios
+2026-12-17,Mercedes-Benz,CLA,CLA C118,CLA 200 163 CV,2025,28590,36890,1,coches.net CLA 2025 (Shooting Brake),33556,-9,sin cambios
+2026-12-17,Mercedes-Benz,CLA,CLA C118,CLA 220 d 190 CV,2025,16898,36990,1,coches.net CLA 2025 (Shooting Brake),38934,5.3,sin cambios
+2026-12-17,Mercedes-Benz,CLA,CLA C118,CLA 220 d 190 CV,2025,8558,38890,1,coches.net CLA 2025 (Shooting Brake),39878,2.5,sin cambios
+2026-12-17,Mercedes-Benz,CLA,CLA C118,CLA 220 d 190 CV,2025,7589,38890,1,coches.net CLA 2025 (Shooting Brake),39988,2.8,sin cambios
+2026-12-17,Mercedes-Benz,CLA,CLA C118,CLA 250 e (enchufable) 218 CV,2025,19000,38800,1,coches.net CLA 2025 (Shooting Brake),37636,-3,sin cambios
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT,GT 462 CV,2015,99386,71990,1,coches.net AMG GT,84567,17.5,ajustado k 0.75→0.9 (ahora -1.9 %)
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT,GT S 510 CV,2015,83000,79999,1,coches.net AMG GT,98957,23.7,ajustado k 0.75→0.9 (ahora 3.3 %)
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT,GT S 510 CV,2015,96000,82999,1,coches.net AMG GT,96365,16.1,ajustado k 0.75→0.9 (ahora -3 %)
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT,GT S 510 CV,2015,76200,97900,1,coches.net AMG GT,98957,1.1,ajustado k 0.75→0.9 (ahora -15.6 %)
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT,GT S 510 CV,2016,75000,82999,1,coches.net AMG GT,103620,24.8,ajustado k 0.75→0.9 (ahora 5.7 %)
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT,GT S 510 CV,2016,76133,84600,1,coches.net AMG GT,103620,22.5,ajustado k 0.75→0.9 (ahora 3.7 %)
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT,GT C 557 CV,2022,22000,115000,1,coches.net Mercedes-AMG GT,152843,32.9,ajustado k 0.75→0.9 (ahora 22.5 %)
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT 4 puertas,GT 53 435 CV,2023,10905,169900,1,coches.net Mercedes-AMG GT,115190,-32.2,sin cambios
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT 4 puertas,GT 53 435 CV,2020,98223,87890,1,coches.net Mercedes-AMG GT,78828,-10.3,sin cambios
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT 4 puertas,GT 53 435 CV,2024,9000,139900,1,coches.net Mercedes-AMG GT,116383,-16.8,sin cambios
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT 4 puertas,GT 53 435 CV,2023,76000,93500,1,coches.net Mercedes-AMG GT,92620,-0.9,sin cambios
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT 4 puertas,GT 53 435 CV,2020,67026,74950,1,coches.net Mercedes-AMG GT,97339,29.9,sin cambios
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT 4 puertas,GT 53 435 CV,2020,97200,87900,1,coches.net Mercedes-AMG GT,79470,-9.6,sin cambios
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT 4 puertas,GT 63 S 639 CV,2020,99000,104000,1,coches.net Mercedes-AMG GT,124039,19.3,sin cambios
+2026-12-17,Mercedes-Benz,SL y AMG GT,AMG GT 4 puertas,GT 63 S 639 CV,2020,99000,98900,1,coches.net Mercedes-AMG GT,124039,25.4,sin cambios
+2026-12-17,MG,MG3 y MG5,MG5,Long Range 156 CV,2022,63000,17500,1,coches.net MG5,18648,6.6,sin cambios
+2026-12-17,MG,MG3 y MG5,MG5,Long Range 156 CV,2025,25000,23900,1,coches.net MG5,23476,-1.8,sin cambios
+2026-12-17,MG,Marvel R y Cyberster,Marvel R,Performance 288 CV,2025,19404,30730,1,coches.net Marvel R,33136,7.8,sin cambios
+2026-12-17,MG,Marvel R y Cyberster,Marvel R,Performance 288 CV,2025,12000,33990,1,coches.net Marvel R,33869,-0.4,sin cambios
+2026-12-17,MG,Marvel R y Cyberster,Marvel R,Performance 288 CV,2022,24267,26000,1,coches.net Marvel R,28060,7.9,sin cambios
+2026-12-17,Mazda,Mazda6e y CX-6e,Mazda6e,80 kWh 245 CV,2025,12960,34500,1,coches.net Mazda6e,35396,2.6,sin cambios
+2026-12-17,Mazda,Mazda6e y CX-6e,Mazda6e,80 kWh 245 CV,2025,12900,35900,1,coches.net Mazda6e,35402,-1.4,sin cambios
+2026-12-17,Mazda,Mazda6e y CX-6e,Mazda6e,80 kWh 245 CV,2025,8100,33900,1,coches.net Mazda6e,35901,5.9,sin cambios
+2026-12-17,Mazda,Mazda6e y CX-6e,Mazda6e,80 kWh 245 CV,2025,25094,33990,1,coches.net Mazda6e,34137,0.4,sin cambios
+2026-12-17,Mazda,Mazda6e y CX-6e,Mazda6e,80 kWh 245 CV,2026,1000,41125,1,coches.net Mazda6e,42123,2.4,sin cambios
+2026-12-17,Mazda,Mazda6e y CX-6e,Mazda6e,68.8 kWh 258 CV,2026,2500,37900,1,coches.net Mazda6e,39315,3.7,sin cambios
+2026-12-17,Mazda,CX-5,CX-5 III,2.5 e-Skyactiv-G 141 CV,2026,7500,33500,1,coches.net CX-5 2026,39082,16.7,ajustado k 0.95→1.1 (ahora 15.3 %)
+2026-12-17,Mazda,CX-5,CX-5 III,2.5 e-Skyactiv-G 141 CV,2026,5,35300,1,coches.net CX-5 2026,39966,13.2,ajustado k 0.95→1.1 (ahora 11.9 %)
+2026-12-17,Mazda,CX-5,CX-5 III,2.5 e-Skyactiv-G 141 CV,2026,50,33990,1,coches.net CX-5 2026,39961,17.6,ajustado k 0.95→1.1 (ahora 16.2 %)
+2026-12-17,Mazda,CX-5,CX-5 III,2.5 e-Skyactiv-G 141 CV,2026,10,37500,1,coches.net CX-5 2026,39965,6.6,ajustado k 0.95→1.1 (ahora 5.3 %)
+2026-12-17,Mazda,CX-5,CX-5 III,2.5 e-Skyactiv-G 141 CV,2026,935,35900,1,coches.net CX-5 2026,39856,11,ajustado k 0.95→1.1 (ahora 9.7 %)
+2026-12-17,Mazda,CX-5,CX-5 III,2.5 e-Skyactiv-G 141 CV,2026,10100,35900,1,coches.net CX-5 2026,38776,8,ajustado k 0.95→1.1 (ahora 6.8 %)
+2026-12-17,Mazda,CX-5,CX-5 III,2.5 e-Skyactiv-G 141 CV,2026,7800,37200,1,coches.net CX-5 2026,39047,5,ajustado k 0.95→1.1 (ahora 3.7 %)
+2026-12-17,Nissan,Leaf,Leaf II,Leaf 40 kWh 150 CV,2022,59500,14990,1,coches.net Leaf eléctrico p. 2,17933,19.6,ajustado k 1.35→1.5 (ahora 10.3 %)
+2026-12-17,Nissan,Leaf,Leaf II,Leaf 40 kWh 150 CV,2022,19969,16390,1,coches.net Leaf eléctrico p. 2,20021,22.2,ajustado k 1.35→1.5 (ahora 12.6 %)
+2026-12-17,Nissan,Leaf,Leaf II,Leaf 40 kWh 150 CV,2019,22458,13890,1,coches.net Leaf eléctrico p. 2,14884,7.2,ajustado k 1.35→1.5 (ahora -5.3 %)
+2026-12-17,Nissan,Leaf,Leaf II,Leaf e+ 62 kWh 217 CV,2022,45977,16890,1,coches.net Leaf eléctrico p. 2,22377,32.5,ajustado k 1.35→1.5 (ahora 22.1 %)
+2026-12-17,Nissan,Leaf,Leaf II,Leaf e+ 62 kWh 217 CV,2022,81511,16390,1,coches.net Leaf eléctrico p. 2,19151,16.8,ajustado k 1.35→1.5 (ahora 7.7 %)
+2026-12-17,Renault,Zoe,Zoe I,Q90 88 CV,2018,25023,11580,1,coches.net Zoe Intens (40 kWh),10131,-12.5,ajustado k 1.2→1.05 (ahora 0.4 %)
+2026-12-17,Renault,Zoe,Zoe I,Q90 88 CV,2017,90000,10250,1,coches.net Zoe Intens (40 kWh),8643,-15.7,ajustado k 1.2→1.05 (ahora -1.8 %)
+2026-12-17,Renault,Zoe,Zoe I,R90 88 CV,2016,36000,10990,1,"coches.net Zoe Intens (40 kWh, 92 CV)",8488,-22.8,ajustado k 1.2→1.05 (ahora -8.8 %)
+2026-12-17,Renault,Zoe,Zoe I,R240 88 CV,2014,90000,5950,1,coches.net Zoe Intens 2014,7112,19.5,sin cambios
+2026-12-17,Renault,Zoe,Zoe II,R110 108 CV,2022,69700,16990,1,coches.net Zoe Intens,15318,-9.8,sin cambios
+2026-12-17,Renault,Zoe,Zoe II,R135 135 CV,2023,100,22900,1,coches.net Zoe Intens,20980,-8.4,sin cambios
+2026-12-17,Volkswagen,Multivan y California,T6 y T6.1,2.0 TDI 204 CV,2021,94000,44500,1,coches.net Multivan 2021,44226,-0.6,sin cambios
+2026-12-17,Volkswagen,Multivan y California,T6 y T6.1,2.0 TDI 150 CV,2021,94000,40990,1,coches.net Multivan,36600,-10.7,sin cambios
+2026-12-17,Ford,Tourneo Connect y Courier,Tourneo Connect III,2.0 EcoBlue 122 CV,2023,92000,27499,1,coches.net Tourneo Connect 2023,20223,-26.5,ajustado k 0.9→0.8 (ahora -23.1 %)
+2026-12-17,Ford,Tourneo Connect y Courier,Tourneo Connect III,2.0 EcoBlue 102 CV,2025,20203,26600,1,coches.net Tourneo Connect,26006,-2.2,sin cambios
+2026-12-17,Ford,Tourneo Connect y Courier,Tourneo Connect III,1.5 EcoBoost 114 CV,2023,73000,25900,1,coches.net Tourneo Connect 2023,20681,-20.2,ajustado k 0.9→0.8 (ahora -16.5 %)
+2026-12-17,Ford,Tourneo Connect y Courier,Tourneo Connect III,2.0 EcoBlue 4x4 122 CV,2025,341,34900,1,coches.net Tourneo Connect,31318,-10.3,ajustado k 0.9→0.8 (ahora -7.9 %)
+2026-12-17,Ford,Ranger,Ranger III,2.0 EcoBlue 213 CV,2020,80162,35990,1,coches.net Ranger 2020,31924,-11.3,sin cambios
+2026-12-17,Ford,Ranger,Ranger III,2.0 EcoBlue 213 CV,2020,32000,36900,1,coches.net Ranger 2020,33334,-9.7,sin cambios
+2026-12-17,Ford,Ranger,Ranger III,2.0 EcoBlue 170 CV,2020,51600,29975,1,coches.net Ranger 2020 y Limited,30834,2.9,sin cambios
+2026-12-17,Ford,Ranger,Ranger III,2.0 EcoBlue 170 CV,2020,86729,28990,1,coches.net Ranger 2020 y Limited,28297,-2.4,sin cambios
+2026-12-17,Ford,Ranger,Ranger III,2.0 EcoBlue 170 CV,2021,80000,23990,1,coches.net Ranger 2020 y Limited,29269,22,sin cambios
+2026-12-17,Ford,Ranger,Ranger IV,2.0 EcoBlue 170 CV,2023,64197,39900,1,coches.net Ranger Limited,33609,-15.8,ajustado k 0.75→0.65 (ahora -11.9 %)
+2026-12-17,Ford,Ranger,Ranger IV,2.0 EcoBlue 170 CV,2025,1,46880,1,coches.net Ranger Limited,39499,-15.7,ajustado k 0.75→0.65 (ahora -13.5 %)
+2026-12-17,Ford,Ranger,Ranger IV,2.0 EcoBlue 170 CV,2026,15,43990,1,coches.net Ranger Limited,41677,-5.3,ajustado k 0.75→0.65 (ahora -4.5 %)
+2026-12-17,Honda,e,Honda e,e Advance 154 CV,2021,12900,13000,1,coches.net Honda e,21022,61.7,sin cambios
+2026-12-17,Honda,e:Ny1,e:Ny1,e:Ny1 204 CV,2025,10,35990,1,coches.net Honda eléctrico,35513,-1.3,sin cambios
+2026-12-17,Honda,e:Ny1,e:Ny1,e:Ny1 204 CV,2024,27572,27000,1,coches.net Honda eléctrico,31352,16.1,sin cambios
+2026-12-17,Honda,e:Ny1,e:Ny1,e:Ny1 204 CV,2024,6500,39900,1,coches.net Honda eléctrico,33287,-16.6,sin cambios
+2026-12-17,Honda,e:Ny1,e:Ny1,e:Ny1 204 CV,2024,32900,28900,1,coches.net Honda eléctrico,30863,6.8,sin cambios
+2026-12-17,Honda,e:Ny1,e:Ny1,e:Ny1 204 CV,2024,30000,29500,1,coches.net Honda eléctrico,31129,5.5,sin cambios
+2026-12-17,DS,DS 3,DS3,1.2 PureTech 110 CV,2017,54900,11500,1,coches.net DS 3 y DS 3 2017,8775,-23.7,sin cambios
+2026-12-17,DS,DS 3,DS3,1.2 PureTech 110 CV,2017,72000,7900,1,coches.net DS 3 y DS 3 2017,8775,11.1,sin cambios
+2026-12-17,DS,DS 3,DS3,1.2 PureTech 82 CV,2017,57164,7490,1,coches.net DS 3 2017,7827,4.5,sin cambios
+2026-12-17,DS,DS 3,DS3,1.6 BlueHDi 120 CV,2016,90500,11900,1,coches.net DS 3,8844,-25.7,sin cambios
+2026-12-17,DS,DS 3,DS 3 Crossback,1.2 PureTech 130 CV,2023,68059,15290,1,coches.net DS 3,18026,17.9,sin cambios
+2026-12-17,Volkswagen,Scirocco,Scirocco III,1.4 TSI 160 CV,2010,55070,12690,1,coches.net Scirocco DSG,13338,5.1,sin cambios
+2026-12-17,Volkswagen,Scirocco,Scirocco III,2.0 TSI 220 CV,2015,80000,21990,1,coches.net Scirocco DSG,20334,-7.5,sin cambios
+2026-12-17,Opel,Zafira,Zafira Life,1.5 Diesel 120 CV,2021,69815,26390,1,coches.net Zafira Life 2021,25691,-2.6,sin cambios
+2026-12-17,Opel,Zafira,Zafira Life,1.5 Diesel 120 CV,2021,89000,19850,1,coches.net Zafira Life 2021,22609,13.9,sin cambios
+2026-12-17,Opel,Zafira,Zafira Life,2.0 Diesel 177 CV,2021,51000,32790,1,coches.net Zafira Life 2021,31434,-4.1,sin cambios
+2026-12-17,Opel,Zafira,Zafira Life,2.0 Diesel 150 CV,2021,35700,28500,1,coches.net Zafira Life 2021,29338,2.9,sin cambios
+2026-12-17,Abarth,500 y 595,Abarth 500e,todas,,,,,"coches.net Abarth eléctrico: copia del 03/10/2026, más de 2 meses",,,sin datos
+2026-12-17,Abarth,600e,600e,todas,,,,,coches.net Abarth eléctrico: ningún 600e en la página leída,,,sin datos
+2026-12-17,Dacia,Duster,Duster I,todas,,,,,coches.net Duster 2015: los leídos >100.000 km,,,sin datos
+2026-12-17,Lancia,Ypsilon,Ypsilon (2011),todas,,,,,coches.net Ypsilon y Ypsilon Madrid: los leídos >100.000 km,,,sin datos
+2026-12-17,Volkswagen,Tiguan,Tiguan I,todas,,,,,coches.net Tiguan 2015 y T1: los leídos >100.000 km,,,sin datos
+2026-12-17,Polestar,3 y 4,Polestar 3,todas,,,,,coches.net Polestar 3 Madrid: sin anuncios,,,sin datos
+2026-12-17,Toyota,Prius,Prius V,todas,,,,,coches.net Prius automáticos y Toyota enchufables: ningún Prius V,,,sin datos
