@@ -2546,3 +2546,122 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-17,Volkswagen,Tiguan,Tiguan I,todas,,,,,coches.net Tiguan 2015 y T1: los leídos >100.000 km,,,sin datos
 2026-12-17,Polestar,3 y 4,Polestar 3,todas,,,,,coches.net Polestar 3 Madrid: sin anuncios,,,sin datos
 2026-12-17,Toyota,Prius,Prius V,todas,,,,,coches.net Prius automáticos y Toyota enchufables: ningún Prius V,,,sin datos
+2026-12-18,Mercedes-Benz,Clase S,Clase S W222,S 350 d 286 CV,2019,59898,50990,2,"autouncle.es S350 (2 anuncios mismo coche)",48531,-4.8,sin cambios
+2026-12-18,Mercedes-Benz,Clase S,Clase S W222,S 350 d 286 CV,2018,85694,47950,1,"autouncle.es S350",43797,-8.7,sin cambios
+2026-12-18,BMW,Serie 7,Serie 7 G11,730d 286 CV,2018,94980,35000,1,"autouncle.es BMW 730 2018",44566,27.3,sin cambios
+2026-12-18,BMW,Serie 7,Serie 7 G11,730d 286 CV,2020,87500,49500,1,"autouncle.es BMW 730 2020 (xDrive)",50925,2.9,sin cambios
+2026-12-18,BMW,X6,X6 F16,xDrive30d 258 CV,2019,75000,36990,1,"autouncle.es X6 2019",46518,25.8,ajustado k 1.1→1.25 (30d) (ahora 11.1 %)
+2026-12-18,BMW,X6,X6 F16,xDrive30d 258 CV,2019,69000,41157,3,"autouncle.es X6 2019 (3 anuncios 69.000 km)",46518,13.0,ajustado k 1.1→1.25 (30d) (ahora -0.1 %)
+2026-12-18,BMW,X6,X6 F16,xDrive30d 258 CV,2019,75000,43990,1,"autouncle.es X6 2019",46518,5.7,ajustado k 1.1→1.25 (30d) (ahora -6.6 %)
+2026-12-18,BMW,X6,X6 F16,xDrive40d 313 CV,2019,74000,46900,1,"autouncle.es X6 2019 40d",48903,4.3,sin cambios
+2026-12-18,Audi,A8,A8 D5,60 TFSIe (enchufable) 449 CV,2021,98000,41990,1,"autouncle.es A8 2021",49780,18.6,ajustado k 1.3→1.45 (versión) (ahora 7.8 %)
+2026-12-18,Audi,A8,A8 D5,60 TFSIe (enchufable) 449 CV,2021,89000,39999,1,"autouncle.es A8 2021",53532,33.8,ajustado k 1.3→1.45 (versión) (ahora 21.7 %)
+2026-12-18,Audi,A8,A8 D5,55 TFSI 340 CV,2021,87000,39900,1,"autouncle.es A8 2021",52856,32.5,ajustado k 1.3→1.45 (versión) (ahora 20.4 %)
+2026-12-18,Audi,A8,A8 D5,S8 4.0 TFSI 571 CV,2021,69984,80000,1,"autouncle.es A8 2021 S8",85356,6.7,sin cambios
+2026-12-18,Maserati,Ghibli y Quattroporte,Ghibli,S Q4 3.0 V6 410 CV,2016,50000,29990,1,"autouncle.es Ghibli",33832,12.8,sin cambios
+2026-12-18,Maserati,Ghibli y Quattroporte,Ghibli,S Q4 3.0 V6 410 CV,2016,77500,28990,1,"autouncle.es Ghibli",33832,16.7,sin cambios
+2026-12-18,Maserati,Ghibli y Quattroporte,Ghibli,Hybrid 2.0 330 CV,2021,88300,44440,10,"autouncle.es Ghibli tabla 2021 (mezcla versiones)",41567,-6.5,sin cambios
+2026-12-18,Porsche,718 Boxster y Cayman,Boxster y Cayman 981,2.7 265 CV,2013,75000,49900,1,"autouncle.es Boxster",44346,-11.1,ajustado k 0.65→0.58 (2.7) (ahora -2.0 %)
+2026-12-18,Porsche,718 Boxster y Cayman,Boxster y Cayman 981,2.7 265 CV,2016,98000,46990,1,"autouncle.es Boxster Black Edition",45658,-2.8,ajustado k 0.65→0.58 (2.7) (ahora 5.0 %)
+2026-12-18,Porsche,718 Boxster y Cayman,Boxster y Cayman 981,2.7 265 CV,2012,98000,54141,5,"autouncle.es Boxster tabla 2012 (mezcla 2.7/S)",42752,-21.0,ajustado k 0.65→0.58 (2.7) (ahora -12.4 %)
+2026-12-18,Porsche,Panamera,Panamera 976,2.9 V6 353 CV,2024,47859,101365,2,"autouncle.es Panamera 4 2024",96746,-4.6,sin cambios
+2026-12-18,Porsche,Panamera,Panamera 976,2.9 V6 353 CV,2024,21500,99000,2,"autouncle.es Panamera 4 2024",104688,5.7,sin cambios
+2026-12-18,Porsche,Panamera,Panamera 976,2.9 V6 353 CV,2024,19654,118990,1,"autouncle.es Panamera 4 2024",105244,-11.6,sin cambios
+2026-12-18,Tesla,Model S,Model S (2021),Dual Motor AWD 670 CV,2023,60000,64477,5,"autouncle.es Model S tabla 2023 (mezcla Dual/Plaid)",55407,-14.1,sin cambios
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2020,93019,18990,2,"autouncle.es Navara 2020",19540,2.9,ajustado k 1→0.85 (ahora 14.8 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2020,24900,18990,1,"autouncle.es Navara 2020",22218,17.0,ajustado k 1→0.85 (ahora 30.5 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2020,46538,21390,2,"autouncle.es Navara 2020",22218,3.9,ajustado k 1→0.85 (ahora 15.9 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2020,87000,22900,1,"autouncle.es Navara 2020",20354,-11.1,ajustado k 1→0.85 (ahora -0.8 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2020,86000,24500,1,"autouncle.es Navara 2020",20489,-16.4,ajustado k 1→0.85 (ahora -6.7 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2020,94000,24999,1,"autouncle.es Navara 2020",19407,-22.4,ajustado k 1→0.85 (ahora -13.4 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2020,70000,26200,1,"autouncle.es Navara 2020",22218,-15.2,ajustado k 1→0.85 (ahora -5.4 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 190 CV,2020,34198,32405,3,"autouncle.es Navara 2020 190 CV",24996,-22.9,ajustado k 1→0.85 (ahora -13.9 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2022,51100,23970,2,"autouncle.es Navara 2022",24632,2.8,ajustado k 1→0.85 (ahora 11.5 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2022,18700,26390,2,"autouncle.es Navara 2022",25538,-3.2,ajustado k 1→0.85 (ahora 5.0 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2022,91551,25240,2,"autouncle.es Navara 2022",20022,-20.7,ajustado k 1→0.85 (ahora -14.0 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2022,99000,26500,1,"autouncle.es Navara 2022",18864,-28.8,ajustado k 1→0.85 (ahora -22.8 %)
+2026-12-18,Nissan,Navara,Navara D23,2.3 dCi 160 CV,2022,50980,28990,1,"autouncle.es Navara 2022",24640,-15.0,ajustado k 1→0.85 (ahora -7.8 %)
+2026-12-18,Subaru,BRZ y WRX,BRZ II,2.4 234 CV,2024,28500,38500,1,"autouncle.es BRZ",37346,-3.0,ajustado k 0.7→0.6 (ahora 0.5 %)
+2026-12-18,Subaru,BRZ y WRX,BRZ II,2.4 234 CV,2023,69000,38990,1,"autouncle.es BRZ",33150,-15.0,ajustado k 0.7→0.6 (ahora -11.1 %)
+2026-12-18,Subaru,BRZ y WRX,BRZ II,2.4 234 CV,2023,18000,40500,1,"autouncle.es BRZ",38518,-4.9,ajustado k 0.7→0.6 (ahora -0.5 %)
+2026-12-18,Subaru,BRZ y WRX,BRZ II,2.4 234 CV,2025,5000,46100,1,"autouncle.es BRZ",39893,-13.5,ajustado k 0.7→0.6 (ahora -11.2 %)
+2026-12-18,Audi,R8,R8 II,V10 540 CV,2020,59500,119900,2,"autouncle.es R8 Coupé 2020",161674,34.8,ajustado k 0.6→0.75 (ahora 20.9 %)
+2026-12-18,Audi,R8,R8 II,V10 540 CV,2020,70000,149400,1,"autouncle.es R8 Coupé 2020",157079,5.1,ajustado k 0.6→0.75 (ahora -5.8 %)
+2026-12-18,Audi,R8,R8 II,V10 540 CV,2020,33000,149990,1,"autouncle.es R8 Coupé 2020",167746,11.8,ajustado k 0.6→0.75 (ahora 0.2 %)
+2026-12-18,Audi,R8,R8 II,V10 plus / performance 620 CV,2020,63000,149990,1,"autouncle.es R8 Coupé 2020",183020,22.0,ajustado k 0.6→0.75 (ahora 9.4 %)
+2026-12-18,Audi,R8,R8 II,V10 plus / performance 620 CV,2020,66000,146950,1,"autouncle.es R8 Coupé 2020",181520,23.5,ajustado k 0.6→0.75 (ahora 10.7 %)
+2026-12-18,Audi,R8,R8 II,V10 plus / performance 620 CV,2020,69000,159990,1,"autouncle.es R8 Coupé 2020",180019,12.5,ajustado k 0.6→0.75 (ahora 0.8 %)
+2026-12-18,Jeep,Grand Cherokee,Grand Cherokee WL,4xe (enchufable) 380 CV,2023,19874,67583,1,"autouncle.es Grand Cherokee 2023",59931,-11.3,sin cambios
+2026-12-18,Jeep,Grand Cherokee,Grand Cherokee WL,4xe (enchufable) 380 CV,2023,59000,55900,1,"autouncle.es Grand Cherokee 2023",53491,-4.3,sin cambios
+2026-12-18,Jeep,Grand Cherokee,Grand Cherokee WL,4xe (enchufable) 380 CV,2023,51247,56800,1,"autouncle.es Grand Cherokee 2023",54767,-3.6,sin cambios
+2026-12-18,Jeep,Grand Cherokee,Grand Cherokee WL,4xe (enchufable) 380 CV,2023,68000,55500,1,"autouncle.es Grand Cherokee 2023",52009,-6.3,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,2.0 TDI 170 CV,2024,68000,33750,2,"autouncle.es Amarok 2024",36366,7.8,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,2.0 TDI 170 CV,2024,5364,36600,1,"autouncle.es Amarok 2024",43648,19.3,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,2.0 TDI 170 CV,2024,39000,37800,1,"autouncle.es Amarok 2024",39737,5.1,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,2.0 TDI 170 CV,2024,20000,37900,1,"autouncle.es Amarok 2024",41946,10.7,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,2.0 TDI 170 CV,2024,79000,37900,1,"autouncle.es Amarok 2024",33693,-11.1,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,2.0 TDI 170 CV,2024,75000,40600,1,"autouncle.es Amarok 2024",34778,-14.3,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,2.0 TDI 205 CV,2024,27563,44377,2,"autouncle.es Amarok 2024",43805,-1.3,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,2.0 TDI 205 CV,2024,19697,44990,1,"autouncle.es Amarok 2024",44780,-0.5,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,2.0 TDI 205 CV,2024,52500,44900,1,"autouncle.es Amarok 2024",40713,-9.3,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,3.0 V6 TDI 241 CV,2024,36000,47999,1,"autouncle.es Amarok 2024",49885,3.9,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,3.0 V6 TDI 241 CV,2024,46000,46950,1,"autouncle.es Amarok 2024",48438,3.2,sin cambios
+2026-12-18,Volkswagen,Amarok,Amarok II,3.0 V6 TDI 241 CV,2024,10900,52900,2,"autouncle.es Amarok 2024",53516,1.2,sin cambios
+2026-12-18,BMW,Serie 6 y Serie 8,Serie 6 GT G32,620d 190 CV,2021,93000,27790,5,"autouncle.es 620 Gran Turismo tabla 2021",33626,21.0,ajustado k 1.2→1.35 (620d) (ahora 10.0 %)
+2026-12-18,BMW,Serie 6 y Serie 8,Serie 6 GT G32,620d 190 CV,2019,99986,26490,1,"autouncle.es 620 Gran Turismo",30277,14.3,ajustado k 1.2→1.35 (620d) (ahora 1.0 %)
+2026-12-18,BMW,Serie 6 y Serie 8,Serie 6 GT G32,620d 190 CV,2020,99000,29500,1,"autouncle.es 620 Gran Turismo",31361,6.3,ajustado k 1.2→1.35 (620d) (ahora -4.7 %)
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 43 AMG 381 CV,2022,19000,104990,1,"autouncle.es SL43 AMG",112043,6.7,sin cambios
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 43 AMG 381 CV,2022,57000,94900,1,"autouncle.es SL43 AMG",100837,6.3,sin cambios
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 43 AMG 381 CV,2022,15000,99890,1,"autouncle.es SL43 AMG",113038,13.2,sin cambios
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 43 AMG 381 CV,2022,27400,105900,1,"autouncle.es SL43 AMG",109566,3.5,sin cambios
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 43 AMG 381 CV,2023,20955,114900,1,"autouncle.es SL43 AMG",112087,-2.4,sin cambios
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 43 AMG 381 CV,2023,95000,84900,1,"autouncle.es SL43 AMG",78931,-7.0,sin cambios
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 43 AMG 381 CV,2023,38000,95000,1,"autouncle.es SL43 AMG",106824,12.4,sin cambios
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 63 AMG 585 CV,2023,43500,134900,1,"autouncle.es SL63 AMG 2023",166449,23.4,ajustado k 0.75→0.9 (SL 63) (ahora 15.4 %)
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 63 AMG 585 CV,2023,12000,142000,1,"autouncle.es SL63 AMG 2023",181849,28.1,ajustado k 0.75→0.9 (SL 63) (ahora 19.8 %)
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 63 AMG 585 CV,2023,13000,164900,1,"autouncle.es SL63 AMG 2023",181360,10.0,ajustado k 0.75→0.9 (SL 63) (ahora 2.8 %)
+2026-12-18,Mercedes-Benz,SL y AMG GT,SL R232,SL 63 AMG 585 CV,2023,19000,135990,1,"autouncle.es SL63 AMG 2023",178427,31.2,ajustado k 0.75→0.9 (SL 63) (ahora 22.7 %)
+2026-12-18,Audi,A6,A6 C9,TFSI 204 CV,2025,23748,49990,1,"autouncle.es A6 2025",50407,0.8,sin cambios
+2026-12-18,Audi,A6,A6 C9,TFSI 204 CV,2025,28540,49900,1,"autouncle.es A6 2025",49675,-0.5,sin cambios
+2026-12-18,Audi,A6,A6 C9,TFSI 204 CV,2025,8576,56380,1,"autouncle.es A6 2025",52723,-6.5,sin cambios
+2026-12-18,Audi,A6,A6 C9,TDI 204 CV,2025,38900,48657,3,"autouncle.es A6 2025 40 TDI",50052,2.9,sin cambios
+2026-12-18,Audi,A6,A6 C9,TDI 204 CV,2025,16500,54990,1,"autouncle.es A6 2025",53535,-2.6,sin cambios
+2026-12-18,Audi,A6,A6 C9,TDI 204 CV,2025,30431,57900,1,"autouncle.es A6 2025",51369,-11.3,sin cambios
+2026-12-18,Audi,A6,A6 C9,TDI 204 CV,2025,32754,52900,1,"autouncle.es A6 2025",51008,-3.6,sin cambios
+2026-12-18,Audi,A6,A6 C9,TDI 204 CV,2025,12996,62700,1,"autouncle.es A6 2025",54080,-13.7,sin cambios
+2026-12-18,Audi,A6,A6 C9,TDI 204 CV,2025,9718,64500,1,"autouncle.es A6 2025",54589,-15.4,sin cambios
+2026-12-18,Audi,A6,A6 C9,TDI quattro 204 CV,2025,21000,60990,1,"autouncle.es A6 2025",55351,-9.2,sin cambios
+2026-12-18,Audi,A6,A6 C9,TDI quattro 204 CV,2025,9789,59990,1,"autouncle.es A6 2025",57177,-4.7,sin cambios
+2026-12-18,BYD,Seal 6 y Han,Seal 6 DM-i,1.5 (enchufable) 184 CV,2025,10685,25890,1,"motor.es Seal 6 DM-i Boost",25276,-2.4,sin cambios
+2026-12-18,BYD,Seal 6 y Han,Seal 6 DM-i,1.5 (enchufable) 184 CV,2025,10395,25990,1,"motor.es Seal 6 DM-i Boost",25298,-2.7,sin cambios
+2026-12-18,BYD,Seal 6 y Han,Seal 6 DM-i,1.5 (enchufable) 184 CV,2025,10247,26990,1,"motor.es Seal 6 DM-i Boost",25309,-6.2,sin cambios
+2026-12-18,Mini,Cabrio,Cabrio F67,John Cooper Works 231 CV,2025,7750,45900,2,"autouncle.es JCW Cabriolet 2025",41204,-10.2,sin cambios
+2026-12-18,Mini,Cabrio,Cabrio F67,John Cooper Works 231 CV,2026,2900,43000,1,"autouncle.es JCW Cabriolet 2026",46741,8.7,sin cambios
+2026-12-18,Mini,Cabrio,Cabrio F67,John Cooper Works 231 CV,2026,4000,44400,1,"autouncle.es JCW Cabriolet 2026",46588,4.9,sin cambios
+2026-12-18,Mini,Cabrio,Cabrio F67,John Cooper Works 231 CV,2026,9000,46900,1,"autouncle.es JCW Cabriolet 2026",45893,-2.1,sin cambios
+2026-12-18,Mini,Cabrio,Cabrio F67,John Cooper Works 231 CV,2026,7000,44990,1,"autouncle.es JCW Cabriolet 2026",46171,2.6,sin cambios
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2020,71451,37059,3,"autouncle.es 370Z",31113,-16.0,ajustado k 0.85→0.7 (ahora -6.3 %)
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2010,72000,26990,1,"autouncle.es 370Z",19261,-28.6,ajustado k 0.85→0.7 (ahora -8.3 %)
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2017,43000,29999,1,"autouncle.es 370Z",28400,-5.3,ajustado k 0.85→0.7 (ahora 10.2 %)
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2016,62000,27690,1,"autouncle.es 370Z",26868,-3.0,ajustado k 0.85→0.7 (ahora 14.6 %)
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2010,71500,29500,1,"autouncle.es 370Z",19261,-34.7,ajustado k 0.85→0.7 (ahora -16.1 %)
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2010,76700,25850,1,"autouncle.es 370Z",19261,-25.5,ajustado k 0.85→0.7 (ahora -4.2 %)
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2017,71000,38500,1,"autouncle.es 370Z",28400,-26.2,ajustado k 0.85→0.7 (ahora -14.1 %)
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2016,89940,39400,1,"autouncle.es 370Z",26104,-33.7,ajustado k 0.85→0.7 (ahora -21.8 %)
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2018,46000,36900,1,"autouncle.es 370Z",30020,-18.6,ajustado k 0.85→0.7 (ahora -6.6 %)
+2026-12-18,Nissan,370Z y Z,370Z,3.7 V6 328 CV,2015,73500,39500,1,"autouncle.es 370Z",25418,-35.7,ajustado k 0.85→0.7 (ahora -22.9 %)
+2026-12-18,Nissan,370Z y Z,370Z,Nismo 3.7 V6 344 CV,2018,47900,43990,1,"autouncle.es 370Z Nismo",34309,-22.0,ajustado k 0.85→0.7 (ahora -10.5 %)
+2026-12-18,Nissan,370Z y Z,370Z,Nismo 3.7 V6 344 CV,2017,29000,49900,1,"autouncle.es 370Z Nismo",32458,-35.0,ajustado k 0.85→0.7 (ahora -24.3 %)
+2026-12-18,Nissan,370Z y Z,370Z,Nismo 3.7 V6 344 CV,2016,52000,48900,1,"autouncle.es 370Z Nismo",30706,-37.2,ajustado k 0.85→0.7 (ahora -25.9 %)
+2026-12-18,Mitsubishi,Outlander,Outlander IV,todas,,,,,"autouncle.es Outlander: ningún 2024+",,,sin datos
+2026-12-18,Nissan,Leaf,Leaf III,todas,,,,,"autouncle.es Leaf 2025: solo Leaf II",,,sin datos
+2026-12-18,Toyota,Camry,Camry IX,todas,,,,,"autouncle.es Camry: solo 2019-2022",,,sin datos
+2026-12-18,Mercedes-Benz,CLS,CLS C218,todas,,,,,"autouncle.es CLS250 2016 y CLS350 d: todos >100.000 km",,,sin datos
+2026-12-18,Land Rover,Range Rover,Range Rover L460,todas,,,,,"autouncle.es Range Rover 2023/2024: no carga",,,sin datos
+2026-12-18,Subaru,Impreza y XV,Crosstrek,todas,,,,,"autouncle.es Crosstrek: no carga",,,sin datos
+2026-12-18,Audi,e-tron GT,e-tron GT (2024),todas,,,,,"autouncle.es e-tron GT quattro: solo 1 anuncio 2024",,,sin datos
+2026-12-18,Lexus,LC y RC,RC,todas,,,,,"autouncle.es RC300h: no carga",,,sin datos
+2026-12-18,Kia,EV4 y EV5,EV5,todas,,,,,"búsqueda AutoUncle: sin página de EV5",,,sin datos
+2026-12-18,Nissan,370Z y Z,Z,todas,,,,,"búsqueda AutoUncle: sin anuncios del Z",,,sin datos
+2026-12-18,Mercedes-Benz,EQS y EQC,EQS SUV,todas,,,,,"AutoUncle mezcla berlina y SUV",,,sin datos
+2026-12-18,Tesla,Model S,Model S (2021),todas,,,,,"autouncle.es Model S: 1 media 2023 mezclada con Plaid, no concluyente",,,sin datos
