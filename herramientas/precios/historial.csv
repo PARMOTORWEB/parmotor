@@ -2665,3 +2665,80 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-18,Nissan,370Z y Z,Z,todas,,,,,"búsqueda AutoUncle: sin anuncios del Z",,,sin datos
 2026-12-18,Mercedes-Benz,EQS y EQC,EQS SUV,todas,,,,,"AutoUncle mezcla berlina y SUV",,,sin datos
 2026-12-18,Tesla,Model S,Model S (2021),todas,,,,,"autouncle.es Model S: 1 media 2023 mezclada con Plaid, no concluyente",,,sin datos
+2026-12-19,Subaru,Solterra,Solterra,AWD 218 CV,2024,39501,33900,1,coches.com (copia 24/10),36037,6.3,"k modelo 1,15→1,3 (ahora 34179)"
+2026-12-19,Subaru,Solterra,Solterra,AWD 218 CV,2024,56725,31290,1,coches.com (copia 24/10),34153,9.1,"k modelo 1,15→1,3 (ahora 32392)"
+2026-12-19,Subaru,Solterra,Solterra,AWD 218 CV,2024,21300,33500,1,motor.es,38028,13.5,"k modelo 1,15→1,3 (ahora 36068)"
+2026-12-19,Subaru,Solterra,Solterra,AWD 218 CV,2023,24600,31900,1,motor.es,36149,13.3,"k modelo 1,15→1,3 (ahora 33804)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2022,99500,26990,1,coches.com,19103,-29.2,"k versión 0,85→0,7 (ahora 20719)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2022,94774,24990,1,autouncle.es,19850,-20.6,"k versión 0,85→0,7 (ahora 21529)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2022,83538,27490,1,autouncle.es/coches.com (mismo coche 25.490-29.490),21626,-21.3,"k versión 0,85→0,7 (ahora 23455)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2022,93000,25000,1,autouncle.es,20130,-19.5,"k versión 0,85→0,7 (ahora 21833)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2022,96800,28000,1,autouncle.es,19529,-30.3,"k versión 0,85→0,7 (ahora 21182)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2022,91000,29990,1,autouncle.es (Motion),20446,-31.8,"k versión 0,85→0,7 (ahora 22176)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2022,70000,23990,1,autouncle.es,23765,-0.9,"k versión 0,85→0,7 (ahora 25776)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2022,92000,25000,1,autouncle.es,20288,-18.8,"k versión 0,85→0,7 (ahora 22005)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2022,81667,28990,1,autouncle.es,21921,-24.4,"k versión 0,85→0,7 (ahora 23776)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2021,99990,25950,1,coches.com,19280,-25.7,"k versión 0,85→0,7 (ahora 21209)"
+2026-12-19,Mitsubishi,L200,L200 V,2.2 DI-D 150 CV,2021,88525,27890,1,coches.com,20995,-24.7,"k versión 0,85→0,7 (ahora 23095)"
+2026-12-19,Hyundai,i40,i40,1.7 CRDi 141 CV,2015,96644,12290,1,autouncle.es,11302,-8.0,sin cambios
+2026-12-19,Hyundai,i40,i40,1.7 CRDi 115 CV,2018,92994,12990,1,coches.net,13013,0.2,"k versión 1,1→1 (ahora 14265)"
+2026-12-19,Hyundai,i40,i40,1.7 CRDi 115 CV,2014,47640,10900,1,autouncle.es,9640,-11.6,"k versión 1,1→1 (ahora 10974)"
+2026-12-19,Hyundai,i40,i40,1.7 CRDi 115 CV,2013,85000,11000,1,coches.net,8907,-19.0,"k versión 1,1→1 (ahora 10236)"
+2026-12-19,Kia,Carens,Carens IV,1.7 CRDi 115 CV,2014,97000,8900,1,autouncle.es (copia 20/10),9857,10.8,"k versión 1,05→1,15 (ahora 8659)"
+2026-12-19,Kia,Carens,Carens IV,1.7 CRDi 115 CV,2018,46219,11010,1,autouncle.es (copia 20/10),13270,20.5,"k versión 1,05→1,15 (ahora 12105)"
+2026-12-19,Kia,Carens,Carens IV,1.7 CRDi 115 CV,2015,91489,9600,1,autouncle.es (copia 20/10),10617,10.6,"k versión 1,05→1,15 (ahora 9415)"
+2026-12-19,Kia,Carens,Carens IV,1.7 CRDi 115 CV,2017,53732,11490,1,autouncle.es (copia 20/10),12319,7.2,"k versión 1,05→1,15 (ahora 11133)"
+2026-12-19,Kia,Carens,Carens IV,1.6 GDi 135 CV,2018,87025,11843,1,autouncle.es (copia 20/10),11380,-3.9,sin cambios
+2026-12-19,Kia,Carens,Carens IV,1.6 GDi 135 CV,2015,91808,10290,1,autouncle.es (copia 20/10),9987,-2.9,sin cambios
+2026-12-19,Kia,Carens,Carens IV,1.6 GDi 135 CV,2014,88203,10580,1,autouncle.es (copia 20/10),9278,-12.3,sin cambios
+2026-12-19,Kia,Carens,Carens IV,1.6 GDi 135 CV,2018,65730,13288,1,autouncle.es (copia 20/10),12491,-6.0,sin cambios
+2026-12-19,Kia,Carens,Carens IV,1.6 GDi 135 CV,2018,73927,12099,1,autouncle.es (copia 20/10),12375,2.3,sin cambios
+2026-12-19,Kia,Carens,Carens IV,1.6 GDi 135 CV,2018,54553,13399,1,autouncle.es (copia 20/10),12491,-6.8,sin cambios
+2026-12-19,Fiat,Doblò,Doblò III,1.5 BlueHDi 100 CV (turismo),2025,18891,21900,1,motor.es (copia 03/12),20176,-7.9,"k versión 1→0,85 (ahora 20974)"
+2026-12-19,Fiat,Doblò,Doblò III,1.5 BlueHDi 100 CV (turismo),2025,27857,20500,1,motor.es (copia 03/12),19647,-4.2,"k versión 1→0,85 (ahora 20424)"
+2026-12-19,Fiat,Doblò,Doblò III,1.5 BlueHDi 100 CV (turismo),2025,39618,21490,1,motor.es (copia 03/12),18953,-11.8,"k versión 1→0,85 (ahora 19703)"
+2026-12-19,Fiat,Doblò,Doblò III,1.5 BlueHDi 100 CV (turismo),2025,35431,21490,1,motor.es (copia 03/12),19200,-10.7,"k versión 1→0,85 (ahora 19959)"
+2026-12-19,Fiat,Doblò,Doblò III,1.5 BlueHDi 100 CV (turismo),2025,50161,23990,1,motor.es (copia 03/12),18331,-23.6,"k versión 1→0,85 (ahora 19056)"
+2026-12-19,Jeep,Cherokee,Cherokee KL,2.2 Multijet 4x4 200 CV,2015,62473,16900,1,autouncle.es,19127,13.2,"k modelo 1,1→1,25 (ahora 15973)"
+2026-12-19,Jeep,Cherokee,Cherokee KL,2.2 Multijet 4x4 195 CV,2018,72206,16985,1,autouncle.es,24246,42.7,"k modelo 1,1→1,25 (ahora 21125)"
+2026-12-19,Jeep,Cherokee,Cherokee KL,2.2 Multijet 4x4 195 CV,2018,95000,19000,1,autouncle.es,23561,24.0,"k modelo 1,1→1,25 (ahora 20528)"
+2026-12-19,Jeep,Cherokee,Cherokee KL,2.2 Multijet 4x4 195 CV,2020,98100,19800,1,autouncle.es,24097,21.7,"k modelo 1,1→1,25 (ahora 21598)"
+2026-12-19,Jeep,Cherokee,Cherokee KL,2.0 Multijet 4x4 170 CV,2015,99000,13990,1,autouncle.es,16954,21.2,"k modelo 1,1→1,25 (ahora 14158)"
+2026-12-19,Mercedes-Benz,SLK y SLC,SLK R172,SLK 250 204 CV,2011,85000,19000,1,autouncle.es (copia 19/10),21502,13.2,sin cambios
+2026-12-19,Mercedes-Benz,SLK y SLC,SLK R172,SLK 250 204 CV,2011,89500,22500,1,autouncle.es (copia 19/10),21502,-4.4,sin cambios
+2026-12-19,Mercedes-Benz,SLK y SLC,SLK R172,SLK 250 d 204 CV,2012,90000,21499,1,autouncle.es (copia 19/10),22151,3.0,sin cambios
+2026-12-19,Mercedes-Benz,SLK y SLC,SLK R172,SLK 250 d 204 CV,2014,88417,22490,1,autouncle.es (copia 19/10),24985,11.1,sin cambios
+2026-12-19,Mercedes-Benz,SLK y SLC,SLK R172,SLK 250 d 204 CV,2014,58000,24999,1,autouncle.es (copia 19/10),24985,-0.1,sin cambios
+2026-12-19,Peugeot,508,508 I,1.6 BlueHDi 120 CV,2016,54164,9990,1,autouncle.es,12464,24.8,"k versión 1,15→1,3 (ahora 10556)"
+2026-12-19,Peugeot,508,508 I,1.6 BlueHDi 120 CV,2017,84144,9740,1,autouncle.es,13553,39.1,"k versión 1,15→1,3 (ahora 11642); 2 anuncios del mismo coche 8.990-10.490"
+2026-12-19,Peugeot,508,508 I,1.6 BlueHDi 120 CV,2017,88615,11470,1,autouncle.es,13553,18.2,"k versión 1,15→1,3 (ahora 11642)"
+2026-12-19,Peugeot,508,508 I,2.0 BlueHDi 150 CV,2017,92340,10140,1,autouncle.es,15005,48.0,"k versión 1,15→1,3 (ahora 12890); mismo coche 8.790-11.490"
+2026-12-19,Peugeot,508,508 I,2.0 BlueHDi 150 CV,2017,95300,10190,1,autouncle.es,15005,47.3,"k versión 1,15→1,3 (ahora 12890); mismo coche 9.590-10.790"
+2026-12-19,Peugeot,508,508 I,2.0 HDi 140 CV,2015,76280,11190,1,autouncle.es,11872,6.1,sin cambios
+2026-12-19,Peugeot,508,508 I,1.6 THP 156 CV,2014,71752,9890,1,autouncle.es,10479,6.0,sin cambios
+2026-12-19,Mercedes-Benz,SL y AMG GT,SL R231,SL 350 306 CV,2012,99000,39990,1,motor.es (copia 04/12),59442,48.6,"k versiones SL R231 0,75→0,9 (ahora 47576)"
+2026-12-19,Mercedes-Benz,SL y AMG GT,SL R231,SL 500 435 CV,2013,65000,59900,1,motor.es (copia 04/12),74691,24.7,"k versiones SL R231 0,75→0,9 (ahora 60632)"
+2026-12-19,Mercedes-Benz,SL y AMG GT,SL R231,SL 500 435 CV,2013,99000,49980,1,motor.es (copia 04/12),74691,49.4,"k versiones SL R231 0,75→0,9 (ahora 60632)"
+2026-12-19,BMW,X3,X3 F25,xDrive20d 190 CV,2016,96885,17390,1,"autouncle.es (mismo coche en 3 portales, 17.390-18.690)",23371,34.4,sin cambios (1 coche)
+2026-12-19,BMW,X3,X3 F25,xDrive20i 184 CV,2016,100000,20000,1,autouncle.es,21000,5.0,sin cambios
+2026-12-19,Hyundai,Santa Fe,Santa Fe III,2.0 CRDi 150 CV,2016,93701,15033,1,autouncle.es (mismo coche 14.666-15.399),16409,9.2,sin cambios (1 coche)
+2026-12-19,Ford,Tourneo Connect y Courier,Tourneo Connect II,1.5 TDCi 120 CV,2021,95070,16590,1,autouncle.es,14865,-10.4,sin cambios (1)
+2026-12-19,Ford,Tourneo Connect y Courier,Tourneo Connect II,1.5 EcoBlue 100 CV,2021,51339,18499,1,autouncle.es,17451,-5.7,"sin cambios (mediana +8,5 %, dispersa)"
+2026-12-19,Ford,Tourneo Connect y Courier,Tourneo Connect II,1.5 EcoBlue 100 CV,2020,91000,13499,1,autouncle.es,14653,8.5,"sin cambios (mediana +8,5 %, dispersa)"
+2026-12-19,Ford,Tourneo Connect y Courier,Tourneo Connect II,1.5 EcoBlue 100 CV,2019,72029,12970,1,autouncle.es,15472,19.3,"sin cambios (mediana +8,5 %, dispersa)"
+2026-12-19,Subaru,Outback,Outback V,2.5 175 CV,2020,72000,29900,1,motor.es,26074,-12.8,sin cambios (1)
+2026-12-19,Subaru,Forester,Forester IV,2.0 150 CV,2017,81000,13400,1,autouncle.es,19030,42.0,sin cambios (1)
+2026-12-19,Honda,Civic,Civic IX,1.6 i-DTEC 120 CV,2017,74081,12999,1,autouncle.es,13633,4.9,sin cambios
+2026-12-19,Honda,Civic,Civic IX,1.6 i-DTEC 120 CV,2017,52000,14500,1,autouncle.es,13633,-6.0,sin cambios
+2026-12-19,Tesla,Model X,Model X (2021),Dual Motor AWD 670 CV,2023,36000,71290,1,coches.com,65463,-8.2,sin cambios (1)
+2026-12-19,BYD,Seal 6 y Han,Han,todas,,,,,coches.com: ningún anuncio de Han,,,sin datos
+2026-12-19,BYD,Tang y Sealion 7,Tang,todas,,,,,coches.com: ningún anuncio de Tang,,,sin datos
+2026-12-19,Mercedes-Benz,ML y GLE,ML W166,todas,,,,,autouncle ML250 2012/2015: todos >100.000 km,,,sin datos
+2026-12-19,Jeep,Grand Cherokee,Grand Cherokee WK2,todas,,,,,wallapop: casi todos >100.000 km; 1 solo 3.6 V6 sin verificar,,,sin datos
+2026-12-19,Land Rover,Discovery,Discovery 4,todas,,,,,coches.net y autouncle: ninguno ≤100.000 km,,,sin datos
+2026-12-19,Nissan,Leaf,Leaf I,todas,,,,,autouncle Leaf 2016: no carga,,,sin datos
+2026-12-19,Toyota,Prius,Prius III,todas,,,,,autouncle Prius: ninguno 136 CV ≤100.000 km,,,sin datos
+2026-12-19,Mini,Paceman,Paceman,todas,,,,,wallapop no carga; quecochemecompro sin anuncios,,,sin datos
+2026-12-19,Audi,A7,A7 4G,todas,,,,,autouncle: fichas de anuncios no cargan,,,sin datos
+2026-12-19,Renault,Scénic,Scénic III,todas,,,,,autouncle: solo 1 anuncio legible (167.092 km),,,sin datos
+2026-12-19,Toyota,GR Corolla,GR Corolla,todas,,,,,"wallapop: 1 solo anuncio (2024, 18.700 km, 44.900 €)",,,sin datos
