@@ -2742,3 +2742,49 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-19,Audi,A7,A7 4G,todas,,,,,autouncle: fichas de anuncios no cargan,,,sin datos
 2026-12-19,Renault,Scénic,Scénic III,todas,,,,,autouncle: solo 1 anuncio legible (167.092 km),,,sin datos
 2026-12-19,Toyota,GR Corolla,GR Corolla,todas,,,,,"wallapop: 1 solo anuncio (2024, 18.700 km, 44.900 €)",,,sin datos
+2026-12-20,Peugeot,RCZ,RCZ,1.6 THP 156 CV,2011,85828,11900,1,autouncle.es (coches.net),9898,-16.8,"k modelo 1,05→0,95 (ahora 11591)"
+2026-12-20,Peugeot,RCZ,RCZ,1.6 THP 200 CV,2012,94620,15000,1,autouncle.es (coches.net),12566,-16.2,"k modelo 1,05→0,95 (ahora 14577)"
+2026-12-20,Peugeot,RCZ,RCZ,1.6 THP 156 CV,2013,99805,12800,1,autouncle.es (coches.net),11485,-10.3,"k modelo 1,05→0,95 (ahora 13198)"
+2026-12-20,Peugeot,RCZ,RCZ,1.6 THP 200 CV,2013,83500,13500,1,autouncle.es (coches.net),13535,0.3,"k modelo 1,05→0,95 (ahora 15554)"
+2026-12-20,Hyundai,ix35,ix35,1.7 CRDi 116 CV,2015,95171,11599,1,motor.es (copia 03/11),11765,1.4,sin cambios
+2026-12-20,Hyundai,ix35,ix35,2.0 CRDi 4x4 184 CV,2014,91836,13699,1,motor.es (copia 03/11),13717,0.1,sin cambios
+2026-12-20,Hyundai,ix35,ix35,1.7 CRDi 116 CV,2014,31756,12699,1,motor.es (copia 03/11),10974,-13.6,sin cambios (menos de 3 anuncios)
+2026-12-20,Mercedes-Benz,Clase C,Clase C W204,C 220 CDI 170 CV,2013,65500,18000,1,autouncle.es (copia 17/12),15119,-16.0,sin cambios (menos de 3 anuncios)
+2026-12-20,Mercedes-Benz,Clase C,Clase C W204,C 220 CDI 170 CV,2013,95000,15500,1,autouncle.es (copia 17/12),15119,-2.5,sin cambios
+2026-12-20,BMW,Serie 5,Serie 5 F10,520d 190 CV,2012,57000,19800,1,autouncle.es (coches.com),15775,-20.3,sin cambios (menos de 3 anuncios)
+2026-12-20,Hyundai,i30 e i30 N,i30 II,1.6 GDi 135 CV,2015,82061,10399,3,"autouncle.es (mismo coche en autohero/coches.com/autoscout24, 9.904-10.399)",9349,-10.1,"k versiones i30 II 1→0,85 (ahora 11196)"
+2026-12-20,Hyundai,i30 e i30 N,i30 II,1.6 GDi 135 CV,2015,78427,10590,1,autouncle.es (ocasionplus),9349,-11.7,"k versiones i30 II 1→0,85 (ahora 11196)"
+2026-12-20,Hyundai,i30 e i30 N,i30 II,1.4 100 CV,2015,71700,9940,2,"autouncle.es (mismo coche, coches.com 9.990 / concesionario 9.890)",8086,-18.7,"k versiones i30 II 1→0,85 (ahora 9683)"
+2026-12-20,Hyundai,i30 e i30 N,i30 II,1.6 CRDi 110 CV,2015,44000,12500,1,autouncle.es (autoscout24),9559,-23.5,"k versiones i30 II 1→0,85 (ahora 11447)"
+2026-12-20,Hyundai,ix20,ix20,1.4 90 CV,2018,83404,9713,1,autouncle.es (ocasionplus),8716,-10.3,sin cambios (menos de 3 anuncios)
+2026-12-20,Toyota,Avensis,Avensis III,1.8 147 CV,2014,68409,12999,1,autouncle.es (copia 16/12),13415,3.2,sin cambios
+2026-12-20,Toyota,Avensis,Avensis III,2.0 D-4D 143 CV,2015,89000,12999,1,autouncle.es (copia 16/12),15479,19.1,sin cambios (menos de 3 anuncios)
+2026-12-20,Toyota,Avensis,Avensis III,1.8 147 CV,2018,95731,15399,1,autouncle.es (autohero),14644,-4.9,sin cambios
+2026-12-20,Ford,B-Max,B-Max,1.6 TDCi 95 CV,2015,69577,8790,1,autouncle.es (1.5 TDCi 95 CV),8309,-5.5,sin cambios
+2026-12-20,Jeep,Wrangler,Wrangler JK,3.6 V6 284 CV,2015,41600,38950,1,autouncle.es (Sahara),29245,-24.9,sin cambios (menos de 3 anuncios)
+2026-12-20,Jeep,Wrangler,Wrangler JK,2.8 CRD 200 CV,2015,85000,31990,1,autouncle.es (598 días en venta),26874,-16.0,sin cambios (menos de 3 anuncios)
+2026-12-20,Volkswagen,Jetta,Jetta VI,1.4 TSI 150 CV,2016,95000,15800,1,autouncle.es (DSG Sport),13833,-12.4,sin cambios (menos de 3 anuncios)
+2026-12-20,Porsche,Panamera,Panamera 970,S 3.0 420 CV,2015,73900,44500,1,"motor.es (4S, hace 1 mes)",63327,42.3,sin cambios (menos de 3 anuncios)
+2026-12-20,Toyota,RAV4,RAV4 VI,2.5 Hybrid 240 CV,2026,0,45615,1,coches.com km 0 (2WD Advance 181 CV),46745,2.5,sin cambios
+2026-12-20,Toyota,RAV4,RAV4 VI,2.5 Hybrid 240 CV,2026,0,44970,1,coches.com km 0 (2WD Advance),46745,3.9,sin cambios
+2026-12-20,Toyota,RAV4,RAV4 VI,Plug-in (enchufable) 306 CV,2026,3646,47490,1,coches.com km 0 (4WD Advance),49073,3.3,sin cambios
+2026-12-20,Toyota,RAV4,RAV4 VI,Plug-in (enchufable) 306 CV,2026,433,51950,1,coches.com km 0 (AWD GR Sport),49544,-4.6,sin cambios
+2026-12-20,Opel,Meriva,Meriva B,1.4 Turbo 120 CV,2017,28927,10583,2,autouncle.es (mismo coche en ocasionplus 10.176 y coches.com 10.990),10215,-3.5,sin cambios
+2026-12-20,Opel,Meriva,Meriva B,1.4 Turbo 120 CV,2017,80574,8461,3,"autouncle.es (mismo coche en 3 portales, 8.241-8.900)",10108,19.5,sin cambios (menos de 3 anuncios)
+2026-12-20,Opel,Meriva,Meriva B,1.4 Turbo 120 CV,2017,62000,8900,1,autouncle.es (coches.net),10215,14.8,sin cambios (menos de 3 anuncios)
+2026-12-20,Opel,Meriva,Meriva B,1.4 Turbo 120 CV,2017,94379,9900,1,autouncle.es (coches.com),9249,-6.6,sin cambios
+2026-12-20,Skoda,Superb,Superb II,1.4 TSI 125 CV,2013,95000,13600,1,"autouncle.es (coches.net, «vehículo raro»)",13170,-3.2,sin cambios
+2026-12-20,Nissan,GT-R,GT-R R35,3.8 V6 480 CV,2010,81797,84900,2,"autouncle.es/motor.es (mismo coche, Murcia)",54474,-35.8,"k modelo 0,65→0,5 (ahora 70014) (sigue por debajo por el tope de ±0,15)"
+2026-12-20,Nissan,GT-R,GT-R R35,3.8 V6 480 CV,2010,85000,83990,1,"autouncle.es (coches.net, 82.990-84.990)",54474,-35.1,"k modelo 0,65→0,5 (ahora 70014) (sigue por debajo por el tope de ±0,15)"
+2026-12-20,Nissan,GT-R,GT-R R35,3.8 V6 480 CV,2010,34021,85000,1,"autouncle.es (autoscout24, 239 días)",54474,-35.9,"k modelo 0,65→0,5 (ahora 70014) (sigue por debajo por el tope de ±0,15)"
+2026-12-20,Nissan,GT-R,GT-R R35,3.8 V6 550 CV,2015,89000,107990,1,motor.es (Black Edition),73112,-32.3,"k modelo 0,65→0,5 (ahora 87552) (sigue por debajo por el tope de ±0,15)"
+2026-12-20,Audi,A4,A4 B8,todas,,,,,autouncle 2011-2012: ningún anuncio ≤100.000 km (km medio 231.000-242.000),,,sin datos
+2026-12-20,Toyota,Urban Cruiser,Urban Cruiser,todas,,,,,motor.es: ningún anuncio del eléctrico de 2025; autouncle no consultado,,,sin datos
+2026-12-20,Kia,Venga,Venga,todas,,,,,motor.es: 1 anuncio (114.809 km),,,sin datos
+2026-12-20,Subaru,BRZ y WRX,BRZ I,todas,,,,,motor.es no carga,,,sin datos
+2026-12-20,Suzuki,Swift,Swift (2010),todas,,,,,autouncle 2016 no carga,,,sin datos
+2026-12-20,Mercedes-Benz,Clase E,Clase E W212,todas,,,,,autouncle E220 Elegance: ningún 2009-2016 ≤100.000 km,,,sin datos
+2026-12-20,DS,DS 4,DS4 I,todas,,,,,autouncle: solo 1 anuncio 2011-2018 (109.992 km),,,sin datos
+2026-12-20,Mini,Cabrio,Cabrio R57,todas,,,,,autouncle Cooper Cabrio 2010: ningún anuncio ≤100.000 km,,,sin datos
+2026-12-20,Peugeot,5008,5008 I,todas,,,,,fichas de autouncle no cargan,,,sin datos
+2026-12-20,Lexus,LC y RC,LC,todas,,,,,motor.es: 0 anuncios,,,sin datos
