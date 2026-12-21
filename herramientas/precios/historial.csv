@@ -2788,3 +2788,53 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-20,Mini,Cabrio,Cabrio R57,todas,,,,,autouncle Cooper Cabrio 2010: ningún anuncio ≤100.000 km,,,sin datos
 2026-12-20,Peugeot,5008,5008 I,todas,,,,,fichas de autouncle no cargan,,,sin datos
 2026-12-20,Lexus,LC y RC,LC,todas,,,,,motor.es: 0 anuncios,,,sin datos
+2026-12-21,Alfa Romeo,4C,4C,1.75 TBi 240 CV,2014,7000,79990,1,coches.net (copia 07/12),47496,-40.6,"k versión 0,6→0,45 (ahora 57687)"
+2026-12-21,Alfa Romeo,4C,4C,1.75 TBi 240 CV,2014,20000,80000,1,coches.net (copia 07/12),47496,-40.6,"k versión 0,6→0,45 (ahora 57687)"
+2026-12-21,Alfa Romeo,4C,4C,1.75 TBi 240 CV,2014,22000,80000,1,coches.net (copia 07/12),47496,-40.6,"k versión 0,6→0,45 (ahora 57687)"
+2026-12-21,Alfa Romeo,4C,4C,1.75 TBi 240 CV,2014,7000,85000,1,coches.net (copia 07/12),47496,-44.1,"k versión 0,6→0,45 (ahora 57687)"
+2026-12-21,Maserati,GranTurismo,GranTurismo I,4.2 V8 405 CV,2008,30000,49900,1,coches.net (copia 07/11),44876,-10.1,sin cambios (1 anuncio)
+2026-12-21,Maserati,GranTurismo,GranTurismo I,S 4.7 V8 440 CV,2009,69900,48900,1,coches.net (copia 07/11),51631,5.6,sin cambios
+2026-12-21,Maserati,GranTurismo,GranTurismo I,MC 4.7 V8 460 CV,2014,33000,59975,1,coches.net (copia 07/11),77809,29.7,sin cambios (1 anuncio)
+2026-12-21,Maserati,GranTurismo,GranTurismo II,Modena 3.0 V6 490 CV,2024,236,165000,1,coches.net (copia 07/11),169608,2.8,sin cambios
+2026-12-21,Maserati,GranTurismo,GranTurismo II,Trofeo 3.0 V6 550 CV,2024,32300,166500,1,coches.net (copia 07/11),172065,3.3,sin cambios
+2026-12-21,Mini,Coupé y Roadster,Coupé y Roadster R58/R59,Cooper S 184 CV,2012,90000,10950,1,autouncle.es (20/12),13321,21.7,"k versión 0,9→1 (ahora 11483)"
+2026-12-21,Mini,Coupé y Roadster,Coupé y Roadster R58/R59,Cooper S 184 CV,2012,77385,13400,1,autouncle.es (20/12),13321,-0.6,"k versión 0,9→1 (ahora 11483)"
+2026-12-21,Mini,Coupé y Roadster,Coupé y Roadster R58/R59,Cooper S 184 CV,2012,99000,11900,1,autouncle.es (20/12),13321,11.9,"k versión 0,9→1 (ahora 11483)"
+2026-12-21,Mini,Coupé y Roadster,Coupé y Roadster R58/R59,Cooper S 184 CV,2012,78000,12995,1,autouncle.es (20/12),13321,2.5,"k versión 0,9→1 (ahora 11483)"
+2026-12-21,Mini,Coupé y Roadster,Coupé y Roadster R58/R59,Cooper S 184 CV,2013,90000,8900,1,autouncle.es (20/12),14148,59.0,"k versión 0,9→1 (ahora 12311)"
+2026-12-21,Mini,Coupé y Roadster,Coupé y Roadster R58/R59,Cooper S 184 CV,2013,100000,10999,1,autouncle.es (20/12),14148,28.6,"k versión 0,9→1 (ahora 12311)"
+2026-12-21,Mazda,RX-8,RX-8,1.3 Renesis 231 CV,2005,98000,10500,1,autouncle.es (20/12),13540,29.0,"sin cambios (deportivo de culto, pocos anuncios)"
+2026-12-21,Mazda,RX-8,RX-8,1.3 Renesis 231 CV,2004,100000,14500,1,autouncle.es (20/12),12870,-11.2,"sin cambios (deportivo de culto, pocos anuncios)"
+2026-12-21,Mazda,RX-8,RX-8,1.3 Renesis 192 CV,2005,95000,8000,1,autouncle.es (20/12),12380,54.8,sin cambios (1 anuncio)
+2026-12-21,Mazda,Mazda5,Mazda5,todas (media; 1.6 CRTD de referencia),2014,87000,10837,<10,autouncle.es (21/12),9857,-9.0,sin cambios (media mezclada de menos de 10 anuncios; repetir)
+2026-12-21,Honda,Accord,Accord VIII,2.0 156 CV,2009,93000,6500,1,autouncle.es (19/12),8835,35.9,sin cambios (1 anuncio)
+2026-12-21,Suzuki,SX4 y Across,Across,2.5 Plug-in 306 CV,2025,23464,39000,1,coches.com (19/12),42480,8.9,"sin cambios (mediana de 3: +0,5 %)"
+2026-12-21,Suzuki,SX4 y Across,Across,2.5 Plug-in 306 CV,2025,18500,42890,1,coches.com (19/12),43118,0.5,sin cambios
+2026-12-21,Suzuki,SX4 y Across,Across,2.5 Plug-in 306 CV,2020,31940,42990,1,coches.com (19/12),34788,-19.1,"sin cambios (mediana de 3: +0,5 %)"
+2026-12-21,Ford,Fiesta,Fiesta Mk6,todas (media; 1.0 EcoBoost 100 de referencia),2017,98300,9092,123,autouncle.es (16/12),7302,-19.7,sin cambios (2017 mezcla Mk6 y Mk7)
+2026-12-21,Skoda,Fabia,Fabia II,1.6 TDI 105 CV,2012,87000,7800,1,autouncle.es (20/12),7978,2.3,sin cambios
+2026-12-21,Skoda,Fabia,Fabia II,1.2 60 CV,2012,97707,6190,1,autouncle.es (20/12),5837,-5.7,sin cambios
+2026-12-21,Alfa Romeo,159 y Brera,159,2.4 JTDm 200 CV,2007,75000,4999,1,autouncle.es (13/12),6838,36.8,sin cambios (1 anuncio)
+2026-12-21,Lancia,Delta,Delta (2008),1.6 Multijet 120 CV,2010,94197,6950,1,autouncle.es (dic.),6059,-12.8,sin cambios (1 anuncio)
+2026-12-21,Mercedes-Benz,CLK,CLK W209,CLK 500 306 CV,2003,97800,12900,1,autouncle.es (dic.),13589,5.3,sin cambios
+2026-12-21,Seat,Exeo,Exeo,2.0 TDI 120 CV,2012,52000,10850,1,autouncle.es (16/12),9938,-8.4,sin cambios (1 anuncio)
+2026-12-21,Renault,Laguna,Laguna III,1.5 dCi 110 CV,2012,35801,8950,1,autouncle.es (dic.),7642,-14.6,sin cambios (1 anuncio)
+2026-12-21,Volkswagen,Touareg,Touareg II,todas,,,,,autouncle: ningún anuncio ≤100.000 km (km mediano 150.000-246.000),,,sin datos
+2026-12-21,Land Rover,Freelander,Freelander 2,todas,,,,,autouncle: ningún anuncio ≤100.000 km,,,sin datos
+2026-12-21,Volvo,V70 y XC70,V70 III y XC70,todas,,,,,"autouncle XC70 solo 2008 y 2016, km medianos >200.000",,,sin datos
+2026-12-21,Volvo,V50 y S40,V50 y S40 II,todas,,,,,autouncle: copia del 26/09 (fuera de plazo) y un solo anuncio ≤100.000 km,,,sin datos
+2026-12-21,Toyota,Land Cruiser 200,Land Cruiser V8,todas,,,,,autouncle con error; sin anuncios con precio y km,,,sin datos
+2026-12-21,Peugeot,4008,4008,todas,,,,,"autouncle: 6 anuncios, todos >176.000 km",,,sin datos
+2026-12-21,Honda,NSX,NSX,todas,,,,,"coches.net: anuncio retirado, sin año ni km",,,sin datos
+2026-12-21,Honda,CR-Z,CR-Z,todas,,,,,"wallapop: 19 anuncios, todos >100.000 km",,,sin datos
+2026-12-21,Honda,Insight,Insight,todas,,,,,wallapop: todos ≥148.700 km,,,sin datos
+2026-12-21,Mitsubishi,Lancer,Lancer (2008),todas,,,,,autouncle mezclado con Evolution; ninguno ≤100.000 km,,,sin datos
+2026-12-21,Volkswagen,Passat,Passat B7,todas,,,,,"autouncle: km medianos 199.000-230.000, ningún ≤100.000 km",,,sin datos
+2026-12-21,Volkswagen,Eos,Eos,todas,,,,,"autouncle: copia del 16/10 (fuera de plazo), ninguno ≤100.000 km",,,sin datos
+2026-12-21,Renault,Fluence,Fluence,todas,,,,,autouncle: copia del 11/10 (fuera de plazo),,,sin datos
+2026-12-21,Seat,Altea,Altea,todas,,,,,autouncle: página con error / copia del 05/10,,,sin datos
+2026-12-21,Seat,Córdoba,Córdoba,todas,,,,,autouncle: todos >140.000 km,,,sin datos
+2026-12-21,Skoda,Roomster,Roomster,todas,,,,,autouncle: error de acceso,,,sin datos
+2026-12-21,Fiat,Punto,Grande Punto y Punto Evo,todas,,,,,autouncle: copia del 10/10 (fuera de plazo),,,sin datos
+2026-12-21,Abarth,Punto,Punto Evo y Grande Punto,todas,,,,,solo anuncios extranjeros,,,sin datos
+2026-12-21,Alfa Romeo,159 y Brera,Brera y Spider,todas,,,,,solo anuncios extranjeros,,,sin datos
