@@ -2838,3 +2838,288 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-21,Fiat,Punto,Grande Punto y Punto Evo,todas,,,,,autouncle: copia del 10/10 (fuera de plazo),,,sin datos
 2026-12-21,Abarth,Punto,Punto Evo y Grande Punto,todas,,,,,solo anuncios extranjeros,,,sin datos
 2026-12-21,Alfa Romeo,159 y Brera,Brera y Spider,todas,,,,,solo anuncios extranjeros,,,sin datos
+2026-12-22,Audi,A3,A3 8V,1.4 TFSI 125 CV,2016,72854,14499,1,autouncle.es (autohero),13545,-6.6,sin cambios
+2026-12-22,Tesla,Model 3,Model 3,Performance 513 CV,2021,60550,29990,1,autouncle.es (dreamcar),38488,28.3,sin cambios (menos de 3 anuncios; pendiente)
+2026-12-22,Tesla,Model 3,Model 3,Performance 513 CV,2023,54442,35490,1,coches.net,41247,16.2,sin cambios (menos de 3 anuncios; pendiente)
+2026-12-22,Tesla,Model 3,Model 3,Long Range AWD 440 CV,2021,41016,29990,1,autouncle.es (dreamcar),36173,20.6,sin cambios (datos contradictorios; pendiente)
+2026-12-22,Tesla,Model 3,Model 3,Standard Range Plus y RWD 283 CV,2023,81842,28799,1,autouncle.es (autohero),26881,-6.7,sin cambios
+2026-12-22,Tesla,Model 3,Model 3,Standard Range Plus y RWD 283 CV,2023,78782,28699,1,autouncle.es (autohero),27551,-4.0,sin cambios
+2026-12-22,Tesla,Model 3,Model 3,Standard Range Plus y RWD 283 CV,2023,33820,29799,1,autouncle.es (autohero),32871,10.3,sin cambios (menos de 3 anuncios)
+2026-12-22,Tesla,Model 3,Model 3,Standard Range Plus y RWD 283 CV,2020,68000,25990,1,coches.net (mismo coche en 2 anuncios),27500,5.8,sin cambios
+2026-12-22,Tesla,Model 3,Model 3,Long Range AWD 440 CV,2022,86000,29997,60,"autouncle.es (precio prom. 2022, mezcla de versiones)",30325,1.1,sin cambios (datos contradictorios; pendiente)
+2026-12-22,Opel,Corsa,Corsa F,1.2 Turbo 100 CV,2021,19201,11900,1,crestanevada.es,13009,9.3,sin cambios (menos de 3 anuncios)
+2026-12-22,Opel,Corsa,Corsa F,1.2 Turbo 100 CV,2021,97528,8890,1,ocasionplus (copia 07/11),9493,6.8,sin cambios
+2026-12-22,Opel,Corsa,Corsa F,1.2 Turbo 100 CV,2019,89040,12790,4,"motor.es (4 GS-Line del mismo concesionario, 89.040-97.498 km, 12.480-12.790)",9639,-24.6,sin cambios (menos de 3 anuncios)
+2026-12-22,Opel,Corsa,Corsa F,1.2 Turbo 100 CV,2020,76544,14490,1,motor.es,10828,-25.3,sin cambios (menos de 3 anuncios)
+2026-12-22,Opel,Corsa,Corsa F,1.2 Turbo 100 CV,2021,56932,11470,1,motor.es,12117,5.6,sin cambios
+2026-12-22,Opel,Corsa,Corsa F,1.2 Turbo 100 CV,2023,33301,12980,1,motor.es (Edition),13808,6.4,sin cambios
+2026-12-22,Opel,Corsa,Corsa F,1.2 Turbo 100 CV,2023,28530,14690,4,"motor.es (4 GS Line, 26.787-30.399 km, 14.610-15.690)",13996,-4.7,sin cambios
+2026-12-22,Opel,Corsa,Corsa F,1.2 Turbo 100 CV,2023,20790,16700,1,motor.es (Edition),14301,-14.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Opel,Corsa,Corsa F,1.2 Turbo 130 CV,2023,42462,14190,1,motor.es (GS automático),15368,8.3,sin cambios (menos de 3 anuncios)
+2026-12-22,Opel,Corsa,Corsa F,1.2 75 CV,2023,20961,13200,1,motor.es,12660,-4.1,sin cambios
+2026-12-22,Opel,Corsa,Corsa F,1.5 Diesel 100 CV,2020,91869,12490,1,motor.es,11572,-7.3,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.0 T-GDi 120 CV,2019,73104,12699,1,autouncle.es (autohero),12774,0.6,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.0 T-GDi 48V 120 CV,2021,75256,14900,1,autouncle.es (modrive),14609,-2.0,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.0 T-GDi 48V 120 CV,2022,60707,16500,1,autouncle.es (modrive),15971,-3.2,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.0 T-GDi 48V 120 CV,2023,68446,14890,1,"autouncle.es (dreamcar, N Line)",15972,7.3,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.0 T-GDi 48V 120 CV,2023,48616,15599,1,"autouncle.es (autohero, N Line)",16976,8.8,sin cambios (menos de 3 anuncios)
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.5 DPi 110 CV,2021,67055,14699,1,autouncle.es (autohero),13889,-5.5,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.5 DPi 110 CV,2022,45984,16500,1,autouncle.es (modrive),15151,-8.2,sin cambios (menos de 3 anuncios)
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.5 DPi 110 CV,2023,21987,17900,1,autouncle.es (modrive),16658,-6.9,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.5 DPi 110 CV,2023,93668,14137,1,autouncle.es (ocasionplus),11907,-15.8,sin cambios (menos de 3 anuncios)
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.6 CRDi 115 CV,2019,97144,12099,1,autouncle.es (autohero),12622,4.3,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.6 CRDi 115 CV,2019,89500,14500,1,autouncle.es (coches.net),13270,-8.5,sin cambios (menos de 3 anuncios)
+2026-12-22,Hyundai,i30 e i30 N,i30 III,1.6 CRDi 115 CV,2021,76000,15300,1,autouncle.es (coches.net),14898,-2.6,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 III,N Line 1.5 T-GDi 160 CV,2022,77977,19499,1,autouncle.es (autohero),17984,-7.8,sin cambios
+2026-12-22,Hyundai,i30 e i30 N,i30 N,N Performance 2.0 T-GDi (restyling) 280 CV,2023,20566,35000,1,"autouncle.es (coches.net, DCT)",33227,-5.1,sin cambios
+2026-12-22,Volkswagen,T-Roc,T-Roc I,1.0 TSI 110 CV,2022,19617,20790,1,autouncle.es (dreamcar),20570,-1.1,sin cambios
+2026-12-22,Volkswagen,T-Roc,T-Roc I,1.0 TSI 115 CV,2018,80068,15799,1,autouncle.es (autohero),16016,1.4,sin cambios
+2026-12-22,Volkswagen,T-Roc,T-Roc I,1.5 TSI 150 CV,2019,81191,17799,1,autouncle.es (autohero),18873,6.0,sin cambios
+2026-12-22,Volkswagen,T-Roc,T-Roc I,1.5 TSI 150 CV,2022,81899,19499,1,autouncle.es (autohero),19173,-1.7,sin cambios
+2026-12-22,Volkswagen,T-Roc,T-Roc I,1.5 TSI 150 CV,2022,99050,20090,1,"autouncle.es (dreamcar, DSG)",16625,-17.2,sin cambios (menos de 3 anuncios)
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2021,37969,19990,1,autouncle.es (dreamcar),22442,12.3,"k versión 0,83→0,92 (ahora 21147)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2021,75000,18490,1,autouncle.es (dreamcar),21027,13.7,"k versión 0,83→0,92 (ahora 19814)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2022,42563,20290,1,autouncle.es (dreamcar),23357,15.1,"k versión 0,83→0,92 (ahora 22204)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2022,59587,20690,1,autouncle.es (dreamcar),22306,7.8,"k versión 0,83→0,92 (ahora 21205)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2022,70247,19890,1,autouncle.es (dreamcar),21627,8.7,"k versión 0,83→0,92 (ahora 20560)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2022,77162,20190,1,autouncle.es (dreamcar),20631,2.2,"k versión 0,83→0,92 (ahora 19613)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2022,87723,18490,1,autouncle.es (dreamcar),19109,3.3,"k versión 0,83→0,92 (ahora 18166)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2023,45021,19499,1,autouncle.es (autohero),23172,18.8,"k versión 0,83→0,92 (ahora 22223)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2023,50465,20790,1,autouncle.es (dreamcar),22817,9.7,"k versión 0,83→0,92 (ahora 21883)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2023,88683,19790,1,autouncle.es (dreamcar),18706,-5.5,"k versión 0,83→0,92 (ahora 17940)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 115 CV,2024,60457,19628,1,autouncle.es (ocasionplus),22006,12.1,"k versión 0,83→0,92 (ahora 21291)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 150 CV,2019,70748,18299,1,autouncle.es (autohero),23163,26.6,"k versión 0,83→0,97 (ahora 20579)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 150 CV,2021,80707,20090,1,autouncle.es (dreamcar),23247,15.7,"k versión 0,83→0,97 (ahora 21220)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 150 CV,2021,82162,20819,1,autouncle.es (ocasionplus),23019,10.6,"k versión 0,83→0,97 (ahora 21012)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 150 CV,2024,60226,20819,1,autouncle.es (ocasionplus),25284,21.4,"k versión 0,83→0,97 (ahora 24036)"
+2026-12-22,Volkswagen,T-Roc,T-Roc I,2.0 TDI 150 CV,2024,66614,20819,1,autouncle.es (ocasionplus),24780,19.0,"k versión 0,83→0,97 (ahora 23557)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2019,25000,15490,1,autouncle.es (mundiauto),16658,7.5,"k versión 1,05→1,2 (ahora 14721)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2019,54796,13499,1,autouncle.es (autohero),16658,23.4,"k versión 1,05→1,2 (ahora 14721)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2019,91800,11600,1,autouncle.es (modrive),14040,21.0,"k versión 1,05→1,2 (ahora 12407)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2019,91301,12500,1,autouncle.es (modrive),14091,12.7,"k versión 1,05→1,2 (ahora 12452)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2019,97900,14500,1,"autouncle.es (modrive, GT-Line)",13422,-7.4,"k versión 1,05→1,2 (ahora 11861)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2018,99098,10899,1,autouncle.es (autohero),12953,18.8,"k versión 1,05→1,2 (ahora 11285)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2021,46121,15990,1,"autouncle.es (flexicar, GT Pack)",18547,16.0,"k versión 1,05→1,2 (ahora 16860)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2023,84820,15499,1,autouncle.es (autohero),16345,5.5,"k versión 1,05→1,2 (ahora 15284)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2023,54396,16199,1,autouncle.es (autohero),19280,19.0,"k versión 1,05→1,2 (ahora 18030)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2023,21545,15900,1,autouncle.es (autoscout24),21202,33.3,"k versión 1,05→1,2 (ahora 19827)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2023,31587,16400,1,autouncle.es (autoscout24; 17.400 en coches.net),20615,25.7,"k versión 1,05→1,2 (ahora 19278)"
+2026-12-22,Peugeot,3008,3008 II,1.2 PureTech 130 CV,2023,30555,16400,1,autouncle.es (autoscout24),20675,26.1,"k versión 1,05→1,2 (ahora 19334)"
+2026-12-22,Peugeot,3008,3008 II,1.6 PureTech 180 CV,2019,64700,16300,1,autouncle.es (modrive),20918,28.3,sin cambios (menos de 3 anuncios)
+2026-12-22,Peugeot,3008,3008 II,1.5 BlueHDi 130 CV,2023,45558,18500,1,"autouncle.es (coches.com, GT)",21712,17.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Peugeot,3008,3008 II,Hybrid (enchufable) 225 CV,2021,57559,15650,1,autouncle.es (coches.com),26126,66.9,"k versión 1,05→1,2 (ahora 23749)"
+2026-12-22,Peugeot,3008,3008 II,Hybrid (enchufable) 225 CV,2021,53734,18900,1,"autouncle.es (autoscout24, GT Pack)",26406,39.7,"k versión 1,05→1,2 (ahora 24004)"
+2026-12-22,Peugeot,3008,3008 II,Hybrid (enchufable) 225 CV,2022,34193,16400,1,autouncle.es (coches.com),28802,75.6,"k versión 1,05→1,2 (ahora 26556)"
+2026-12-22,Peugeot,3008,3008 II,Hybrid (enchufable) 225 CV,2022,20226,18400,1,autouncle.es (coches.com),29905,62.5,"k versión 1,05→1,2 (ahora 27573)"
+2026-12-22,Peugeot,3008,3008 II,Hybrid (enchufable) 225 CV,2022,48341,16750,1,autouncle.es (coches.com),27685,65.3,"k versión 1,05→1,2 (ahora 25526)"
+2026-12-22,Peugeot,3008,3008 II,Hybrid (enchufable) 225 CV,2022,43000,20400,1,"autouncle.es (autoscout24, GT)",28107,37.8,"k versión 1,05→1,2 (ahora 25915)"
+2026-12-22,Peugeot,3008,3008 II,Hybrid4 (enchufable) 300 CV,2023,88161,16046,1,autouncle.es (ocasionplus),26399,64.5,sin cambios (2 anuncios; pendiente)
+2026-12-22,Peugeot,3008,3008 II,Hybrid4 (enchufable) 300 CV,2023,82196,16319,1,autouncle.es (ocasionplus),27752,70.1,sin cambios (2 anuncios; pendiente)
+2026-12-22,Toyota,C-HR,C-HR I,1.8 Hybrid 122 CV,2019,45258,19950,2,autouncle.es (mismo coche: ocasionplus 19.000 / coches.com 20.900),21420,7.4,sin cambios
+2026-12-22,Toyota,C-HR,C-HR I,2.0 Hybrid 184 CV,2022,59762,22490,2,autouncle.es (mismo coche: flexicar 21.490 / coches.com 23.490),27359,21.6,sin cambios (2 coches; pendiente)
+2026-12-22,Toyota,C-HR,C-HR I,2.0 Hybrid 184 CV,2022,78680,21990,2,autouncle.es (mismo coche: flexicar 20.490 / coches.com 23.490),24900,13.2,sin cambios (2 coches; pendiente)
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2022,73400,16670,308,"autouncle.es (precio prom. 2022, mezcla 125/155/ST)",15847,-4.9,sin cambios
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2023,69400,16848,892,"autouncle.es (precio prom. 2023, mezcla)",16647,-1.2,sin cambios
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2024,33100,19713,392,"autouncle.es (precio prom. 2024, mezcla)",19056,-3.3,sin cambios
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2023,45752,16390,1,"autouncle.es (dreamcar, Titanium)",17899,9.2,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2023,37664,16890,1,autouncle.es (dreamcar),18327,8.5,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2023,43060,16490,1,autouncle.es (dreamcar),18041,9.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2023,38843,16490,1,autouncle.es (dreamcar),18265,10.8,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2023,44019,16390,1,autouncle.es (dreamcar),17991,9.8,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2023,81147,15990,1,"autouncle.es (dreamcar, auto)",15239,-4.7,sin cambios
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2023,44000,17490,1,"autouncle.es (mundiauto, ST-Line)",17992,2.9,sin cambios
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 125 CV,2024,53000,17490,1,"autouncle.es (mundiauto, ST-Line)",17927,2.5,sin cambios
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 155 CV,2023,19662,20390,1,"autouncle.es (dreamcar, ST-Line X)",21375,4.8,sin cambios
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 155 CV,2023,46000,17490,1,autouncle.es (mundiauto),19830,13.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Puma,Puma,1.0 EcoBoost mHEV 155 CV,2021,23550,19500,1,autouncle.es (modrive),19569,0.4,sin cambios
+2026-12-22,Ford,Puma,Puma,ST 1.5 EcoBoost 200 CV,2022,45777,22290,1,autouncle.es (dreamcar),24257,8.8,sin cambios (menos de 3 anuncios)
+2026-12-22,Kia,Niro,Niro I,HEV 141 CV,2019,40900,18990,1,autouncle.es (coches.net),17526,-7.7,sin cambios
+2026-12-22,Kia,Niro,Niro I,HEV 141 CV,2021,63000,18900,1,autouncle.es (copia sin fecha),18443,-2.4,sin cambios
+2026-12-22,Kia,Niro,Niro I,HEV 141 CV,2021,47465,20900,1,autouncle.es (copia sin fecha),19259,-7.9,sin cambios
+2026-12-22,Kia,Niro,Niro I,HEV 141 CV,2021,45000,18990,1,autouncle.es (copia sin fecha),19389,2.1,sin cambios
+2026-12-22,Kia,Niro,Niro I,HEV 141 CV,2021,90000,18990,1,autouncle.es (copia sin fecha),15623,-17.7,sin cambios
+2026-12-22,Kia,Niro,Niro I,HEV 141 CV,2022,55000,20490,1,autouncle.es (copia sin fecha),19378,-5.4,sin cambios
+2026-12-22,Kia,Niro,Niro I,HEV 141 CV,2022,48250,18000,1,autouncle.es (copia sin fecha),19759,9.8,sin cambios
+2026-12-22,Kia,Niro,Niro I,HEV 141 CV,2022,21828,23190,1,autouncle.es (copia sin fecha),21247,-8.4,sin cambios
+2026-12-22,Mazda,MX-5,MX-5 ND,2.0 Skyactiv-G 184 CV,2021,18305,31690,1,autouncle.es (coches.com),27015,-14.8,"k versiones ND 0,8→0,65 (ahora 29718)"
+2026-12-22,Mazda,MX-5,MX-5 ND,2.0 Skyactiv-G 184 CV,2022,10700,34290,2,autouncle.es (mismo coche: coches.com 34.290 / flexicar 29.790),28422,-17.1,"k versiones ND 0,8→0,65 (ahora 30826)"
+2026-12-22,Mazda,MX-5,MX-5 ND,2.0 Skyactiv-G 184 CV,2023,16320,34620,2,autouncle.es (mismo coche: autoscout24 34.620 / coches.com 35.930),28677,-17.2,"k versiones ND 0,8→0,65 (ahora 30666)"
+2026-12-22,Mazda,MX-5,MX-5 ND,2.0 Skyactiv-G 184 CV,2023,14700,34900,1,"autouncle.es (coches.net, automático)",28804,-17.5,"k versiones ND 0,8→0,65 (ahora 30802)"
+2026-12-22,Mazda,MX-5,MX-5 ND,2.0 Skyactiv-G 184 CV,2019,85000,29980,1,"autouncle.es (coches.net, RF)",21582,-28.0,"k versiones ND 0,8→0,65 (ahora 24423)"
+2026-12-22,Mazda,MX-5,MX-5 ND,1.5 Skyactiv-G 132 CV,2018,64339,21990,1,"autouncle.es (motor, RF)",18709,-14.9,"k versiones ND 0,8→0,65 (ahora 21473)"
+2026-12-22,Mazda,MX-5,MX-5 ND,1.5 Skyactiv-G 132 CV,2017,49617,24380,1,autouncle.es (coches.com),17783,-27.1,"k versiones ND 0,8→0,65 (ahora 20702)"
+2026-12-22,Kia,Sportage,Sportage V,1.6 T-GDi 150 CV,2022,87056,19099,1,autohero (copia 15/11),18618,-2.5,sin cambios (carnovo puede mostrar precio financiado)
+2026-12-22,Kia,Sportage,Sportage V,1.6 T-GDi 150 CV,2022,46150,19490,1,"carnovo (listado, puede ser financiado)",22716,16.6,sin cambios (carnovo puede mostrar precio financiado)
+2026-12-22,Kia,Sportage,Sportage V,1.6 T-GDi 150 CV,2022,76882,17990,1,"carnovo (listado, puede ser financiado)",20147,12.0,sin cambios (carnovo puede mostrar precio financiado)
+2026-12-22,Kia,Sportage,Sportage V,HEV 230 CV,2022,98772,25980,1,"carnovo (listado, puede ser financiado)",21241,-18.2,sin cambios (carnovo puede mostrar precio financiado)
+2026-12-22,Kia,Sportage,Sportage V,PHEV (enchufable) 265 CV,2023,52871,20990,1,"carnovo (listado, puede ser financiado)",29483,40.5,sin cambios (carnovo puede mostrar precio financiado)
+2026-12-22,Kia,Sportage,Sportage V,PHEV (enchufable) 265 CV,2023,49000,23990,1,"carnovo (listado, puede ser financiado)",29828,24.3,sin cambios (carnovo puede mostrar precio financiado)
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 TSI 115 CV,2025,9000,16990,1,autouncle.es (mundiauto),16983,-0.0,sin cambios
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 TSI 115 CV,2025,23000,15990,1,autouncle.es (mundiauto),16294,1.9,sin cambios
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 TSI 115 CV,2025,15000,17990,1,autouncle.es (mundiauto),16688,-7.2,sin cambios
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 TSI 115 CV,2025,22000,16490,1,autouncle.es (mundiauto),16343,-0.9,sin cambios
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 TSI 115 CV,2025,28000,15990,1,autouncle.es (mundiauto),16048,0.4,sin cambios
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 TSI 115 CV,2024,64000,14990,1,autouncle.es (mundiauto),14177,-5.4,sin cambios
+2026-12-22,Seat,Ibiza,Ibiza V,FR 1.5 TSI 150 CV,2025,25000,19990,1,autouncle.es (mundiauto),18895,-5.5,sin cambios
+2026-12-22,Seat,Ibiza,Ibiza V,FR 1.5 TSI 150 CV,2024,60000,18490,1,autouncle.es (mundiauto),16757,-9.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Seat,Ibiza,Ibiza V,FR 1.5 TSI 150 CV,2024,32000,19490,1,autouncle.es (mundiauto),18275,-6.2,sin cambios
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 MPI 80 CV,2024,2000,13990,1,autouncle.es (mundiauto),13268,-5.2,"k versión 0,87→0,72 (ahora 13989)"
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 MPI 80 CV,2023,17400,14500,1,autouncle.es (modrive),12515,-13.7,"k versión 0,87→0,72 (ahora 13383)"
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 MPI 80 CV,2022,83000,12990,1,autouncle.es (mundiauto),9627,-25.9,"k versión 0,87→0,72 (ahora 10442)"
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 MPI 80 CV,2022,83596,11900,1,autouncle.es (modrive),9582,-19.5,"k versión 0,87→0,72 (ahora 10393)"
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 MPI 80 CV,2019,38400,12300,1,autouncle.es (modrive),10405,-15.4,"k versión 0,87→0,72 (ahora 11774)"
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 TSI 95 CV,2018,66000,11490,1,autouncle.es (mundiauto),11228,-2.3,sin cambios
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 TSI 95 CV,2022,76800,13531,305,"autouncle.es (precio prom. 2022, mezcla MPI/TSI)",11536,-14.7,sin cambios (menos de 3 anuncios)
+2026-12-22,Seat,Ibiza,Ibiza V,1.0 TSI 95 CV,2023,53800,14175,350,"autouncle.es (precio prom. 2023, mezcla MPI/TSI)",12883,-9.1,sin cambios (menos de 3 anuncios)
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,1.8 Hybrid 140 140 CV,2024,66000,23900,1,"autouncle.es (mundiauto, Touring)",23167,-3.1,sin cambios
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,1.8 Hybrid 140 140 CV,2024,15433,23790,1,autouncle.es (dreamcar),27034,13.6,sin cambios (menos de 3 anuncios)
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,1.8 Hybrid 122 CV,2023,69000,20290,1,autouncle.es (dreamcar),21157,4.3,sin cambios
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,1.8 Hybrid 122 CV,2022,97615,18390,1,"autouncle.es (dreamcar, Touring)",16810,-8.6,sin cambios (menos de 3 anuncios)
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,1.8 Hybrid 122 CV,2022,68216,20299,1,autouncle.es (autohero),21019,3.5,sin cambios
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,1.8 Hybrid 122 CV,2020,91456,17599,1,autouncle.es (autohero),17569,-0.2,sin cambios
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,2.0 Hybrid 196 196 CV,2023,40284,25999,1,autouncle.es (autohero),30190,16.1,sin cambios (menos de 3 anuncios)
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,2.0 Hybrid 184 CV,2022,89299,21390,1,autouncle.es (dreamcar),21514,0.6,"sin cambios (2019 +5/+17 %, 2022 −1/+1 %: efecto edad)"
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,2.0 Hybrid 184 CV,2022,95516,20690,1,autouncle.es (dreamcar),20414,-1.3,"sin cambios (2019 +5/+17 %, 2022 −1/+1 %: efecto edad)"
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,2.0 Hybrid 184 CV,2019,86108,18999,1,autouncle.es (autohero),21580,13.6,"sin cambios (2019 +5/+17 %, 2022 −1/+1 %: efecto edad)"
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,2.0 Hybrid 184 CV,2019,46088,20999,1,autouncle.es (autohero),24593,17.1,"sin cambios (2019 +5/+17 %, 2022 −1/+1 %: efecto edad)"
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,2.0 Hybrid 184 CV,2019,80577,19699,1,"autouncle.es (autohero, GR Sport)",22408,13.8,"sin cambios (2019 +5/+17 %, 2022 −1/+1 %: efecto edad)"
+2026-12-22,Toyota,Corolla y Auris,Corolla XII,2.0 Hybrid 184 CV,2019,82597,20999,1,autouncle.es (autohero),22106,5.3,"sin cambios (2019 +5/+17 %, 2022 −1/+1 %: efecto edad)"
+2026-12-22,BMW,Serie 3,Serie 3 G20,320d 190 CV,2021,47173,26300,1,"autouncle.es (coches.com, Touring)",32449,23.4,"k versión 1,05→1,15 (ahora 30450)"
+2026-12-22,BMW,Serie 3,Serie 3 G20,320d 190 CV,2021,75000,26500,1,autouncle.es (coches.net),30403,14.7,"k versión 1,05→1,15 (ahora 28531)"
+2026-12-22,BMW,Serie 3,Serie 3 G20,320d 190 CV,2021,92994,22990,1,"autouncle.es (coches.com, Touring)",26849,16.8,"k versión 1,05→1,15 (ahora 25195)"
+2026-12-22,BMW,Serie 3,Serie 3 G20,320i 184 CV,2021,94285,26490,2,autouncle.es (mismo coche: coches.com 27.990 / flexicar 24.990),23957,-9.6,sin cambios (menos de 3 anuncios)
+2026-12-22,BMW,Serie 3,Serie 3 G20,320d 190 CV,2019,83839,25095,2,autouncle.es (mismo coche: ocasionplus 23.900 / coches.com 26.290),27617,10.0,"k versión 1,05→1,15 (ahora 25432)"
+2026-12-22,BMW,Serie 3,Serie 3 G20,320d 190 CV,2019,65191,25990,1,autouncle.es (coches.com),27966,7.6,"k versión 1,05→1,15 (ahora 25753)"
+2026-12-22,BMW,Serie 3,Serie 3 G20,320i 184 CV,2019,64078,23190,1,autouncle.es (coches.com),27302,17.7,sin cambios (menos de 3 anuncios)
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 d 116 CV,2021,72000,23990,1,autouncle.es (mundiauto),21353,-11.0,"k versión 1,05→0,9 (ahora 23489)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 d 116 CV,2021,96000,22990,1,autouncle.es (mundiauto),18087,-21.3,"k versión 1,05→0,9 (ahora 19897)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 d 116 CV,2021,51324,22860,2,autouncle.es (mismo coche: ocasionplus 21.773 / coches.com 23.950),22354,-2.2,"k versión 1,05→0,9 (ahora 24590)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 d 116 CV,2021,81307,22700,1,autouncle.es (coches.com),20086,-11.5,"k versión 1,05→0,9 (ahora 22096)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 d 116 CV,2020,67903,17810,1,autouncle.es (ocasionplus),20752,16.5,"k versión 1,05→0,9 (ahora 23154)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 d 116 CV,2020,89980,22490,1,autouncle.es (coches.com),18635,-17.1,"k versión 1,05→0,9 (ahora 20791)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 136 CV,2021,74263,23182,1,autouncle.es (ocasionplus),19432,-16.2,"k versión 1,05→0,9 (ahora 21377)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 136 CV,2021,70360,22990,1,autouncle.es (coches.com),19962,-13.2,"k versión 1,05→0,9 (ahora 21959)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 136 CV,2020,52000,22990,1,autouncle.es (mundiauto),20360,-11.4,"k versión 1,05→0,9 (ahora 22716)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 136 CV,2020,50091,22899,1,autouncle.es (autohero),20463,-10.6,"k versión 1,05→0,9 (ahora 22831)"
+2026-12-22,Mercedes-Benz,Clase A,Clase A W177,A 180 136 CV,2020,55061,22082,1,autouncle.es (ocasionplus),20194,-8.5,"k versión 1,05→0,9 (ahora 22532)"
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2022,72000,15990,1,autouncle.es (mundiauto),16258,1.7,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2022,70209,15199,1,autouncle.es (autohero),16468,8.3,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2022,74479,12046,1,autouncle.es (ocasionplus),15968,32.6,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2022,82915,12046,1,autouncle.es (ocasionplus),14981,24.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2022,58881,12410,1,autouncle.es (ocasionplus),17050,37.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2022,91171,11955,1,autouncle.es (ocasionplus),14016,17.2,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2023,52000,16490,1,autouncle.es (mundiauto),17927,8.7,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2024,19000,17990,1,autouncle.es (mundiauto),20357,13.2,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2024,23800,20600,1,autouncle.es (modrive),20078,-2.5,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2022,84300,17021,416,"autouncle.es (precio prom. 2022, mezcla)",14819,-12.9,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 125 CV,2024,54700,18482,494,"autouncle.es (precio prom. 2024, mezcla)",18280,-1.1,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 155 CV,2024,47002,20900,1,"autouncle.es (modrive, auto)",19509,-6.7,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 155 CV,2024,85879,16600,1,autouncle.es (modrive),15870,-4.4,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 155 CV,2024,42883,18900,1,"autouncle.es (modrive, auto)",19758,4.5,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 155 CV,2024,45200,18900,1,"autouncle.es (modrive, auto)",19618,3.8,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 155 CV,2024,33093,19900,1,"autouncle.es (modrive, auto)",20351,2.3,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 155 CV,2024,49644,18900,1,"autouncle.es (modrive, auto)",19349,2.4,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost mHEV 155 CV,2023,88408,14490,1,"autouncle.es (dreamcar, SportBreak)",15245,5.2,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.5 EcoBlue 120 CV,2022,67923,14190,1,autouncle.es (dreamcar),17162,20.9,sin cambios (solo un concesionario; la media 2022 sale por debajo)
+2026-12-22,Ford,Focus,Focus Mk4,1.5 EcoBlue 120 CV,2022,66934,14990,1,"autouncle.es (dreamcar, auto)",17210,14.8,sin cambios (solo un concesionario; la media 2022 sale por debajo)
+2026-12-22,Ford,Focus,Focus Mk4,1.5 EcoBlue 120 CV,2022,64585,13790,1,autouncle.es (dreamcar),17324,25.6,sin cambios (solo un concesionario; la media 2022 sale por debajo)
+2026-12-22,Ford,Focus,Focus Mk4,1.5 EcoBlue 120 CV,2022,87810,14290,1,autouncle.es (dreamcar),15040,5.2,sin cambios (solo un concesionario; la media 2022 sale por debajo)
+2026-12-22,Ford,Focus,Focus Mk4,1.5 EcoBlue 95 CV,2022,95679,12490,1,autouncle.es (dreamcar),13263,6.2,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,1.0 EcoBoost 125 CV,2021,69715,14590,1,autouncle.es (dreamcar),14687,0.7,sin cambios
+2026-12-22,Ford,Focus,Focus Mk4,2.0 EcoBlue 150 CV,2020,69400,16900,1,autouncle.es (modrive),18744,10.9,sin cambios (menos de 3 anuncios)
+2026-12-22,Ford,Focus,Focus Mk4,ST 2.3 EcoBoost 280 CV,2022,31387,28319,1,autouncle.es (ocasionplus),29148,2.9,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 58 kWh 170 CV,2022,51100,24900,1,autouncle.es (modrive),26330,5.7,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 58 kWh 170 CV,2022,59000,24490,1,autouncle.es (coches.net),25732,5.1,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 58 kWh 170 CV,2022,80000,22890,1,autouncle.es (coches.com),23133,1.1,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2022,74550,27500,1,autouncle.es (coches.com),27876,1.4,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2022,75421,28300,1,autouncle.es (coches.com),27698,-2.1,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2022,49513,26995,1,autouncle.es (autoscout24),30600,13.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2022,39000,29700,2,autouncle.es (mismo coche: coches.net 30.400 / autoscout24 29.000),31521,6.1,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2022,56648,29490,1,autouncle.es (autoscout24),29975,1.6,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2022,69100,27900,1,autouncle.es (autoscout24),28885,3.5,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2023,63326,28250,1,autouncle.es (coches.com),30101,6.6,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2023,35275,30490,1,autouncle.es (coches.com),32735,7.4,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2023,66500,30720,2,autouncle.es (mismo coche: coches.com 32.000 / motor 29.440),29803,-3.0,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2023,36000,30550,1,autouncle.es (motor),32667,6.9,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2023,88000,26990,1,autouncle.es (autoscout24),25532,-5.4,sin cambios
+2026-12-22,Kia,EV6,EV6,RWD 229 CV,2023,38720,36170,1,autouncle.es (motor),32411,-10.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Kia,EV6,EV6,GT-Line AWD 325 CV,2022,68500,28750,1,autouncle.es (coches.com),32238,12.1,sin cambios (menos de 3 anuncios)
+2026-12-22,Kia,EV6,EV6,GT-Line AWD 325 CV,2022,28128,34900,1,autouncle.es (autoscout24),36177,3.7,sin cambios
+2026-12-22,Kia,EV6,EV6,GT-Line AWD 325 CV,2022,38000,33900,1,autouncle.es (coches.net),35214,3.9,sin cambios
+2026-12-22,Kia,EV6,EV6,AWD 325 CV,2023,52668,30399,1,autouncle.es (autohero),33932,11.6,sin cambios (menos de 3 anuncios)
+2026-12-22,Kia,EV6,EV6,GT 585 CV,2023,23188,41890,2,autouncle.es (mismo coche: coches.com 44.890 / flexicar 38.890),46189,10.3,sin cambios (menos de 3 anuncios)
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2019,94929,12799,1,autouncle.es (autohero),10408,-18.7,"k versión 0,87→0,75 (ahora 11490)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2019,39266,13799,1,"autouncle.es (autohero, DSG)",12634,-8.4,"k versión 0,87→0,75 (ahora 13948)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2019,61324,12728,1,autouncle.es (ocasionplus),12611,-0.9,"k versión 0,87→0,75 (ahora 13922)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 115 CV,2019,87817,13499,1,autouncle.es (autohero),12244,-9.3,"k versión 0,87→0,78 (ahora 13187)"
+2026-12-22,Volkswagen,Polo,Polo VI,GTI 2.0 TSI 200 CV,2019,82432,17500,1,autouncle.es (ocasionplus),16311,-6.8,sin cambios
+2026-12-22,Volkswagen,Polo,Polo VI,GTI 2.0 TSI 200 CV,2019,86650,17591,1,autouncle.es (ocasionplus),15845,-9.9,sin cambios (menos de 3 anuncios)
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2024,36000,16490,1,autouncle.es (mundiauto),14619,-11.3,"k versión 0,87→0,75 (ahora 15251)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2024,75151,16999,1,autouncle.es (autohero),12598,-25.9,"k versión 0,87→0,75 (ahora 13143)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2024,71605,16999,1,autouncle.es (autohero),12962,-23.7,"k versión 0,87→0,75 (ahora 13522)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2024,50835,14537,2,"autouncle.es (ocasionplus, 2 manuales a 50.835-52.651 km)",13967,-3.9,"k versión 0,87→0,75 (ahora 14571)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2024,47300,14991,1,autouncle.es (ocasionplus),14123,-5.8,"k versión 0,87→0,75 (ahora 14733)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2024,48000,16950,14,"autouncle.es (ocasionplus, 14 DSG a 40.747-51.933 km, 16.900-17.182)",14092,-16.9,"k versión 0,87→0,75 (ahora 14701)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 95 CV,2024,88839,14000,3,"autouncle.es (ocasionplus, 3 manuales a 81.467-89.660 km, 13.955-14.046)",11196,-20.0,"k versión 0,87→0,75 (ahora 11680)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 115 CV,2024,15808,21099,1,"autouncle.es (autohero, R-Line DSG)",17329,-17.9,"k versión 0,87→0,78 (ahora 17889)"
+2026-12-22,Volkswagen,Polo,Polo VI,1.0 TSI 115 CV,2024,23272,18591,1,"autouncle.es (ocasionplus, R-Line DSG)",16963,-8.8,"k versión 0,87→0,78 (ahora 17510)"
+2026-12-22,Citroën,C3,C3 III,1.2 PureTech 83 CV,2021,74744,8199,1,autouncle.es (autohero),9683,18.1,"k versión 1,05→1,2 (ahora 8803)"
+2026-12-22,Citroën,C3,C3 III,1.2 PureTech 83 CV,2021,74828,7500,1,autouncle.es (ocasionplus),9678,29.0,"k versión 1,05→1,2 (ahora 8798)"
+2026-12-22,Citroën,C3,C3 III,1.2 PureTech 83 CV,2021,70263,8355,1,autouncle.es (ocasionplus),9988,19.5,"k versión 1,05→1,2 (ahora 9079)"
+2026-12-22,Citroën,C3,C3 III,1.2 PureTech 83 CV,2021,95612,8199,1,autouncle.es (autohero),8267,0.8,"k versión 1,05→1,2 (ahora 7515)"
+2026-12-22,Citroën,C3,C3 III,1.2 PureTech 83 CV,2022,30000,10490,1,autouncle.es (mundiauto),11561,10.2,"k versión 1,05→1,2 (ahora 10659)"
+2026-12-22,Citroën,C3,C3 III,1.2 PureTech 110 CV,2021,34343,11228,1,"autouncle.es (ocasionplus, EAT6)",12147,8.2,sin cambios (menos de 3 anuncios)
+2026-12-22,Citroën,C3,C3 III,1.2 PureTech 110 CV,2024,75000,12200,1,autouncle.es (modrive),11489,-5.8,sin cambios
+2026-12-22,Citroën,C3,C3 III,1.5 BlueHDi 100 CV,2021,96226,9537,1,autouncle.es (ocasionplus),10193,6.9,sin cambios
+2026-12-22,Citroën,C3,C3 III,1.5 BlueHDi 100 CV,2022,63109,12400,1,autouncle.es (modrive),12685,2.3,sin cambios
+2026-12-22,Citroën,C3,C3 III,1.5 BlueHDi 100 CV,2023,37894,12390,1,autouncle.es (dreamcar),13863,11.9,sin cambios (menos de 3 anuncios)
+2026-12-22,Citroën,C3,C3 III,1.5 BlueHDi 100 CV,2023,93216,11290,1,autouncle.es (dreamcar),10567,-6.4,sin cambios
+2026-12-22,Volvo,XC40,XC40,B3 2.0 (microhíbrido) 163 CV,2022,70213,26490,1,autouncle.es (coches.com; 23.490 en flexicar),27445,3.6,sin cambios (1 anuncio por versión; pendiente)
+2026-12-22,Volvo,XC40,XC40,T4 Recharge (enchufable) 211 CV,2021,84628,20514,2,autouncle.es (mismo coche: ocasionplus 19.537 / coches.com 21.490),24875,21.3,sin cambios (1 anuncio por versión; pendiente)
+2026-12-22,Volvo,XC40,XC40,B4 2.0 (microhíbrido) 197 CV,2021,82000,23990,1,"autouncle.es (coches.com, AWD)",26960,12.4,sin cambios (1 anuncio por versión; pendiente)
+2026-12-22,Volvo,XC40,XC40,T3 1.5 163 CV,2021,66260,21490,1,autouncle.es (coches.com),23600,9.8,sin cambios (1 anuncio por versión; pendiente)
+2026-12-22,Volvo,XC40,XC40,D3 2.0 150 CV,2020,70900,23490,1,autouncle.es (coches.com),24769,5.4,sin cambios (1 anuncio por versión; pendiente)
+2026-12-22,Volvo,XC40,XC40,T5 Recharge (enchufable) 262 CV,2022,97142,22490,1,autouncle.es (coches.com),24969,11.0,sin cambios (1 anuncio por versión; pendiente)
+2026-12-22,Cupra,Formentor,Formentor,e-Hybrid (enchufable) 204 CV,2023,32000,25990,1,autouncle.es (mundiauto),30900,18.9,"k modelo 1→1,15 (efectivo 0,87→1,0) (ahora 29148)"
+2026-12-22,Cupra,Formentor,Formentor,e-Hybrid (enchufable) 204 CV,2023,38328,21773,1,autouncle.es (ocasionplus),30344,39.4,"k modelo 1→1,15 (efectivo 0,87→1,0) (ahora 28624)"
+2026-12-22,Cupra,Formentor,Formentor,2.0 TDI 150 CV,2023,61317,22790,1,autouncle.es (dreamcar),28110,23.3,"k modelo 1→1,15 (efectivo 0,87→1,0) (ahora 26517)"
+2026-12-22,Cupra,Formentor,Formentor,2.0 TDI 150 CV,2023,93151,20525,1,autouncle.es (ocasionplus),22919,11.7,"k modelo 1→1,15 (efectivo 0,87→1,0) (ahora 21620)"
+2026-12-22,Cupra,Formentor,Formentor,1.5 TSI 150 CV,2023,36977,24499,1,autouncle.es (autohero),27078,10.5,"k modelo 1→1,15 (efectivo 0,87→1,0) (ahora 25543)"
+2026-12-22,Cupra,Formentor,Formentor,VZ 2.0 TSI 245 CV,2023,24228,30810,1,autouncle.es (ocasionplus),38600,25.3,"k modelo 1→1,15 (efectivo 0,87→1,0) (ahora 36412)"
+2026-12-22,Cupra,Formentor,Formentor,VZ 2.0 TSI 310 CV,2021,89637,26264,1,autouncle.es (ocasionplus),32039,22.0,"k versión 0,95→1,1 (ahora 29124)"
+2026-12-22,Cupra,Formentor,Formentor,VZ 2.0 TSI 310 CV,2022,83129,25446,1,autouncle.es (ocasionplus),34208,34.4,"k versión 0,95→1,1 (ahora 31540)"
+2026-12-22,Cupra,Formentor,Formentor,VZ e-Hybrid (enchufable) 245 CV,2021,91932,23699,1,autouncle.es (autohero),25784,8.8,"k modelo 1→1,15 (efectivo 0,87→1,0) (ahora 23731)"
+2026-12-22,Cupra,Formentor,Formentor,VZ e-Hybrid (enchufable) 245 CV,2021,48970,24046,1,autouncle.es (ocasionplus),32142,33.7,"k modelo 1→1,15 (efectivo 0,87→1,0) (ahora 29583)"
+2026-12-22,Cupra,Formentor,Formentor,VZ 2.0 TSI (2024) 333 CV,2025,25110,42991,1,autouncle.es (ocasionplus),48457,12.7,"k versión 0,95→1,1 (ahora 46614)"
+2026-12-22,Hyundai,i20,i20 III,1.2 84 CV,2022,37893,14900,1,autouncle.es (modrive),13448,-9.7,sin cambios (menos de 3 anuncios)
+2026-12-22,Hyundai,i20,i20 III,1.2 84 CV,2024,25133,12699,1,autouncle.es (autohero),14308,12.7,sin cambios (menos de 3 anuncios)
+2026-12-22,Hyundai,i20,i20 III,1.2 84 CV,2025,21000,15990,3,"autouncle.es (mundiauto/modrive, 3 a 18.314-24.000 km, 15.990-16.900)",14647,-8.4,sin cambios (menos de 3 anuncios)
+2026-12-22,Hyundai,i20,i20 III,1.2 84 CV,2025,57000,15990,1,autouncle.es (mundiauto),13063,-18.3,sin cambios (menos de 3 anuncios)
+2026-12-22,Hyundai,i20,i20 III,1.0 T-GDi 100 CV,2022,20921,15900,1,autouncle.es (modrive),15840,-0.4,sin cambios
+2026-12-22,Hyundai,i20,i20 III,1.0 T-GDi 100 CV,2022,41059,14199,1,autouncle.es (autohero),14996,5.6,sin cambios
+2026-12-22,Hyundai,i20,i20 III,1.0 T-GDi 100 CV,2025,13400,17900,2,"autouncle.es (modrive, 2 a 11.241-15.627 km)",16853,-5.8,sin cambios
+2026-12-22,Hyundai,i20,i20 III,1.0 T-GDi 48V 100 CV,2024,16248,14799,1,autouncle.es (autohero),17430,17.8,sin cambios (menos de 3 anuncios)
+2026-12-22,Hyundai,i20,i20 III,1.0 T-GDi 48V 100 CV,2025,46000,17490,3,"autouncle.es (mundiauto, 3 DCT a 34.000-48.000 km, 17.490-17.990)",16087,-8.0,sin cambios
+2026-12-22,Hyundai,i20,i20 III,1.0 T-GDi 100 CV,2022,63000,16979,245,"autouncle.es (precio prom. 2022, mezcla con i20 N)",14077,-17.1,sin cambios (menos de 3 anuncios)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 d 150 CV,2021,23537,30299,1,autouncle.es (autohero),33316,10.0,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 d 150 CV,2021,58461,26799,1,autouncle.es (autohero),33233,24.0,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 d 150 CV,2022,27259,32890,1,autouncle.es (dreamcar),35383,7.6,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 d 150 CV,2022,64208,31590,1,autouncle.es (dreamcar),32918,4.2,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 d 150 CV,2022,37394,30699,1,autouncle.es (autohero),35383,15.3,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 d 150 CV,2023,84495,30290,1,autouncle.es (dreamcar),29116,-3.9,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 d 150 CV,2023,44937,30999,1,autouncle.es (autohero),34888,12.5,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 d 150 CV,2023,23000,33900,1,coches.net,37039,9.3,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 d 150 CV,2024,21000,32682,5,"autouncle.es (ocasionplus, 5 a 16.184-25.714 km, 32.591-32.864)",37462,14.6,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 200 163 CV,2022,78815,26499,1,autouncle.es (autohero),27948,5.5,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 220 d 190 CV,2020,91500,29500,1,coches.net (contado),30534,3.5,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 4MATIC 224 CV,2020,45495,29082,1,autouncle.es (ocasionplus),36960,27.1,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2020,49256,27299,1,autouncle.es (autohero),32949,20.7,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2020,74014,25999,1,autouncle.es (autohero),30336,16.7,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2022,34251,32190,1,autouncle.es (dreamcar),35696,10.9,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2022,62042,32090,1,autouncle.es (dreamcar),32976,2.8,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2022,77902,28990,1,autouncle.es (dreamcar),30393,4.8,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2023,70393,35890,1,autouncle.es (dreamcar),32540,-9.3,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2023,60098,31500,1,autouncle.es (ocasionplus),33665,6.9,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2024,35696,34599,1,autouncle.es (autohero),36791,6.3,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2024,26500,28990,1,coches.net,37806,30.4,sin cambios (contradice las comprobaciones del 25/11)
+2026-12-22,Audi,A3,A3 8V,resto de versiones,,,,,autouncle.es: tabla 2019-2020 con km mediano >110.000; solo 1 anuncio ≤100.000 km,,,sin datos
