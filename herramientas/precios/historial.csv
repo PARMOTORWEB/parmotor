@@ -3123,3 +3123,388 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2024,35696,34599,1,autouncle.es (autohero),36791,6.3,sin cambios (contradice las comprobaciones del 25/11)
 2026-12-22,Mercedes-Benz,GLA,GLA H247,GLA 250 e (enchufable) 218 CV,2024,26500,28990,1,coches.net,37806,30.4,sin cambios (contradice las comprobaciones del 25/11)
 2026-12-22,Audi,A3,A3 8V,resto de versiones,,,,,autouncle.es: tabla 2019-2020 con km mediano >110.000; solo 1 anuncio ≤100.000 km,,,sin datos
+2026-12-23,Mercedes-Benz,Clase C,Clase C W205,C 220 d 194 CV,2019,39008,26299,1,autouncle.es,27345,4,sin cambios
+2026-12-23,Mercedes-Benz,Clase C,Clase C W205,C 220 d 194 CV,2019,41437,27990,1,autouncle.es,27345,-2.3,sin cambios
+2026-12-23,Mercedes-Benz,Clase C,Clase C W205,C 220 d 194 CV,2019,69000,25999,1,autouncle.es,27345,5.2,sin cambios
+2026-12-23,Mercedes-Benz,Clase C,Clase C W205,C 220 d 194 CV,2019,88399,26690,1,autouncle.es,26244,-1.7,sin cambios
+2026-12-23,Mercedes-Benz,Clase C,Clase C W205,C 200 184 CV,2020,54000,28900,1,autouncle.es (autoscout24; Coupé),28352,-1.9,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 140 CV,2020,82145,19699,1,autouncle.es,18452,-6.3,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 140 CV,2021,43793,23399,1,autouncle.es,22254,-4.9,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 140 CV,2021,90033,21999,1,autouncle.es,17868,-18.8,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2022,26000,20990,1,autouncle.es,23762,13.2,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2022,58000,20990,1,autouncle.es,21723,3.5,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2022,56448,20690,1,autouncle.es,21822,5.5,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2022,47000,18690,1,autouncle.es,22424,20,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2022,51436,20995,1,autouncle.es,22141,5.5,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2022,85000,17990,1,autouncle.es,18729,4.1,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2022,86998,16790,1,autouncle.es,18432,9.8,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2022,81417,17800,1,autouncle.es,19261,8.2,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2024,40121,21591,1,autouncle.es,24309,12.6,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2024,42089,21773,1,autouncle.es,24164,11,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118i 136 CV,2024,57611,21228,1,autouncle.es,23016,8.4,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118d 150 CV,2022,64703,23628,1,autouncle.es,23813,0.8,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118d 150 CV,2022,67449,18628,1,autouncle.es,23630,26.9,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118d 150 CV,2022,98299,20719,1,autouncle.es,19044,-8.1,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118d 150 CV,2022,54556,19290,1,autouncle.es,24492,27,sin cambios
+2026-12-23,BMW,Serie 1,Serie 1 F40,118d 150 CV,2022,50000,23990,1,autouncle.es,24796,3.4,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost 317 CV,2015,89063,27490,1,autouncle.es (Convertible),28663,4.3,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost 317 CV,2016,95000,28990,1,autouncle.es,28236,-2.6,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost 317 CV,2017,99355,27999,1,autouncle.es,27503,-1.8,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost (2018) 290 CV,2019,94000,31975,1,autouncle.es (Convertible),29944,-6.4,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost (2018) 290 CV,2020,80000,27500,1,autouncle.es,33097,20.4,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost (2018) 290 CV,2020,89876,25990,1,autouncle.es,30824,18.6,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost (2018) 290 CV,2020,59000,35990,1,autouncle.es,36482,1.4,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost (2018) 290 CV,2020,71000,37900,1,autouncle.es (Convertible),35168,-7.2,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost (2018) 290 CV,2020,20000,41900,1,autouncle.es,37801,-9.8,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost (2018) 290 CV,2021,96000,32500,1,autouncle.es,29252,-10,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost (2018) 290 CV,2022,61000,36700,1,autouncle.es (Convertible),36541,-0.4,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,2.3 EcoBoost (2018) 290 CV,2022,40700,38900,1,autouncle.es,38736,-0.4,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT 421 CV,2016,52700,34000,1,autouncle.es (Convertible),34302,0.9,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT 421 CV,2017,20185,44650,1,autouncle.es (Convertible),35918,-19.6,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2019,35000,39900,1,autouncle.es,42664,6.9,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2019,21093,44991,1,autouncle.es,42664,-5.2,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2020,60166,39900,1,autouncle.es,42980,7.7,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2021,24000,46500,1,autouncle.es,46779,0.6,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2021,80000,41700,1,autouncle.es,39127,-6.2,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2021,66000,43900,1,autouncle.es (Convertible),42462,-3.3,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2021,34300,43900,1,autouncle.es (Convertible),46331,5.5,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2022,71000,42000,1,autouncle.es,41737,-0.6,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2022,58000,43200,1,autouncle.es,43568,0.9,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2022,72500,41900,1,autouncle.es (Convertible),41290,-1.5,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2022,21000,45900,1,autouncle.es (Convertible),48296,5.2,sin cambios
+2026-12-23,Ford,Mustang,Mustang VI,5.0 V8 GT (2018) 450 CV,2023,44000,42900,1,autouncle.es,45487,6,sin cambios
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2017,87200,49800,1,autouncle.es,51085,2.6,"k 0,65→0,55 (tras ajuste 56531 €, 13.5 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2017,62500,56200,1,autouncle.es,53824,-4.2,"k 0,65→0,55 (tras ajuste 59562 €, 6 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2018,98000,52990,1,autouncle.es,47135,-11,"k 0,65→0,55 (tras ajuste 51670 €, -2.5 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2018,71915,56000,1,autouncle.es,55831,-0.3,"k 0,65→0,55 (tras ajuste 61203 €, 9.3 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2018,77233,52999,1,autouncle.es,54192,2.3,"k 0,65→0,55 (tras ajuste 59407 €, 12.1 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2018,29900,61900,1,autouncle.es,55831,-9.8,"k 0,65→0,55 (tras ajuste 61203 €, -1.1 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2019,44000,66676,1,autouncle.es,57913,-13.1,"k 0,65→0,55 (tras ajuste 62889 €, -5.7 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2019,39000,64900,1,motor.es,57913,-10.8,"k 0,65→0,55 (tras ajuste 62889 €, -3.1 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2019,20010,63990,1,autouncle.es,57913,-9.5,"k 0,65→0,55 (tras ajuste 62889 €, -1.7 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2023,19900,82000,1,autouncle.es,63675,-22.3,"k 0,65→0,55 (tras ajuste 66586 €, -18.8 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,2.0 300 CV,2025,20170,79900,1,autouncle.es,62815,-21.4,"k 0,65→0,55 (tras ajuste 64460 €, -19.3 %)"
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,S 2.5 350 CV,2016,90000,61490,1,autouncle.es,60473,-1.7,sin cambios
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,S 2.5 350 CV,2018,45000,64900,1,autouncle.es,66997,3.2,sin cambios
+2026-12-23,Porsche,718 Boxster y Cayman,718 982,S 2.5 350 CV,2018,24470,73900,1,autouncle.es,66997,-9.3,sin cambios
+2026-12-23,Porsche,Macan,Macan I,2.0 252 CV,2017,92941,39790,1,coches.com,51936,30.5,sin cambios
+2026-12-23,Porsche,Macan,Macan I,2.0 265 CV,2021,61714,49890,1,coches.com,61956,24.2,sin cambios
+2026-12-23,Porsche,Macan,Macan I,2.0 265 CV,2021,97825,48890,1,coches.com,49079,0.4,sin cambios
+2026-12-23,Porsche,Macan,Macan I,2.0 265 CV,2021,75820,55450,1,coches.com,58110,4.8,sin cambios
+2026-12-23,Porsche,Macan,Macan I,S Diesel 3.0 258 CV,2016,71839,38990,1,coches.com,62281,59.7,sin cambios
+2026-12-23,Porsche,Macan,Macan I,S Diesel 3.0 258 CV,2017,61004,44000,1,coches.com,63997,45.4,sin cambios
+2026-12-23,Porsche,Macan,Macan I,S 2.9 380 CV,2020,81619,51900,1,coches.com,67131,29.3,sin cambios
+2026-12-23,Porsche,Macan,Macan I,S 2.9 380 CV,2022,45850,72900,1,coches.com,75422,3.5,sin cambios
+2026-12-23,Porsche,Macan,Macan I,S 2.9 380 CV,2022,98803,55900,1,coches.com,55909,0,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2021,62047,37890,1,autouncle.es (coches.com),39484,4.2,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2021,86970,35990,1,autouncle.es (coches.com),34528,-4.1,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2021,79000,37900,1,autouncle.es (coches.com),36466,-3.8,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2021,67400,34896,1,autouncle.es (motor.es),38926,11.5,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2021,78058,39900,1,autouncle.es (coches.net),36695,-8,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2021,71978,33900,1,autouncle.es (coches.net),38174,12.6,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2021,89000,29990,1,autouncle.es (coches.net),34034,13.5,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2022,67569,35990,1,autouncle.es (coches.com),39293,9.2,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2022,64655,39900,1,autouncle.es (coches.com),39617,-0.7,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2022,32000,39800,1,autouncle.es (coches.com),42637,7.1,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2022,82000,37900,1,autouncle.es (coches.com),35908,-5.3,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 220 d 194 CV,2022,78263,41990,1,autouncle.es (coches.com; Coupé),36878,-12.2,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 300 e (enchufable) 320 CV,2020,82023,33400,1,autouncle.es (coches.com),35760,7.1,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 300 e (enchufable) 320 CV,2020,95862,29850,1,autouncle.es (coches.com),32271,8.1,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 300 e (enchufable) 320 CV,2021,38200,45900,1,autouncle.es (autoscout24; Coupé),43331,-5.6,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 300 e (enchufable) 320 CV,2022,69775,35890,1,autouncle.es (coches.com),40505,12.9,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 300 e (enchufable) 320 CV,2022,72006,34900,1,autouncle.es (motor.es),39902,14.3,sin cambios
+2026-12-23,Mercedes-Benz,GLC,GLC X253,GLC 300 e (enchufable) 320 CV,2022,43594,43985,1,autouncle.es (coches.com; Coupé),43727,-0.6,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2017,57180,8799,1,autouncle.es,8452,-3.9,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2017,62574,9630,1,autouncle.es,8452,-12.2,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2017,64904,7990,1,autouncle.es,8452,5.8,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2017,67665,8990,1,autouncle.es,8452,-6,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2017,76000,7900,1,autouncle.es,8452,7,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2017,83987,6990,1,autouncle.es,8188,17.1,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2017,89251,8699,1,autouncle.es,7917,-9,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2015,80000,7900,1,autouncle.es,7565,-4.2,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2020,82890,9500,1,autouncle.es (coches.com),8565,-9.8,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.2 69 CV,2020,50000,8999,1,autouncle.es (coches.net),9869,9.7,sin cambios
+2026-12-23,Fiat,500,500 (2007),1.0 Hybrid 70 CV,2021,70053,10299,1,autohero,11564,12.3,"k 0,95→1,1 (tras ajuste 10513 €, 2.1 %)"
+2026-12-23,Fiat,500,500 (2007),1.0 Hybrid 70 CV,2021,92346,8350,1,coches.com,9815,17.5,"k 0,95→1,1 (tras ajuste 8922 €, 6.9 %)"
+2026-12-23,Fiat,500,500 (2007),1.0 Hybrid 70 CV,2021,47092,9750,1,coches.com,12339,26.6,"k 0,95→1,1 (tras ajuste 11217 €, 15 %)"
+2026-12-23,Fiat,500,500 (2007),1.0 Hybrid 70 CV,2022,69849,10290,1,autouncle.es,11811,14.8,"k 0,95→1,1 (tras ajuste 10890 €, 5.8 %)"
+2026-12-23,Fiat,500,500 (2007),1.0 Hybrid 70 CV,2022,62655,11300,1,autouncle.es,12070,6.8,"k 0,95→1,1 (tras ajuste 11128 €, -1.5 %)"
+2026-12-23,Fiat,500,500 (2007),1.0 Hybrid 70 CV,2023,30040,12700,1,autouncle.es,13553,6.7,"k 0,95→1,1 (tras ajuste 12674 €, -0.2 %)"
+2026-12-23,Fiat,500,500 (2007),1.0 Hybrid 70 CV,2023,63601,11900,1,autouncle.es,12268,3.1,"k 0,95→1,1 (tras ajuste 11472 €, -3.6 %)"
+2026-12-23,Ford,Fiesta,Fiesta Mk7,1.0 EcoBoost 100 CV,2017,70455,9099,1,motor.es,10285,13,sin cambios
+2026-12-23,Ford,Fiesta,Fiesta Mk7,1.0 EcoBoost 100 CV,2018,96190,12850,1,motor.es (automático),9342,-27.3,sin cambios
+2026-12-23,Ford,Fiesta,Fiesta Mk7,1.0 EcoBoost mHEV 125 CV,2023,33755,17900,1,motor.es,16432,-8.2,sin cambios
+2026-12-23,Ford,Fiesta,Fiesta Mk7,1.0 EcoBoost mHEV 125 CV,2023,79220,17900,1,motor.es,13722,-23.3,sin cambios
+2026-12-23,Ford,Fiesta,Fiesta Mk7,1.0 EcoBoost mHEV 125 CV,2023,68500,14990,1,motor.es,14802,-1.3,sin cambios
+2026-12-23,Ford,Fiesta,Fiesta Mk7,1.0 EcoBoost mHEV 125 CV,2023,45847,14199,1,motor.es,15865,11.7,sin cambios
+2026-12-23,Ford,Fiesta,Fiesta Mk7,1.0 EcoBoost mHEV 125 CV,2022,45964,14790,1,motor.es,15595,5.4,sin cambios
+2026-12-23,Ford,Fiesta,Fiesta Mk7,1.0 EcoBoost mHEV 125 CV,2022,51500,15490,1,autouncle.es,15351,-0.9,sin cambios
+2026-12-23,MG,ZS,ZS,1.0 T-GDI 111 CV,2022,60184,15450,1,motor.es,11732,-24.1,"k 1,15→1 (tras ajuste 12724 €, -17.6 %)"
+2026-12-23,MG,ZS,ZS,1.0 T-GDI 111 CV,2023,52634,15980,1,motor.es,12476,-21.9,"k 1,15→1 (tras ajuste 13342 €, -16.5 %)"
+2026-12-23,MG,ZS,ZS,1.0 T-GDI 111 CV,2023,58050,16150,1,motor.es,12272,-24,"k 1,15→1 (tras ajuste 13123 €, -18.7 %)"
+2026-12-23,MG,ZS,ZS,1.0 T-GDI 111 CV,2024,9862,17500,1,motor.es,14703,-16,"k 1,15→1 (tras ajuste 15502 €, -11.4 %)"
+2026-12-23,MG,ZS,ZS,ZS EV 143 CV,2021,68000,14990,1,autouncle.es (coches.com),16054,7.1,sin cambios
+2026-12-23,MG,ZS,ZS,ZS EV 143 CV,2021,49000,14850,1,autouncle.es (motoreto),16936,14,sin cambios
+2026-12-23,MG,ZS,ZS,ZS EV 143 CV,2021,78670,15090,1,autouncle.es (autoscout24),15023,-0.4,sin cambios
+2026-12-23,MG,ZS,ZS,ZS EV 143 CV,2022,79339,15999,1,autouncle.es (autohero),15500,-3.1,sin cambios
+2026-12-23,MG,ZS,ZS,ZS EV Long Range 156 CV,2022,73000,21300,1,autouncle.es (coches.net),17871,-16.1,sin cambios
+2026-12-23,MG,ZS,ZS,ZS EV 143 CV,2023,57800,17500,1,autouncle.es (coches.net),17896,2.3,sin cambios
+2026-12-23,MG,ZS,ZS,ZS EV 143 CV,2023,46632,16900,1,autouncle.es (autoscout24),18509,9.5,sin cambios
+2026-12-23,MG,ZS,ZS,1.5 Hybrid+ 197 CV,2025,57165,18250,1,ocasionplus (contado),19028,4.3,sin cambios
+2026-12-23,MG,ZS,ZS,1.5 Hybrid+ 197 CV,2026,21125,19990,1,motor.es,24468,22.4,sin cambios
+2026-12-23,MG,ZS,ZS,1.5 Hybrid+ 197 CV,2026,15777,22450,1,ocasionplus (contado),24879,10.8,sin cambios
+2026-12-23,MG,ZS,ZS,1.5 Hybrid+ 197 CV,2026,20062,22450,1,ocasionplus (contado),24550,9.4,sin cambios
+2026-12-23,MG,ZS,ZS,1.5 Hybrid+ 197 CV,2026,13379,20750,1,ocasionplus (contado),25064,20.8,sin cambios
+2026-12-23,MG,ZS,ZS,1.5 Hybrid+ 197 CV,2026,13547,24970,1,motor.es,25051,0.3,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2021,70759,12990,1,autouncle.es (coches.com; GT EAT8),12331,-5.1,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2022,54305,11690,1,autouncle.es (coches.com),13315,13.9,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2022,90809,12990,1,autouncle.es (coches.com),10833,-16.6,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2022,42890,13200,1,autouncle.es (coches.com),13756,4.2,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2023,32510,13950,1,autouncle.es (coches.com),14556,4.3,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2023,40276,12699,1,autouncle.es (autohero),14235,12.1,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2020,39000,12490,1,autouncle.es,12884,3.2,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2020,34550,10719,1,autouncle.es,12884,20.2,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2020,50430,11999,1,autouncle.es,12723,6,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2020,42335,11380,1,autouncle.es,12884,13.2,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 100 CV,2020,47728,10799,1,autouncle.es,12814,18.7,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 130 CV,2020,95769,12099,1,autohero,11718,-3.1,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 130 CV,2020,78589,12637,1,autouncle.es,13290,5.2,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 130 CV,2020,55000,10990,1,autouncle.es,14664,33.4,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 130 CV,2020,64593,11990,1,autouncle.es,14288,19.2,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,1.2 PureTech 130 CV,2020,36700,14290,1,autouncle.es,15032,5.2,sin cambios
+2026-12-23,Peugeot,207 y 208,208 II,e-208 (2023) 136 CV,2020,31278,15990,1,motor.es,19470,21.8,"k 1→1,15 (tras ajuste 17450 €, 9.1 %)"
+2026-12-23,Peugeot,207 y 208,208 II,e-208 (2023) 136 CV,2021,46537,16500,1,motor.es,20007,21.3,"k 1→1,15 (tras ajuste 18187 €, 10.2 %)"
+2026-12-23,Peugeot,207 y 208,208 II,e-208 (2023) 136 CV,2022,77581,16480,1,motor.es,18171,10.3,"k 1→1,15 (tras ajuste 16754 €, 1.7 %)"
+2026-12-23,Peugeot,207 y 208,208 II,e-208 (2023) 136 CV,2022,95857,16980,1,motor.es,15682,-7.6,"k 1→1,15 (tras ajuste 14459 €, -14.8 %)"
+2026-12-23,Peugeot,207 y 208,208 II,e-208 (2023) 136 CV,2022,50150,15490,1,autouncle.es (coches.com),20363,31.5,"k 1→1,15 (tras ajuste 18774 €, 21.2 %)"
+2026-12-23,Peugeot,207 y 208,208 II,e-208 (2023) 136 CV,2024,17923,19990,1,motor.es,23554,17.8,"k 1→1,15 (tras ajuste 22340 €, 11.8 %)"
+2026-12-23,Peugeot,207 y 208,208 II,e-208 156 CV,2024,32500,21500,1,autouncle.es (coches.com; GT 156),23282,8.3,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 115 CV,2020,62433,13499,1,autohero,15051,11.5,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 115 CV,2022,41639,15690,1,autouncle.es (dreamcar),16456,4.9,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 115 CV,2022,29622,15890,1,autouncle.es (dreamcar),17010,7,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 115 CV,2023,53871,14990,1,autouncle.es (dreamcar),16100,7.4,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 115 CV,2023,51301,14690,1,autouncle.es (dreamcar),16225,10.4,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 115 CV,2025,18000,17990,1,autouncle.es (mundiauto),18378,2.2,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 115 CV,2025,16000,17990,1,autouncle.es (mundiauto),18487,2.8,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 95 CV,2019,43187,13999,1,autohero,13749,-1.8,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 95 CV,2020,40968,13999,1,autohero,14561,4,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 95 CV,2025,40000,15990,1,autouncle.es (mundiauto),15886,-0.6,sin cambios
+2026-12-23,Seat,Arona,Arona,1.0 TSI 95 CV,2025,24000,16490,1,autouncle.es (mundiauto),16696,1.2,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2021,47230,18300,1,motor.es,16805,-8.2,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2021,56681,15995,1,motor.es,16372,2.4,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2022,46847,17300,1,motor.es,17018,-1.6,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2022,38298,17600,1,motor.es,17431,-1,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2022,48377,17500,1,motor.es,16944,-3.2,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2022,47000,18300,1,motor.es,17011,-7,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2022,52650,17900,1,motor.es,16738,-6.5,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2023,71613,17719,1,autouncle.es (ocasionplus contado),15812,-10.8,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2023,46284,17228,1,autouncle.es (ocasionplus contado),17213,-0.1,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.0 TSI 110 CV,2023,70851,17682,1,autouncle.es (ocasionplus contado),15903,-10.1,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.5 TSI 150 CV,2022,31692,20800,1,motor.es,21647,4.1,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.5 TSI 150 CV,2022,14387,21000,1,motor.es,22594,7.6,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.5 TSI 150 CV,2022,59330,20400,1,motor.es,20018,-1.9,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.5 TSI 150 CV,2022,27453,21300,1,motor.es,21897,2.8,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.5 TSI 150 CV,2022,79912,18990,1,motor.es,18026,-5.1,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.5 TSI 150 CV,2023,62369,23819,1,autouncle.es (ocasionplus contado),19992,-16.1,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.5 TSI 150 CV,2023,30973,22082,1,autouncle.es (ocasionplus contado),21943,-0.6,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.5 TSI 150 CV,2025,24980,25900,1,motor.es,22749,-12.2,sin cambios
+2026-12-23,Skoda,Kamiq,Kamiq,1.5 TSI 150 CV,2025,16500,25900,1,motor.es,23336,-9.9,sin cambios
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2025,20415,39490,1,autouncle.es (dreamcar),35395,-10.4,"k 0,9→0,8 (tras ajuste 36322 €, -8 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2024,41325,35490,1,autouncle.es (coches.com),32737,-7.8,"k 0,9→0,8 (tras ajuste 33913 €, -4.4 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2024,60470,33990,1,autouncle.es (coches.com),30824,-9.3,"k 0,9→0,8 (tras ajuste 31931 €, -6.1 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2024,17815,36699,1,autouncle.es (coches.net),35086,-4.4,"k 0,9→0,8 (tras ajuste 36346 €, -1 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2024,66000,36000,1,autouncle.es (coches.net),30271,-15.9,"k 0,9→0,8 (tras ajuste 31359 €, -12.9 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2024,63709,33299,1,autouncle.es (autohero),30500,-8.4,"k 0,9→0,8 (tras ajuste 31596 €, -5.1 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2023,45200,33900,1,autouncle.es (autoscout24),31871,-6,"k 0,9→0,8 (tras ajuste 33329 €, -1.7 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2023,52700,32900,1,autouncle.es (autoscout24),31166,-5.3,"k 0,9→0,8 (tras ajuste 32591 €, -0.9 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2023,45569,33299,1,autouncle.es (autohero),31837,-4.4,"k 0,9→0,8 (tras ajuste 33293 €, 0 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2022,69000,28990,1,autouncle.es (autoscout24),29230,0.8,"k 0,9→0,8 (tras ajuste 30856 €, 6.4 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2022,42129,31990,1,autouncle.es (coches.net),31611,-1.2,"k 0,9→0,8 (tras ajuste 33369 €, 4.3 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2022,94000,27500,1,autouncle.es (coches.net),24181,-12.1,"k 0,9→0,8 (tras ajuste 25526 €, -7.2 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2022,98052,29490,1,autouncle.es (coches.net),23343,-20.8,"k 0,9→0,8 (tras ajuste 24642 €, -16.4 %)"
+2026-12-23,Tesla,Model Y,Model Y,RWD 299 CV,2022,99000,29490,1,autouncle.es (coches.com),23147,-21.5,"k 0,9→0,8 (tras ajuste 24435 €, -17.1 %)"
+2026-12-23,Tesla,Model Y,Model Y,Long Range AWD 514 CV,2023,74200,34990,1,autouncle.es (dreamcar),34215,-2.2,sin cambios
+2026-12-23,Tesla,Model Y,Model Y,Long Range AWD 514 CV,2023,82986,34900,1,autouncle.es (coches.com),31909,-8.6,sin cambios
+2026-12-23,Tesla,Model Y,Model Y,Long Range AWD 514 CV,2023,37328,37990,1,autouncle.es (clicars),38993,2.6,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid 218 CV,2023,61800,34890,1,autouncle.es (dreamcar),29964,-14.1,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid 218 CV,2023,53217,33899,1,autouncle.es (autohero),30763,-9.3,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid 218 CV,2022,55000,29990,1,autouncle.es (mundiauto),30266,0.9,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid 218 CV,2022,85875,30990,1,autouncle.es (dreamcar),25686,-17.1,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid 218 CV,2022,86463,31090,1,autouncle.es (dreamcar),25566,-17.8,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid 218 CV,2021,71000,28990,1,autouncle.es (mundiauto),28438,-1.9,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid 218 CV,2020,67766,27799,1,autouncle.es (autohero),28445,2.3,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid 218 CV,2019,82000,27000,1,autouncle.es (coches.net),25775,-4.5,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid 218 CV,2019,90000,26000,1,autouncle.es (coches.net),24384,-6.2,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid AWD 222 CV,2022,80829,30499,1,autouncle.es (autohero),28949,-5.1,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid AWD 222 CV,2021,43633,33599,1,autouncle.es (autohero),33396,-0.6,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid AWD 222 CV,2021,95463,27999,1,autouncle.es (autohero),25661,-8.4,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid AWD 222 CV,2019,98000,25900,1,autouncle.es (coches.net),24910,-3.8,sin cambios
+2026-12-23,Toyota,RAV4,RAV4 V,2.5 Hybrid AWD 222 CV,2019,99500,26999,1,autouncle.es (coches.net),24627,-8.8,sin cambios
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2019,30942,15999,1,autouncle.es (autohero),13883,-13.2,"k 0,85→0,7 (tras ajuste 15710 €, -1.8 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2019,14474,15599,1,autouncle.es (autohero),13883,-11,"k 0,85→0,7 (tras ajuste 15710 €, 0.7 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2019,98547,12790,1,autouncle.es (coches.com),11131,-13,"k 0,85→0,7 (tras ajuste 12596 €, -1.5 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2018,66000,14490,1,autouncle.es (mundiauto),13134,-9.4,"k 0,85→0,7 (tras ajuste 15074 €, 4 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2018,71630,14099,1,autouncle.es (autohero),13134,-6.8,"k 0,85→0,7 (tras ajuste 15074 €, 6.9 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2018,90099,13699,1,autouncle.es (autohero),11720,-14.4,"k 0,85→0,7 (tras ajuste 13451 €, -1.8 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2018,99246,13299,1,autouncle.es (autohero),10989,-17.4,"k 0,85→0,7 (tras ajuste 12612 €, -5.2 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2018,68984,14299,1,autouncle.es (autohero),13134,-8.1,"k 0,85→0,7 (tras ajuste 15074 €, 5.4 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2018,66417,14740,1,autouncle.es (driveris),13134,-10.9,"k 0,85→0,7 (tras ajuste 15074 €, 2.3 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2018,63800,12999,1,autouncle.es (coches.net),13134,1,"k 0,85→0,7 (tras ajuste 15074 €, 16 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2017,89515,12499,1,autouncle.es (autohero),11618,-7.1,"k 0,85→0,7 (tras ajuste 13524 €, 8.2 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2017,78300,14150,1,autouncle.es (coches.net),12425,-12.2,"k 0,85→0,7 (tras ajuste 14464 €, 2.2 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2016,93535,12099,1,autouncle.es (autohero),11163,-7.7,"k 0,85→0,7 (tras ajuste 13180 €, 8.9 %)"
+2026-12-23,Toyota,Yaris,Yaris III,1.5 Hybrid 100 CV,2018,95000,13916,54,autouncle.es media 54 anuncios,11328,-18.6,"k 0,85→0,7 (tras ajuste 13002 €, -6.6 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2023,52580,20899,1,autouncle.es (autohero),17979,-14,"k 0,85→0,7 (tras ajuste 19227 €, -8 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2023,20971,19799,1,autouncle.es (autohero),19694,-0.5,"k 0,85→0,7 (tras ajuste 21061 €, 6.4 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2023,40186,21299,1,autouncle.es (autohero),18652,-12.4,"k 0,85→0,7 (tras ajuste 19946 €, -6.4 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2022,8939,20499,1,autohero,19676,-4,"k 0,85→0,7 (tras ajuste 21341 €, 4.1 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2022,53659,20499,1,autohero,17724,-13.5,"k 0,85→0,7 (tras ajuste 19223 €, -6.2 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2022,49312,19999,1,autohero,17947,-10.3,"k 0,85→0,7 (tras ajuste 19465 €, -2.7 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2022,41757,20999,1,autohero,18335,-12.7,"k 0,85→0,7 (tras ajuste 19886 €, -5.3 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2022,67149,18499,1,autouncle.es (autohero),17031,-7.9,"k 0,85→0,7 (tras ajuste 18472 €, -0.1 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2022,53700,19808,57,autouncle.es media 57 anuncios,17722,-10.5,"k 0,85→0,7 (tras ajuste 19221 €, -3 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.5 Hybrid 116 CV,2021,76200,18175,11,autouncle.es media 11 anuncios,16000,-12,"k 0,85→0,7 (tras ajuste 17601 €, -3.2 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.0 72 CV,2023,89231,13450,1,ocasionplus (contado),10263,-23.7,"k 0,85→0,7 (tras ajuste 10975 €, -18.4 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.0 72 CV,2023,56218,16900,1,ocasionplus (contado),12500,-26,"k 0,85→0,7 (tras ajuste 13367 €, -20.9 %)"
+2026-12-23,Toyota,Yaris,Yaris IV,1.0 72 CV,2022,83573,11490,1,autouncle.es (autoscout24),10727,-6.6,"k 0,85→0,7 (tras ajuste 11634 €, 1.3 %)"
+2026-12-23,Hyundai,Ioniq 5,Ioniq 5,58 kWh 170 CV,2023,88474,23390,1,coches.com,22292,-4.7,sin cambios
+2026-12-23,Hyundai,Ioniq 5,Ioniq 5,58 kWh 170 CV,2022,39180,23490,1,coches.com,27232,15.9,sin cambios
+2026-12-23,Hyundai,Ioniq 5,Ioniq 5,58 kWh 170 CV,2022,69950,21700,1,coches.com,24903,14.8,sin cambios
+2026-12-23,Hyundai,Ioniq 5,Ioniq 5,58 kWh 170 CV,2022,67411,23300,1,coches.com,25095,7.7,sin cambios
+2026-12-23,Hyundai,Ioniq 5,Ioniq 5,58 kWh 170 CV,2021,49500,22490,1,coches.com,25369,12.8,sin cambios
+2026-12-23,Hyundai,Ioniq 5,Ioniq 5,77 kWh 229 CV,2024,12615,33400,1,coches.com,35434,6.1,sin cambios
+2026-12-23,Hyundai,Ioniq 5,Ioniq 5,77 kWh 229 CV,2023,46100,27900,1,coches.com,30897,10.7,sin cambios
+2026-12-23,Hyundai,Ioniq 5,Ioniq 5,77 kWh 229 CV,2023,85357,27490,1,coches.com,25434,-7.5,sin cambios
+2026-12-23,Cupra,Born,Born,150 kW 204 CV,2022,41752,23499,1,autouncle.es (autohero),24281,3.3,sin cambios
+2026-12-23,Cupra,Born,Born,150 kW 204 CV,2022,86001,20899,1,autouncle.es (autohero),19823,-5.1,sin cambios
+2026-12-23,Cupra,Born,Born,150 kW 204 CV,2022,92189,19990,1,autouncle.es (coches.net),18842,-5.7,sin cambios
+2026-12-23,Cupra,Born,Born,170 kW 231 CV,2025,16970,28900,1,autouncle.es (coches.com),32955,14,"k 1,131 efectivo→1,28 (tras ajuste 31710 €, 9.7 %)"
+2026-12-23,Cupra,Born,Born,170 kW 231 CV,2025,31261,27750,1,autouncle.es (coches.com),31558,13.7,"k 1,131 efectivo→1,28 (tras ajuste 30365 €, 9.4 %)"
+2026-12-23,Cupra,Born,Born,170 kW 231 CV,2024,46180,26199,1,autouncle.es (autohero),29081,11,"k 1,131 efectivo→1,28 (tras ajuste 27592 €, 5.3 %)"
+2026-12-23,Cupra,Born,Born,170 kW 231 CV,2024,59545,24950,1,motor.es,27877,11.7,"k 1,131 efectivo→1,28 (tras ajuste 26449 €, 6 %)"
+2026-12-23,Cupra,Born,Born,170 kW 231 CV,2024,23453,25600,1,motor.es,31129,21.6,"k 1,131 efectivo→1,28 (tras ajuste 29535 €, 15.4 %)"
+2026-12-23,Cupra,Born,Born,170 kW 231 CV,2023,40300,24200,1,autouncle.es (coches.com),28526,17.9,"k 1,131 efectivo→1,28 (tras ajuste 26687 €, 10.3 %)"
+2026-12-23,Cupra,Born,Born,170 kW 231 CV,2023,61886,23990,1,autouncle.es (coches.net),26734,11.4,"k 1,131 efectivo→1,28 (tras ajuste 25011 €, 4.3 %)"
+2026-12-23,Cupra,Born,Born,170 kW 231 CV,2022,48757,22599,1,autouncle.es (autohero),26781,18.5,"k 1,131 efectivo→1,28 (tras ajuste 24705 €, 9.3 %)"
+2026-12-23,Audi,A4,A4 B9,35 TDI 163 CV,2020,62004,21499,1,autouncle.es,26777,24.6,sin cambios
+2026-12-23,Audi,A4,A4 B9,35 TDI 163 CV,2022,95609,24499,1,autohero,23592,-3.7,sin cambios
+2026-12-23,Audi,A4,A4 B9,35 TDI 163 CV,2023,75611,25950,1,ocasionplus (contado),27740,6.9,sin cambios
+2026-12-23,Audi,A4,A4 B9,35 TDI 163 CV,2024,54590,33590,1,ocasionplus (contado; Avant),30681,-8.7,sin cambios
+2026-12-23,Audi,A4,A4 B9,35 TFSI 150 CV,2019,70670,21250,1,ocasionplus (contado),23652,11.3,sin cambios
+2026-12-23,Audi,A4,A4 B9,35 TFSI 150 CV,2020,82738,23800,1,ocasionplus (contado; Avant),22524,-5.4,sin cambios
+2026-12-23,Audi,A4,A4 B9,35 TFSI 150 CV,2020,54000,23490,1,autouncle.es,25652,9.2,sin cambios
+2026-12-23,Audi,A4,A4 B9,35 TFSI 150 CV,2020,59931,25699,1,autouncle.es,25246,-1.8,sin cambios
+2026-12-23,Audi,A4,A4 B9,35 TFSI 150 CV,2021,81623,23490,1,autouncle.es,23349,-0.6,sin cambios
+2026-12-23,Audi,A4,A4 B9,35 TFSI 150 CV,2022,55409,27490,1,autouncle.es,27271,-0.8,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,40 TDI 204 CV,2022,78525,38500,1,ocasionplus (contado),34870,-9.4,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,40 TDI 204 CV,2023,40192,38510,1,autouncle.es (coches.com),40931,6.3,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,40 TDI 204 CV,2023,42324,39850,1,autouncle.es (coches.com),40689,2.1,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,40 TDI 204 CV,2023,50503,35399,1,autouncle.es (autohero),39761,12.3,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,40 TDI 204 CV,2023,66000,38900,1,autouncle.es (coches.com),38002,-2.3,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,40 TDI 204 CV,2023,70000,32490,1,autouncle.es (coches.com),37548,15.6,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,40 TDI 204 CV,2023,79535,38390,1,autouncle.es (coches.com),35023,-8.8,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,40 TDI 204 CV,2023,88000,34990,1,autouncle.es (coches.com),32782,-6.3,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,35 TDI 163 CV,2022,73382,29499,1,autouncle.es (autohero),33355,13.1,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,35 TDI 163 CV,2022,45402,29490,1,autouncle.es (dreamcar),36515,23.8,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,35 TDI 163 CV,2023,51000,32990,1,autouncle.es (coches.com),36651,11.1,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,35 TDI 163 CV,2023,52743,35990,1,autouncle.es (coches.com),36468,1.3,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,35 TDI 163 CV,2023,74100,32990,1,autouncle.es (coches.com),33658,2,sin cambios
+2026-12-23,Audi,Q5,Q5 FY,35 TDI 163 CV,2023,78510,33900,1,autouncle.es (coches.com),32580,-3.9,sin cambios
+2026-12-23,BMW,Serie 5,Serie 5 G30,520d 190 CV,2021,36000,32299,1,autouncle.es (coches.net),36324,12.5,"k 1,1→1,2 (tras ajuste 34086 €, 5.5 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,520d 190 CV,2021,80900,29900,1,autouncle.es (autoscout24),32729,9.5,"k 1,1→1,2 (tras ajuste 30713 €, 2.7 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,520d 190 CV,2021,89990,26900,1,autouncle.es (coches.net),30719,14.2,"k 1,1→1,2 (tras ajuste 28827 €, 7.2 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,520d 190 CV,2021,92170,30290,1,autouncle.es (autoscout24),30237,-0.2,"k 1,1→1,2 (tras ajuste 28375 €, -6.3 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,520d 190 CV,2021,94000,29900,1,autouncle.es (coches.net),29833,-0.2,"k 1,1→1,2 (tras ajuste 27995 €, -6.4 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,520d 190 CV,2021,94580,25900,1,autouncle.es (coches.net),29704,14.7,"k 1,1→1,2 (tras ajuste 27875 €, 7.6 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,520d 190 CV,2022,80999,29990,1,autouncle.es (coches.com),33347,11.2,"k 1,1→1,2 (tras ajuste 31589 €, 5.3 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,520d 190 CV,2022,90300,29900,1,autouncle.es (autoscout24),31121,4.1,"k 1,1→1,2 (tras ajuste 29481 €, -1.4 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,520d 190 CV,2022,99950,26850,1,autouncle.es (motoreto),28812,7.3,"k 1,1→1,2 (tras ajuste 27293 €, 1.7 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,530e (enchufable) 292 CV,2020,85496,25900,1,autouncle.es (autoscout24),30258,16.8,"k 1,1→1,25 (tras ajuste 27119 €, 4.7 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,530e (enchufable) 292 CV,2020,91000,23990,1,autouncle.es (coches.net),29054,21.1,"k 1,1→1,25 (tras ajuste 26040 €, 8.5 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,530e (enchufable) 292 CV,2022,59863,28150,1,autouncle.es (coches.net),37229,32.3,"k 1,1→1,25 (tras ajuste 34325 €, 21.9 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,530e (enchufable) 292 CV,2022,64000,31850,1,autouncle.es (tikcars),36775,15.5,"k 1,1→1,25 (tras ajuste 33906 €, 6.5 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,530e (enchufable) 292 CV,2022,81411,29850,1,autouncle.es (coches.com),33193,11.2,"k 1,1→1,25 (tras ajuste 30604 €, 2.5 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,530e (enchufable) 292 CV,2022,97499,26850,1,autouncle.es (coches.com),29072,8.3,"k 1,1→1,25 (tras ajuste 26804 €, -0.2 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,530e (enchufable) 292 CV,2023,57084,34590,1,autouncle.es (coches.com),38839,12.3,"k 1,1→1,25 (tras ajuste 36320 €, 5 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,530e (enchufable) 292 CV,2023,63584,33890,1,autouncle.es (coches.com),38067,12.3,"k 1,1→1,25 (tras ajuste 35598 €, 5 %)"
+2026-12-23,BMW,Serie 5,Serie 5 G30,530e (enchufable) 292 CV,2022,81500,31823,23,autouncle.es media 23 anuncios,33170,4.2,"k 1,1→1,25 (tras ajuste 30583 €, -3.9 %)"
+2026-12-23,BMW,X3,X3 G01,xDrive20d 190 CV,2020,67178,29499,1,autouncle.es (autohero),34811,18,"k 1,05→1,2 (tras ajuste 31200 €, 5.8 %)"
+2026-12-23,BMW,X3,X3 G01,xDrive20d 190 CV,2021,74981,28499,1,autouncle.es (autohero),35137,23.3,"k 1,05→1,2 (tras ajuste 31941 €, 12.1 %)"
+2026-12-23,BMW,X3,X3 G01,xDrive20d 190 CV,2021,78765,30699,1,autouncle.es (autohero),34273,11.6,"k 1,05→1,2 (tras ajuste 31156 €, 1.5 %)"
+2026-12-23,BMW,X3,X3 G01,xDrive20d 190 CV,2022,61150,31990,1,autouncle.es (mundiauto),37898,18.5,"k 1,05→1,2 (tras ajuste 34942 €, 9.2 %)"
+2026-12-23,BMW,X3,X3 G01,xDrive20d 190 CV,2022,77476,30990,1,autouncle.es (mundiauto),35128,13.4,"k 1,05→1,2 (tras ajuste 32388 €, 4.5 %)"
+2026-12-23,BMW,X3,X3 G01,xDrive20d 190 CV,2022,79831,32950,1,autouncle.es (coches.com),34549,4.9,"k 1,05→1,2 (tras ajuste 31854 €, -3.3 %)"
+2026-12-23,BMW,X3,X3 G01,xDrive20d 190 CV,2022,99200,30990,1,autouncle.es (coches.com),29787,-3.9,"k 1,05→1,2 (tras ajuste 27463 €, -11.4 %)"
+2026-12-23,BMW,X3,X3 G01,sDrive18d 150 CV,2021,79987,25900,1,coches.com (contado),31380,21.2,sin cambios
+2026-12-23,BMW,X3,X3 G01,sDrive18d 150 CV,2021,95892,29500,1,ocasionplus (contado),28029,-5,sin cambios
+2026-12-23,BMW,X3,X3 G01,sDrive18d 150 CV,2022,51066,32590,1,autouncle.es (dreamcar),35964,10.4,sin cambios
+2026-12-23,BMW,X3,X3 G01,sDrive18d 150 CV,2024,59014,35190,1,autouncle.es (dreamcar),36317,3.2,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.0 165 CV,2021,31329,24000,1,autouncle.es (coches.net),23722,-1.2,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.0 165 CV,2021,54818,24100,1,autouncle.es (autoscout24),22266,-7.6,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.0 165 CV,2021,70937,24380,1,autouncle.es (autoscout24),21189,-13.1,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.0 165 CV,2022,32098,25399,1,autouncle.es (autohero),24269,-4.4,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.0 165 CV,2022,36839,25899,1,autouncle.es (autohero),23956,-7.5,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.0 165 CV,2022,50082,24999,1,autouncle.es (autohero),23080,-7.7,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.0 165 CV,2022,73000,24099,1,autouncle.es (autohero),21299,-11.6,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.2 Skyactiv-D 150 CV,2022,30893,26790,1,ocasionplus (contado),27878,4.1,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.2 Skyactiv-D 150 CV,2022,74357,21500,1,ocasionplus (contado),24775,15.2,sin cambios
+2026-12-23,Mazda,CX-5,CX-5 II,2.2 Skyactiv-D 150 CV,2022,89536,23990,1,ocasionplus (contado),22200,-7.5,sin cambios
+2026-12-23,Volkswagen,Tiguan,Tiguan II,2.0 TDI 150 CV,2020,91140,20990,1,coches.com (contado),23805,13.4,"k 0,87 efectivo→0,9 (tras ajuste 23289 €, 11 %)"
+2026-12-23,Volkswagen,Tiguan,Tiguan II,2.0 TDI 150 CV,2021,80000,22190,1,coches.com (contado),25653,15.6,"k 0,87 efectivo→0,9 (tras ajuste 25168 €, 13.4 %)"
+2026-12-23,Volkswagen,Tiguan,Tiguan II,2.0 TDI 150 CV,2021,80803,21880,1,ocasionplus (contado),25514,16.6,"k 0,87 efectivo→0,9 (tras ajuste 25032 €, 14.4 %)"
+2026-12-23,Volkswagen,Tiguan,Tiguan II,2.0 TDI 150 CV,2022,37100,23490,1,coches.com (contado),29969,27.6,"k 0,87 efectivo→0,9 (tras ajuste 29486 €, 25.5 %)"
+2026-12-23,Volkswagen,Tiguan,Tiguan II,2.0 TDI 150 CV,2023,57726,31990,1,autouncle.es,28407,-11.2,"k 0,87 efectivo→0,9 (tras ajuste 28029 €, -12.4 %)"
+2026-12-23,Volkswagen,Tiguan,Tiguan II,2.0 TDI 150 CV,2024,25302,29490,1,coches.com (contado),31174,5.7,"k 0,87 efectivo→0,9 (tras ajuste 30845 €, 4.6 %)"
+2026-12-23,Volkswagen,Tiguan,Tiguan II,1.5 TSI 150 CV,2021,74536,24990,1,autouncle.es (sibuscascoche),22472,-10.1,"k 0,87 efectivo→0,7 (tras ajuste 25036 €, 0.2 %)"
+2026-12-23,Volkswagen,Tiguan,Tiguan II,1.5 TSI 150 CV,2022,60667,24490,1,ocasionplus (contado),24149,-1.4,"k 0,87 efectivo→0,7 (tras ajuste 26478 €, 8.1 %)"
+2026-12-23,Volkswagen,Tiguan,Tiguan II,1.5 TSI 150 CV,2022,81721,24750,1,ocasionplus (contado),21531,-13,"k 0,87 efectivo→0,7 (tras ajuste 23606 €, -4.6 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.2 PureTech 130 CV,2019,69000,13490,1,autouncle.es (mundiauto),15035,11.5,"k 1,1→1,25 (tras ajuste 13286 €, -1.5 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.2 PureTech 130 CV,2019,90693,11499,1,autouncle.es (autohero),13059,13.6,"k 1,1→1,25 (tras ajuste 11540 €, 0.4 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.2 PureTech 130 CV,2020,79058,11399,1,autouncle.es (autohero),14660,28.6,"k 1,1→1,25 (tras ajuste 13139 €, 15.3 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.2 PureTech 130 CV,2020,35298,13499,1,autouncle.es (autohero),16635,23.2,"k 1,1→1,25 (tras ajuste 14909 €, 10.4 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.2 PureTech 130 CV,2021,34000,14490,1,autouncle.es (mundiauto),17845,23.2,"k 1,1→1,25 (tras ajuste 16222 €, 12 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.2 PureTech 130 CV,2023,21000,15990,1,autouncle.es (mundiauto),19966,24.9,"k 1,1→1,25 (tras ajuste 18671 €, 16.8 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.2 PureTech 130 CV,2024,33478,19000,1,autouncle.es (modrive),19973,5.1,"k 1,1→1,25 (tras ajuste 18943 €, -0.3 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.2 PureTech 130 CV,2024,17550,18700,1,autouncle.es (modrive),20921,11.9,"k 1,1→1,25 (tras ajuste 19842 €, 6.1 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.2 PureTech 130 CV,2024,25040,17499,1,autouncle.es (autohero),20475,17,"k 1,1→1,25 (tras ajuste 19420 €, 11 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.5 BlueHDi 130 CV,2020,67000,15990,1,autouncle.es (mundiauto),18072,13,"k 1,1→1,25 (tras ajuste 16198 €, 1.3 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.5 BlueHDi 130 CV,2022,57772,17700,1,autouncle.es (modrive),20048,13.3,"k 1,1→1,25 (tras ajuste 18484 €, 4.4 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.5 BlueHDi 130 CV,2022,98350,17700,1,autouncle.es (modrive),15720,-11.2,"k 1,1→1,25 (tras ajuste 14494 €, -18.1 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.5 BlueHDi 130 CV,2024,54000,17990,1,autouncle.es (mundiauto),21139,17.5,"k 1,1→1,25 (tras ajuste 20049 €, 11.4 %)"
+2026-12-23,Citroën,C5 Aircross,C5 Aircross I,1.5 BlueHDi 130 CV,2024,55000,17990,1,autouncle.es (mundiauto),21074,17.1,"k 1,1→1,25 (tras ajuste 19988 €, 11.1 %)"
+2026-12-23,Dacia,Jogger,Jogger,1.0 TCe 110 CV,2023,14840,18290,1,autouncle.es (coches.com),16512,-9.7,"k 0,7→0,55 (tras ajuste 17657 €, -3.5 %)"
+2026-12-23,Dacia,Jogger,Jogger,1.0 TCe 110 CV,2025,10895,19636,1,autouncle.es (coches.net),16668,-15.1,"k 0,7→0,55 (tras ajuste 17327 €, -11.8 %)"
+2026-12-23,Dacia,Jogger,Jogger,1.0 TCe 110 CV,2025,12222,19336,1,autouncle.es (autoscout24),16604,-14.1,"k 0,7→0,55 (tras ajuste 17260 €, -10.7 %)"
+2026-12-23,Dacia,Jogger,Jogger,Hybrid 140 CV,2023,39000,18900,1,autouncle.es (concesionario),20968,10.9,sin cambios
+2026-12-23,Dacia,Jogger,Jogger,Hybrid 140 CV,2024,22350,20300,1,autouncle.es (coches.com),21957,8.2,sin cambios
+2026-12-23,Dacia,Jogger,Jogger,Hybrid 140 CV,2025,21207,21455,1,autouncle.es (concesionario),21968,2.4,sin cambios
+2026-12-23,Dacia,Jogger,Jogger,Hybrid 140 CV,2025,35000,21155,1,autouncle.es (concesionario),21058,-0.5,sin cambios
+2026-12-23,Dacia,Jogger,Jogger,Hybrid 140 CV,2025,31988,22555,1,autouncle.es (concesionario),21257,-5.8,sin cambios
+2026-12-23,Dacia,Jogger,Jogger,Hybrid 140 CV,2025,20915,21995,1,autouncle.es (concesionario),21988,0,sin cambios
+2026-12-23,Dacia,Jogger,Jogger,Hybrid 140 CV,2025,16272,22893,1,autouncle.es (autoscout24),22294,-2.6,sin cambios
+2026-12-23,Hyundai,Kona,Kona I,1.0 T-GDi 120 CV,2018,76165,11899,1,autouncle.es (autohero),12779,7.4,sin cambios
+2026-12-23,Hyundai,Kona,Kona I,1.0 T-GDi 120 CV,2018,96913,10899,1,autouncle.es (autohero),11127,2.1,sin cambios
+2026-12-23,Hyundai,Kona,Kona I,1.0 T-GDi 120 CV,2020,19740,13999,1,autohero,15032,7.4,sin cambios
+2026-12-23,Hyundai,Kona,Kona I,Hybrid 141 CV,2019,86717,16099,1,autohero,16539,2.7,sin cambios
+2026-12-23,Hyundai,Kona,Kona I,Hybrid 141 CV,2021,49239,16199,1,autohero,20699,27.8,sin cambios
+2026-12-23,Hyundai,Kona,Kona I,Hybrid 141 CV,2022,94457,17699,1,autohero,16544,-6.5,sin cambios
+2026-12-23,Hyundai,Kona,Kona I,Hybrid 141 CV,2023,54669,19099,1,autohero,21481,12.5,sin cambios
+2026-12-23,Hyundai,Kona,Kona I,Eléctrico 64 kWh 204 CV,2020,78790,17999,1,autohero,22562,25.3,sin cambios
+2026-12-23,Hyundai,Kona,Kona I,Eléctrico 64 kWh 204 CV,2022,64649,21199,1,autohero,25615,20.8,sin cambios
+2026-12-23,Kia,Ceed y ProCeed,Ceed III,1.5 T-GDi 160 CV,2023,72555,17900,1,autouncle.es (coches.net),17009,-5,sin cambios
+2026-12-23,Nissan,Qashqai,Qashqai II,1.3 DIG-T 140 CV,2019,77383,15999,1,autohero,16193,1.2,sin cambios
+2026-12-23,Nissan,Qashqai,Qashqai II,1.3 DIG-T 140 CV,2019,77815,14099,1,autohero,16147,14.5,sin cambios
+2026-12-23,Nissan,Qashqai,Qashqai II,1.3 DIG-T 160 CV,2021,46905,19150,1,ocasionplus (contado),20359,6.3,sin cambios
+2026-12-23,Nissan,Qashqai,Qashqai II,1.5 dCi 115 CV,2019,98979,14990,1,ocasionplus (contado),14206,-5.2,sin cambios
+2026-12-23,Nissan,Qashqai,Qashqai II,1.5 dCi 115 CV,2020,44536,19490,1,ocasionplus (contado),17011,-12.7,sin cambios
+2026-12-23,Renault,Mégane,Mégane IV,1.3 TCe 140 CV,2022,95752,12450,1,autouncle.es (coches.com),12918,3.8,sin cambios
+2026-12-23,Renault,Mégane,Mégane IV,1.3 TCe 140 CV,2023,78677,15290,1,autouncle.es (coches.com),15200,-0.6,sin cambios
+2026-12-23,Renault,Mégane,Mégane IV,1.5 Blue dCi 115 CV,2022,85220,14900,1,autouncle.es (coches.com),15334,2.9,sin cambios
+2026-12-23,Renault,Mégane,Mégane IV,1.5 Blue dCi 115 CV,2023,72380,14690,1,autouncle.es (coches.com),17039,16,sin cambios
+2026-12-23,Renault,Mégane,Mégane IV,1.5 Blue dCi 115 CV,2023,45000,16680,1,autouncle.es (coches.com; automático),18640,11.7,sin cambios
+2026-12-23,Renault,Mégane,Mégane IV,1.5 Blue dCi 115 CV,2023,89999,14499,1,autouncle.es (coches.net),14886,2.7,sin cambios
+2026-12-23,Renault,Mégane,Mégane IV,1.5 Blue dCi 115 CV,2024,43150,17999,1,autouncle.es (coches.net; automático),19054,5.9,sin cambios
+2026-12-23,Mercedes-Benz,Clase C,Clase C W205,C 300 e (enchufable) 320 CV,,,,,sin anuncios españoles ≤100.000 km,,,sin datos
+2026-12-23,Kia,Ceed y ProCeed,Ceed III,1.0 T-GDi 120 CV / 1.6 CRDi 136 CV,,,,,autouncle.es: solo copia en caché sin fecha o precios financiados de OcasionPlus,,,sin datos
+2026-12-23,Hyundai,Ioniq 5,Ioniq 5,"72,6 kWh 217-218 CV (2021-2022)",,,,,coches.com: 2 anuncios; la base no tiene esta versión,,,sin datos (falta la versión en la base)
+2026-12-23,Porsche,Macan,Macan I,S Diesel 3.0 258 CV / 2.0 252 CV,,,,,coches.com: 1-2 anuncios (+30/+60 %),,,sin datos (menos de 3 anuncios)
