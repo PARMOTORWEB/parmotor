@@ -3790,3 +3790,261 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-24,Mazda,CX-30,CX-30,1.8 Skyactiv-D 116 CV,,,,,sin anuncios,,,sin datos
 2026-12-24,Peugeot,5008,5008 II,2.0 BlueHDi 150/180 CV,,,,,solo anuncios >100.000 km,,,sin datos
 2026-12-24,Tesla,Model 3,Model 3 Highland,Performance,,,,,sin anuncios,,,sin datos
+2026-12-25,Dacia,Duster,Duster III,1.0 ECO-G (GLP) 100 CV,2025,21063,21250,1,coches.com (contado),17390,-18.2,sin cambios
+2026-12-25,Dacia,Duster,Duster III,1.2 TCe mHEV 130 CV,2025,16970,22099,1,coches.com (contado),20383,-7.8,sin cambios
+2026-12-25,Dacia,Duster,Duster III,Hybrid 140 CV,2025,17685,23799,1,autohero (contado),23298,-2.1,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2024,82700,19990,1,coches.com (contado),19777,-1.1,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2022,73446,18799,1,coches.com (contado),21185,12.7,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2025,38000,23990,8,coches.com (contado; 8 unidades iguales 35.900-40.000 km),24471,2.0,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2018,43175,16599,1,coches.com (contado),20450,23.2,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,2.0 TDI 116 CV,2024,32504,22990,1,coches.com (contado),24602,7.0,"k versión 0,95→1,03 (ahora 4,0 %)"
+2026-12-25,Skoda,Yeti y Karoq,Karoq,2.0 TDI 116 CV,2024,27747,22990,1,coches.com (contado),24938,8.5,"k versión 0,95→1,03 (ahora 5,5 %)"
+2026-12-25,Skoda,Yeti y Karoq,Karoq,2.0 TDI 116 CV,2024,23904,23200,1,coches.com (contado),25209,8.7,"k versión 0,95→1,03 (ahora 5,6 %)"
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.0 TSI 115 CV,2022,85150,17900,1,autouncle.es (110 CV),17306,-3.3,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2023,75850,21500,1,autouncle.es,20909,-2.7,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2023,72300,21500,1,autouncle.es,21486,-0.1,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.0 TSI 115 CV,2023,37426,20790,1,autouncle.es (110 CV),21542,3.6,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.0 TSI 115 CV,2023,63662,19690,1,autouncle.es (110 CV),19911,1.1,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2022,30880,23900,1,autouncle.es,24298,1.7,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2021,41891,19190,1,autouncle.es,23288,21.4,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2024,74400,22500,1,autouncle.es,21200,-5.8,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2023,63100,21900,1,autouncle.es,22340,2.0,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2021,69872,22299,1,autouncle.es,21537,-3.4,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,2.0 TDI 116 CV,2024,59010,19899,1,autouncle.es,22730,14.2,"k versión 0,95→1,03 (ahora 11,0 %)"
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2022,51960,22799,1,autouncle.es,22907,0.5,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2023,29107,24499,1,autouncle.es,24707,0.8,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2021,88864,20299,1,autouncle.es,18774,-7.5,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2024,38300,23478,226,autouncle.es precio prom. 2024 (mezcla motores),24281,3.4,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2023,74000,21458,154,autouncle.es precio prom. 2023 (mezcla motores),21210,-1.2,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2022,87000,19998,252,autouncle.es precio prom. 2022 (mezcla motores),19097,-4.5,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2021,92700,18977,165,autouncle.es precio prom. 2021 (mezcla motores),18213,-4.0,sin cambios
+2026-12-25,Skoda,Yeti y Karoq,Karoq,1.5 TSI 150 CV,2020,90400,17630,87,autouncle.es precio prom. 2020 (mezcla motores),18477,4.8,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 95 CV,2025,36098,18900,1,ocasionplus (contado),18257,-3.4,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 95 CV,2022,11300,18990,1,ocasionplus (contado),18537,-2.4,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.5 TSI 150 CV,2024,32701,26790,1,ocasionplus (contado),23448,-12.5,"k versión 0,87→0,75 (ahora -8,7 %)"
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2026,12000,22850,9,ocasionplus (contado; 9 unidades 115 CV DSG 10.000-13.600 km),23480,2.8,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2026,12668,21650,2,ocasionplus (contado; 115 CV manual),23432,8.2,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2026,31000,22600,2,ocasionplus (contado; 115 CV DSG),22115,-2.1,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2026,22381,21450,1,ocasionplus (contado),22734,6.0,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2025,25922,22900,1,motor.es (contado),20636,-9.9,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2025,23744,23300,1,motor.es (contado),20773,-10.8,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.5 TSI 150 CV,2024,21400,24800,1,motor.es (contado),24236,-2.3,"k versión 0,87→0,75 (ahora 2,0 %)"
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 95 CV,2025,38132,20990,1,motor.es (contado),18140,-13.6,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2024,30599,24800,1,motor.es (contado),20099,-19.0,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2022,37489,19600,1,motor.es (contado),19145,-2.3,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2024,40356,20900,1,motor.es (contado),19520,-6.6,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2025,13089,23400,1,motor.es (contado),21444,-8.4,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2023,56539,19995,1,motor.es (contado),18365,-8.2,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2023,79341,18875,1,motor.es (contado),16388,-13.2,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.5 TSI 150 CV,2023,47280,26950,1,motor.es (contado),22169,-17.7,"k versión 0,87→0,75 (ahora -13,2 %)"
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2022,54654,18850,1,motor.es (contado),18236,-3.3,sin cambios
+2026-12-25,Volkswagen,Taigo,Taigo,1.0 TSI 110 CV,2025,30500,19900,1,motor.es (contado),20348,2.3,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TDI 150 CV,2023,95000,22890,1,flexicar (precio alto de la ficha),21287,-7.0,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TDI 150 CV,2025,28318,30990,1,flexicar (precio alto de la ficha),29856,-3.7,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TDI 150 CV,2023,49991,22390,1,flexicar (precio alto de la ficha),27407,22.4,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TFSI 150 CV,2022,50000,28990,1,flexicar (precio alto de la ficha),24715,-14.7,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TFSI 150 CV,2021,64000,23990,1,flexicar (precio alto de la ficha),23119,-3.6,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TDI 150 CV,2020,61652,19890,1,flexicar (precio alto de la ficha),24301,22.2,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TDI 150 CV,2023,89582,24990,1,flexicar (precio alto de la ficha),22275,-10.9,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TDI 150 CV,2023,59999,22690,1,flexicar (precio alto de la ficha),26626,17.3,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TFSI 150 CV,2021,76991,24490,1,flexicar (precio alto de la ficha),21645,-11.6,sin cambios
+2026-12-25,Audi,A3,A3 8Y,35 TFSI 150 CV,2024,63319,26290,1,flexicar (precio alto de la ficha),24881,-5.4,sin cambios
+2026-12-25,BMW,X1,X1 F48,sDrive18d 150 CV,2019,70740,18990,1,flexicar (precio alto de la ficha),19771,4.1,sin cambios
+2026-12-25,BMW,X1,X1 F48,sDrive18d 150 CV,2021,71439,22790,1,flexicar (precio alto de la ficha),22622,-0.7,sin cambios
+2026-12-25,BMW,X1,X1 F48,sDrive18d 150 CV,2021,93184,22490,1,flexicar (precio alto de la ficha),19498,-13.3,sin cambios
+2026-12-25,BMW,X1,X1 F48,sDrive18i 140 CV,2019,66425,18173,1,autouncle.es (ocasionplus),20823,14.6,sin cambios
+2026-12-25,BMW,X1,X1 F48,sDrive18i 140 CV,2019,79115,17689,1,autouncle.es (ocasionplus),19453,10.0,sin cambios
+2026-12-25,BMW,X1,X1 F48,sDrive20i 192 CV,2019,90760,19982,1,autouncle.es (ocasionplus),21219,6.2,sin cambios
+2026-12-25,BMW,X1,X1 F48,sDrive18d 150 CV,2019,86094,19537,1,autouncle.es (ocasionplus),19252,-1.5,sin cambios
+2026-12-25,BMW,X1,X1 F48,sDrive18i 140 CV,2019,79271,16810,1,autouncle.es (ocasionplus),19433,15.6,sin cambios
+2026-12-25,BMW,X1,X1 F48,sDrive20i 192 CV,2019,56444,22799,1,autouncle.es (autohero),24987,9.6,sin cambios
+2026-12-25,BMW,X1,X1 U11,sDrive18d 150 CV,2023,52393,32990,1,flexicar (precio alto de la ficha),33463,1.4,sin cambios
+2026-12-25,BMW,X1,X1 U11,sDrive18d 150 CV,2024,37535,27990,1,flexicar (precio alto de la ficha),35513,26.9,sin cambios
+2026-12-25,BMW,X1,X1 U11,sDrive18d 150 CV,2023,52499,31390,1,flexicar (precio alto de la ficha),33452,6.6,sin cambios
+2026-12-25,BMW,X1,X1 U11,sDrive18d 150 CV,2024,42000,35990,1,flexicar (precio alto de la ficha),35051,-2.6,sin cambios
+2026-12-25,Hyundai,Tucson,Tucson NX4,1.6 T-GDi 150 CV,2023,24025,23290,1,ocasionplus (contado; 48V 150 CV),25674,10.2,sin cambios
+2026-12-25,Hyundai,Tucson,Tucson NX4,HEV 230 CV,2021,97781,19900,1,ocasionplus (contado),21710,9.1,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,1.5 TSI 150 CV,2019,76676,19900,1,ocasionplus (contado),22121,11.2,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,2.0 TDI 150 CV,2023,50833,32890,1,ocasionplus (contado),29232,-11.1,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,1.5 TSI 150 CV,2024,69235,28690,1,ocasionplus (contado),25156,-12.3,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,1.5 TSI 150 CV,2019,83929,19800,1,ocasionplus (contado),21076,6.4,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,1.5 TSI 150 CV,2024,44039,28690,1,ocasionplus (contado),27271,-4.9,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,2.0 TDI 150 CV,2019,48237,27990,1,ocasionplus (contado),25038,-10.5,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,1.5 TSI 150 CV,2019,97503,20900,1,ocasionplus (contado),19121,-8.5,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,1.5 TSI 150 CV,2020,69513,23990,1,ocasionplus (contado),23593,-1.7,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,2.0 TDI 150 CV,2023,53890,31000,1,ocasionplus (contado),28977,-6.5,sin cambios
+2026-12-25,Seat,Tarraco,Tarraco,1.5 TSI 150 CV,2020,95799,26500,1,ocasionplus (contado),19610,-26.0,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 65 65 CV,2023,23103,12899,1,coches.com (contado),13836,7.3,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 65 65 CV,2023,45540,12599,1,coches.com (contado),12975,3.0,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 45 45 CV,2021,86703,9799,1,coches.com (contado),9253,-5.6,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 45 45 CV,2023,46715,11799,1,coches.com (contado),11984,1.6,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 45 45 CV,2021,40456,11199,1,coches.com (contado),11332,1.2,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 65 65 CV,2024,51500,11200,1,coches.com (contado),13173,17.6,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 65 65 CV,2023,21909,11500,1,coches.com (contado),13882,20.7,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 45 45 CV,2022,47052,10490,1,coches.com (contado),11555,10.2,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 45 45 CV,2022,72514,12175,1,motor.es (contado),10609,-12.9,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 45 45 CV,2023,23400,12200,1,motor.es (contado),12813,5.0,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 65 65 CV,2023,28410,12900,1,motor.es (contado),13632,5.7,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 45 45 CV,2023,50000,12900,1,motor.es (contado),11868,-8.0,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 45 45 CV,2022,55000,10400,1,motor.es (contado),11294,8.6,sin cambios
+2026-12-25,Dacia,Spring,Spring,Electric 45 45 CV,2022,75925,13000,1,motor.es (contado),10347,-20.4,sin cambios
+2026-12-25,Kia,Niro,Niro II,HEV 141 CV,2022,30882,20980,1,ocasionplus (contado),24885,18.6,sin cambios
+2026-12-25,Kia,Niro,Niro II,HEV 141 CV,2026,10440,26350,1,ocasionplus (contado; 129 CV),31985,21.4,sin cambios
+2026-12-25,Kia,Niro,Niro II,PHEV (enchufable) 183 CV,2023,21298,24350,1,ocasionplus (contado),26688,9.6,sin cambios
+2026-12-25,Kia,Niro,Niro II,HEV 141 CV,2023,71459,25900,1,ocasionplus (contado),22509,-13.1,sin cambios
+2026-12-25,Kia,Niro,Niro II,PHEV (enchufable) 183 CV,2024,22521,26990,1,ocasionplus (contado),27722,2.7,sin cambios
+2026-12-25,Kia,Niro,Niro II,PHEV (enchufable) 183 CV,2022,92365,19000,1,ocasionplus (contado),18731,-1.4,sin cambios
+2026-12-25,Kia,Niro,Niro II,PHEV (enchufable) 183 CV,2024,24753,26990,1,ocasionplus (contado),27543,2.0,sin cambios
+2026-12-25,MG,MG4,MG4,Luxury 245 CV,2024,27472,20699,1,coches.com (contado; 245 CV Extended Range),25356,22.5,sin cambios
+2026-12-25,MG,MG4,MG4,Comfort 204 CV,2023,92868,19399,1,coches.com (contado),15847,-18.3,sin cambios
+2026-12-25,MG,MG4,MG4,Comfort 204 CV,2025,12502,29991,1,coches.com (contado; Luxury 64 kWh),24784,-17.4,sin cambios
+2026-12-25,MG,MG4,MG4,Comfort 204 CV,2023,99578,19999,1,coches.com (contado),14895,-25.5,sin cambios
+2026-12-25,MG,MG4,MG4,Comfort 204 CV,2023,24010,29910,1,coches.com (contado; Luxury 64 kWh),21889,-26.8,sin cambios
+2026-12-25,MG,MG4,MG4,Comfort 204 CV,2023,9205,23500,1,autouncle.es,22789,-3.0,sin cambios
+2026-12-25,MG,MG4,MG4,Comfort 204 CV,2024,15595,27900,1,autouncle.es,23476,-15.9,sin cambios
+2026-12-25,MG,MG4,MG4,Standard 170 CV,2024,9868,19399,1,autouncle.es (autohero),21050,8.5,sin cambios
+2026-12-25,MG,MG4,MG4,Standard 170 CV,2023,62791,18299,1,autouncle.es (autohero),17233,-5.8,sin cambios
+2026-12-25,MG,MG4,MG4,Standard 170 CV,2023,39480,17990,1,autouncle.es (flexicar),18483,2.7,sin cambios
+2026-12-25,MG,MG4,MG4,Standard 170 CV,2023,37300,16790,1,autouncle.es (flexicar),18600,10.8,sin cambios
+2026-12-25,MG,MG4,MG4,Standard 170 CV,2023,31000,17490,1,autouncle.es (flexicar),18938,8.3,sin cambios
+2026-12-25,MG,MG4,MG4,Comfort 204 CV,2024,23000,22356,21,autouncle.es precio prom. 2024 (mezcla versiones),22984,2.8,sin cambios
+2026-12-25,MG,MG4,MG4,Comfort 204 CV,2023,40700,21643,56,autouncle.es precio prom. 2023 (mezcla versiones),20874,-3.6,sin cambios
+2026-12-25,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2018,65009,9790,1,ocasionplus (contado),14202,45.1,sin cambios
+2026-12-25,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2021,99652,12490,1,ocasionplus (contado),12905,3.3,sin cambios
+2026-12-25,Opel,Grandland,Grandland X,1.5 Diesel 130 CV,2018,66100,12790,1,ocasionplus (contado),15429,20.6,"k versión 1,1→1,25 (ahora 5,1 %)"
+2026-12-25,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2018,83751,11290,1,ocasionplus (contado),13222,17.1,sin cambios
+2026-12-25,Opel,Grandland,Grandland X,1.5 Diesel 130 CV,2020,75384,18000,1,ocasionplus (contado),17834,-0.9,"k versión 1,1→1,25 (ahora -11,2 %)"
+2026-12-25,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2019,46717,14190,1,ocasionplus (contado),15371,8.3,sin cambios
+2026-12-25,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2021,92508,13090,1,ocasionplus (contado),13688,4.6,sin cambios
+2026-12-25,Opel,Grandland,Grandland X,1.2 Turbo 130 CV,2020,92684,13550,1,ocasionplus (contado),13280,-2.0,sin cambios
+2026-12-25,Opel,Grandland,Grandland X,1.5 Diesel 130 CV,2020,84946,14200,1,ocasionplus (contado),16782,18.2,"k versión 1,1→1,25 (ahora 5,9 %)"
+2026-12-25,Peugeot,307 y 308,308 II,1.5 BlueHDi 130 CV,2019,95419,9299,1,autohero (contado),13678,47.1,sin cambios
+2026-12-25,Renault,Captur,Captur II,E-Tech Hybrid 145 CV,2023,65974,17450,1,ocasionplus (contado),19975,14.5,sin cambios
+2026-12-25,Renault,Captur,Captur II,1.0 TCe GLP 100 CV,2023,55662,15390,1,ocasionplus (contado),16194,5.2,sin cambios
+2026-12-25,Renault,Captur,Captur II,1.0 TCe 90 CV,2021,82016,12450,1,ocasionplus (contado; 100 CV),13142,5.6,sin cambios
+2026-12-25,Renault,Captur,Captur II,1.0 TCe 90 CV,2021,49110,14900,1,ocasionplus (contado),15178,1.9,sin cambios
+2026-12-25,Renault,Captur,Captur II,1.0 TCe 90 CV,2023,62605,13850,1,ocasionplus (contado),15078,8.9,sin cambios
+2026-12-25,Renault,Captur,Captur II,E-Tech Hybrid 145 CV,2024,14551,20790,1,ocasionplus (contado),23868,14.8,sin cambios
+2026-12-25,Renault,Captur,Captur II,1.3 TCe 140 CV,2024,47341,23000,1,ocasionplus (contado),18903,-17.8,sin cambios
+2026-12-25,Renault,Captur,Captur II,1.3 TCe 140 CV,2024,90287,18450,1,ocasionplus (contado),14789,-19.8,sin cambios
+2026-12-25,Renault,Captur,Captur II,1.3 TCe 140 CV,2022,26384,17690,1,ocasionplus (contado),19415,9.8,sin cambios
+2026-12-25,Renault,Captur,Captur I,0.9 TCe 90 CV,2016,83091,9780,1,ocasionplus (contado),9211,-5.8,sin cambios
+2026-12-25,Renault,Captur,Captur I,1.2 TCe 120 CV,2018,89742,12490,1,ocasionplus (contado),10863,-13.0,sin cambios
+2026-12-25,Renault,Captur,Captur I,1.5 dCi 90 CV,2019,72523,11750,1,ocasionplus (contado),12305,4.7,sin cambios
+2026-12-25,Renault,Clio,Clio V,1.0 TCe 90 CV,2025,27841,15550,1,motor.es (contado),13800,-11.3,"k modelo Clio 1→0,85 (ahora -7,7 %)"
+2026-12-25,Renault,Clio,Clio V,1.5 Blue dCi 100 CV,2023,81022,14675,1,motor.es (contado),12599,-14.1,"k modelo Clio 1→0,85 (ahora -8,2 %)"
+2026-12-25,Renault,Clio,Clio IV,0.9 TCe GLP 90 CV,2019,88188,11980,1,motor.es (contado),8372,-30.1,"k modelo Clio 1→0,85 (ahora -20,9 %)"
+2026-12-25,Renault,Clio,Clio IV,1.2 75 CV,2013,59608,8990,1,motor.es (contado),5496,-38.9,"k modelo Clio 1→0,85 (ahora -24,7 %)"
+2026-12-25,Renault,Clio,Clio V,1.5 Blue dCi 100 CV,2025,25975,21500,1,motor.es (contado),15892,-26.1,"k modelo Clio 1→0,85 (ahora -23,2 %)"
+2026-12-25,Renault,Clio,Clio V,1.0 TCe GLP 100 CV,2024,85480,16480,1,motor.es (contado),11023,-33.1,"k modelo Clio 1→0,85 (ahora -29,5 %)"
+2026-12-25,Renault,Clio,Clio V,1.5 Blue dCi 100 CV,2025,20298,21500,1,motor.es (contado),16162,-24.8,"k modelo Clio 1→0,85 (ahora -21,9 %)"
+2026-12-25,Renault,Clio,Clio IV,1.5 dCi 75 CV,2018,89884,9400,1,motor.es (contado),9061,-3.6,"k modelo Clio 1→0,85 (ahora -3,6 %)"
+2026-12-25,Renault,Clio,Clio V,1.3 TCe 130 CV,2020,88046,13699,1,motor.es (contado),11833,-13.6,"k modelo Clio 1→0,85 (ahora -3,6 %)"
+2026-12-25,Renault,Clio,Clio V,1.0 SCe 65 CV,2023,41377,12990,1,motor.es (contado),11430,-12.0,"k modelo Clio 1→0,85 (ahora -5,9 %)"
+2026-12-25,Renault,Clio,Clio IV,1.2 75 CV,2019,70000,10500,1,motor.es (contado; TCe 75),8142,-22.5,"k modelo Clio 1→0,85 (ahora -12,3 %)"
+2026-12-25,Renault,Clio,Clio V,1.0 TCe GLP 100 CV,2025,16196,16900,1,motor.es (contado),15186,-10.1,"k modelo Clio 1→0,85 (ahora -6,6 %)"
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,GT 487 CV,2024,7793,46990,1,coches.com (contado),53871,14.6,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,RWD 269 CV,2024,63948,30399,1,coches.com (contado),30330,-0.2,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,RWD 269 CV,2022,54428,29699,1,coches.com (contado),28975,-2.4,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,AWD Extended Range 351 CV,2025,19700,44368,4,coches.com (contado; 4 unidades 370 CV 14.000-25.000 km),46985,5.9,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,RWD 269 CV,2026,15184,35990,1,coches.com (contado),42036,16.8,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,RWD Extended Range 294 CV,2025,13632,42990,1,coches.com (contado),42686,-0.7,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,AWD Extended Range 351 CV,2021,33738,38890,1,coches.com (contado),38229,-1.7,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,AWD Extended Range 351 CV,2023,22045,60000,1,motor.es (contado),43025,-28.3,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,GT 487 CV,2023,13532,68850,1,motor.es (contado),50812,-26.2,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,AWD Extended Range 351 CV,2022,11870,60100,1,motor.es (contado),41910,-30.3,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,AWD Extended Range 351 CV,2021,85185,39950,1,motor.es (contado),31021,-22.4,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,GT 487 CV,2023,6639,66550,1,motor.es (contado),51758,-22.2,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,AWD Extended Range 351 CV,2021,17818,48450,1,motor.es (contado),38542,-20.4,sin cambios
+2026-12-25,Ford,Mustang Mach-E,Mustang Mach-E,RWD Extended Range 294 CV,2025,14000,48950,1,motor.es (contado),42640,-12.9,sin cambios
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,80941,16199,1,autouncle.es (autohero),15744,-2.8,"k versión 0,8→0,7 (ahora 5,5 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,59628,18490,1,flexicar vía autouncle.es (precio alto de la ficha),17321,-6.3,"k versión 0,8→0,7 (ahora 1,7 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,86420,18490,1,flexicar vía autouncle.es (precio alto de la ficha),15166,-18.0,"k versión 0,8→0,7 (ahora -10,9 %)"
+2026-12-25,Honda,Civic,Civic X,1.5 VTEC Turbo Sport 182 CV,2019,55000,20990,1,flexicar vía autouncle.es,21258,1.3,"k versión 0,8→0,7 (ahora 10,0 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,65109,18490,1,flexicar vía autouncle.es,17119,-7.4,"k versión 0,8→0,7 (ahora 0,5 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,86420,17290,1,coches.com vía autouncle.es,15166,-12.3,"k versión 0,8→0,7 (ahora -4,7 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,59628,18380,1,coches.com vía autouncle.es,17321,-5.8,"k versión 0,8→0,7 (ahora 2,3 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2019,98294,15990,1,coches.com vía autouncle.es,13915,-13.0,"k versión 0,8→0,7 (ahora -5,5 %)"
+2026-12-25,Honda,Civic,Civic X,1.5 VTEC Turbo Sport 182 CV,2019,55000,23990,1,coches.com vía autouncle.es,21258,-11.4,"k versión 0,8→0,7 (ahora -3,8 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2018,100000,14490,1,flexicar vía autouncle.es (precio alto),13699,-5.5,"k versión 0,8→0,7 (ahora 3,6 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2018,83750,18980,1,flexicar vía autouncle.es (precio alto),15328,-19.2,"k versión 0,8→0,7 (ahora -11,5 %)"
+2026-12-25,Honda,Civic,Civic X,Type R 2.0 Turbo 320 CV,2018,95452,33990,1,flexicar vía autouncle.es (precio alto),32381,-4.7,sin cambios
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2018,89983,16490,1,flexicar vía autouncle.es (precio alto),14703,-10.8,"k versión 0,8→0,7 (ahora -2,3 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2018,91025,17490,1,coches.com vía autouncle.es,14599,-16.5,"k versión 0,8→0,7 (ahora -8,5 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2018,100000,16490,1,coches.com vía autouncle.es,13699,-16.9,"k versión 0,8→0,7 (ahora -8,9 %)"
+2026-12-25,Honda,Civic,Civic X,1.5 VTEC Turbo Sport 182 CV,2018,75189,22990,1,coches.com vía autouncle.es,19864,-13.6,"k versión 0,8→0,7 (ahora -5,3 %)"
+2026-12-25,Honda,Civic,Civic X,1.0 VTEC Turbo 126 CV,2018,91000,15475,1,coches.net vía autouncle.es,14601,-5.6,"k versión 0,8→0,7 (ahora 3,4 %)"
+2026-12-25,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2021,86401,14450,1,ocasionplus (contado),12449,-13.8,sin cambios
+2026-12-25,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2026,17500,20220,4,ocasionplus (contado; 4 unidades N-Connecta 13.500-18.800 km),20784,2.8,sin cambios
+2026-12-25,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2025,40551,17900,1,ocasionplus (contado),17183,-4.0,sin cambios
+2026-12-25,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2024,25296,18990,1,ocasionplus (contado),17492,-7.9,sin cambios
+2026-12-25,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2026,18700,19490,2,ocasionplus (contado; 2 unidades Acenta),20706,6.2,sin cambios
+2026-12-25,Nissan,Juke,Juke II,1.6 Hybrid 143 CV,2024,45900,23840,2,ocasionplus (contado; 2 unidades),22610,-5.2,sin cambios
+2026-12-25,Nissan,Juke,Juke II,1.0 DIG-T 114 CV,2024,9505,18250,1,ocasionplus (contado),18296,0.3,sin cambios
+2026-12-25,Audi,Q2,Q2,1.0 TFSI 116 CV,2022,48281,18390,1,autouncle.es (110 CV),20882,13.6,sin cambios
+2026-12-25,Audi,Q2,Q2,2.0 TDI 150 CV,2024,70412,22390,1,autouncle.es,25527,14.0,"k versión 0,88→1 (ahora 9,3 %)"
+2026-12-25,Audi,Q2,Q2,2.0 TDI 150 CV,2024,76109,22970,1,autouncle.es,24432,6.4,"k versión 0,88→1 (ahora 2,0 %)"
+2026-12-25,Audi,Q2,Q2,2.0 TDI 150 CV,2024,65039,20490,1,autouncle.es,26015,27.0,"k versión 0,88→1 (ahora 21,7 %)"
+2026-12-25,Audi,Q2,Q2,2.0 TDI 150 CV,2024,63600,21490,1,autouncle.es,26134,21.6,"k versión 0,88→1 (ahora 16,6 %)"
+2026-12-25,Audi,Q2,Q2,2.0 TDI 150 CV,2024,78890,22990,1,autouncle.es,23898,3.9,"k versión 0,88→1 (ahora -0,4 %)"
+2026-12-25,Audi,Q2,Q2,1.6 TDI 116 CV,2024,33000,21990,1,autouncle.es (30 TDI),24313,10.6,sin cambios
+2026-12-25,Audi,Q2,Q2,1.5 TFSI 150 CV,2021,68693,19690,1,autouncle.es,22380,13.7,sin cambios
+2026-12-25,Audi,Q2,Q2,1.0 TFSI 116 CV,2020,85461,16690,1,autouncle.es (110 CV),17111,2.5,sin cambios
+2026-12-25,Audi,Q2,Q2,1.5 TFSI 150 CV,2023,71898,18490,1,autouncle.es,22545,21.9,sin cambios
+2026-12-25,Audi,Q2,Q2,1.6 TDI 116 CV,2023,72510,20890,1,autouncle.es (30 TDI),21429,2.6,sin cambios
+2026-12-25,Audi,Q2,Q2,1.6 TDI 116 CV,2023,62086,21470,1,autouncle.es (30 TDI),22337,4.0,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive25d 231 CV,2021,82193,35490,1,autouncle.es,45329,27.7,"k versión 1,15→1,3 (ahora 16,1 %)"
+2026-12-25,BMW,X5,X5 G05,xDrive25d 231 CV,2022,67440,40818,1,autouncle.es,50875,24.6,"k versión 1,15→1,3 (ahora 14,9 %)"
+2026-12-25,BMW,X5,X5 G05,xDrive30d 286 CV,2019,82690,36490,1,autouncle.es (265 CV),46670,27.9,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive25d 231 CV,2022,79000,41900,1,autouncle.es,47483,13.3,"k versión 1,15→1,3 (ahora 4,5 %)"
+2026-12-25,BMW,X5,X5 G05,xDrive30d 286 CV,2024,92101,61490,1,autouncle.es (298 CV),48250,-21.5,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive50e (enchufable) 489 CV,2024,79000,60990,2,autouncle.es (2 unidades),58531,-4.0,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive30d 286 CV,2024,7930,66990,1,autouncle.es (298 CV),69398,3.6,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive30d 286 CV,2024,59000,65000,1,autouncle.es (298 CV),59894,-7.9,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive40d 340 CV,2024,40000,76000,1,autouncle.es (352 CV),69618,-8.4,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive30d 286 CV,2024,59800,67995,1,autouncle.es (298 CV),59745,-12.1,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive30d 286 CV,2024,22000,70990,1,autouncle.es (298 CV),66780,-5.9,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive40d 340 CV,2024,69000,74900,1,autouncle.es (352 CV),63695,-15.0,sin cambios
+2026-12-25,BMW,X5,X5 G05,xDrive50e (enchufable) 489 CV,2024,30500,73265,2,autouncle.es (2 unidades),71271,-2.7,sin cambios
+2026-12-25,Skoda,Octavia,Octavia III,1.6 TDI 105 CV,2016,97915,13900,1,ocasionplus (contado; 110 CV),13693,-1.5,sin cambios
+2026-12-25,Skoda,Octavia,Octavia III,1.6 TDI 115 CV,2019,71696,16990,1,ocasionplus (contado),16439,-3.2,sin cambios
+2026-12-25,Skoda,Octavia,Octavia III,1.6 TDI 115 CV,2017,69742,13790,1,ocasionplus (contado),14778,7.2,sin cambios
+2026-12-25,Skoda,Octavia,Octavia III,1.5 TSI 150 CV,2019,48825,16990,1,ocasionplus (contado),18488,8.8,sin cambios
+2026-12-25,Skoda,Octavia,Octavia III,1.5 TSI 150 CV,2020,98872,17900,1,ocasionplus (contado),14832,-17.1,sin cambios
+2026-12-25,Skoda,Octavia,Octavia III,1.0 TSI 115 CV,2018,77532,13790,1,ocasionplus (contado),14152,2.6,sin cambios
+2026-12-25,Skoda,Octavia,Octavia IV,2.0 TDI 116 CV,2024,38000,21950,2,ocasionplus (contado; 2 unidades),24420,11.3,sin cambios
+2026-12-25,Skoda,Octavia,Octavia IV,2.0 TDI 150 CV,2026,28574,30800,1,ocasionplus (contado),28468,-7.6,"k versión 0,83→0,7 (ahora -6,7 %)"
+2026-12-25,Skoda,Octavia,Octavia IV,2.0 TDI 116 CV,2024,41769,23490,1,ocasionplus (contado),24152,2.8,sin cambios
+2026-12-25,Skoda,Octavia,Octavia IV,1.0 TSI 110 CV,2021,99086,14900,1,ocasionplus (contado),15429,3.6,sin cambios
+2026-12-25,Skoda,Octavia,Octavia IV,2.0 TDI 150 CV,2026,20833,35900,1,ocasionplus (contado),29174,-18.7,"k versión 0,83→0,7 (ahora -17,9 %)"
+2026-12-25,Seat,León,León IV,e-Hybrid (enchufable) 204 CV,2024,17450,27400,1,motor.es (contado),29414,7.3,sin cambios
+2026-12-25,Seat,León,León IV,e-Hybrid (enchufable) 204 CV,2025,16400,28200,1,motor.es (contado),29914,6.1,sin cambios
+2026-12-25,Seat,León,León IV,2.0 TDI 115 CV,2022,43455,18600,1,motor.es (contado),21917,17.8,sin cambios
+2026-12-25,Seat,León,León IV,1.0 TSI 110 CV,2022,64965,19990,1,motor.es (contado),17690,-11.5,sin cambios
+2026-12-25,Seat,León,León IV,2.0 TDI 115 CV,2026,16777,22700,1,motor.es (contado),25518,12.4,sin cambios
+2026-12-25,Seat,León,León IV,2.0 TDI 150 CV,2022,81423,23990,1,motor.es (contado),20637,-14.0,sin cambios
+2026-12-25,Seat,León,León IV,2.0 TDI 150 CV,2020,74696,20850,1,motor.es (contado),21562,3.4,sin cambios
+2026-12-25,Seat,León,León IV,1.0 TSI 110 CV,2021,59762,18875,1,motor.es (contado),17714,-6.2,sin cambios
+2026-12-25,Seat,León,León IV,1.5 TSI 130 CV,2021,37924,19899,1,autohero (contado; copia del 21/11),19624,-1.4,sin cambios
+2026-12-25,Seat,León,León III,1.4 TSI 125 CV,2014,69360,10990,1,motor.es (contado; motor no indicado),11158,1.5,sin cambios
+2026-12-25,Volkswagen,Golf,Golf VIII,1.0 TSI 110 CV,2021,45176,17199,1,autohero (contado),20448,18.9,sin cambios
+2026-12-25,Volkswagen,Golf,Golf VIII,R 2.0 TSI 320 CV,2021,85943,35499,1,autohero (contado),35129,-1.0,sin cambios
+2026-12-25,Volkswagen,Golf,Golf VIII,GTI 2.0 TSI 245 CV,2020,76910,25699,1,autohero (contado),29999,16.7,sin cambios
+2026-12-25,Volkswagen,Golf,Golf VIII,1.5 TSI 130 CV,2021,84652,18099,1,autohero (contado),18860,4.2,sin cambios
+2026-12-25,Volkswagen,Golf,Golf VIII,2.0 TDI 150 CV,2021,77074,21390,1,ocasionplus (contado),24662,15.3,"k versión 0,87→1 (ahora 6,2 %)"
+2026-12-25,Volkswagen,Golf,Golf VIII,2.0 TDI 150 CV,2021,89024,23980,1,ocasionplus (contado),22721,-5.2,"k versión 0,87→1 (ahora -12,8 %)"
+2026-12-25,Volkswagen,Golf,Golf VIII,2.0 TDI 115 CV,2023,50955,20190,1,ocasionplus (contado),24830,23.0,sin cambios
+2026-12-25,Volkswagen,Golf,Golf VIII,1.5 eTSI 150 CV,2021,93572,23490,1,ocasionplus (contado),19478,-17.1,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,81800,35790,1,coches.com vía autouncle.es,34423,-3.8,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,92138,30990,1,coches.com vía autouncle.es,31686,2.2,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,94680,34990,1,coches.com vía autouncle.es (Estate),31012,-11.4,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,52822,36990,1,coches.com vía autouncle.es,39498,6.8,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,83574,35990,1,coches.com vía autouncle.es,33954,-5.7,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,23167,36990,1,coches.com vía autouncle.es,42864,15.9,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,78530,37800,1,coches.com vía autouncle.es,35289,-6.6,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,89000,36990,1,coches.com vía autouncle.es,32517,-12.1,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,68216,38290,1,coches.com vía autouncle.es,37751,-1.4,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,93308,36900,1,coches.com vía autouncle.es,31376,-15.0,sin cambios
+2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,78500,37100,1,coches.net vía autouncle.es,35297,-4.9,sin cambios
+2026-12-25,BMW,X1,X1 E84,sDrive18d 143 CV,,,,,solo anuncios >100.000 km (ocasionplus),,,sin datos
+2026-12-25,Toyota,C-HR,C-HR II,1.8 Hybrid 140 CV,,,,,solo fichas sueltas sin precio en la búsqueda,,,sin datos
