@@ -4048,3 +4048,218 @@ fecha,marca,modelo,generación,versión,año,km,precio_real,anuncios,fuente,tasa
 2026-12-25,Mercedes-Benz,Clase C,Clase C W206,C 220 d 200 CV,2023,78500,37100,1,coches.net vía autouncle.es,35297,-4.9,sin cambios
 2026-12-25,BMW,X1,X1 E84,sDrive18d 143 CV,,,,,solo anuncios >100.000 km (ocasionplus),,,sin datos
 2026-12-25,Toyota,C-HR,C-HR II,1.8 Hybrid 140 CV,,,,,solo fichas sueltas sin precio en la búsqueda,,,sin datos
+2026-12-26,Audi,A6,A6 C8,40 TDI 204 CV,2022,85214,29390,1,autouncle.es Audi/A6,33290,13.3,sin cambios
+2026-12-26,Audi,A6,A6 C8,40 TDI 204 CV,2022,61155,28490,1,autouncle.es Audi/A6,37972,33.3,sin cambios
+2026-12-26,Audi,A6,A6 C8,40 TDI 204 CV,2023,96451,36355,1,autouncle.es Audi/A6,30893,-15.0,sin cambios
+2026-12-26,Audi,A6,A6 C8,40 TDI 204 CV,2021,99800,32415,77,media autouncle.es Audi/A6 (mezclada),29253,-9.8,sin cambios
+2026-12-26,Audi,A6,A6 C8,40 TDI 204 CV,2022,88300,35437,91,media autouncle.es Audi/A6 (mezclada),32530,-8.2,sin cambios
+2026-12-26,Audi,A6,A6 C8,40 TDI 204 CV,2023,80700,37046,55,media autouncle.es Audi/A6 (mezclada),35112,-5.2,sin cambios
+2026-12-26,Audi,A6,A6 C8,45 TFSI 265 CV,2021,69478,31990,1,autouncle.es Audi/A6,38868,21.5,sin cambios
+2026-12-26,Audi,A6,A6 C8,45 TFSI 265 CV,2023,48160,36355,1,autouncle.es Audi/A6,44798,23.2,sin cambios
+2026-12-26,Audi,A6,A6 C8,45 TDI 231 CV,2021,99795,30590,1,autouncle.es Audi/A6,32977,7.8,sin cambios
+2026-12-26,Audi,A6,A6 C8,50 TFSIe (enchufable) 299 CV,2021,82990,25990,1,autouncle.es Audi/A6,35960,38.4,sin cambios
+2026-12-26,Audi,A6,A6 C8,35 TDI 163 CV,2021,79014,24990,1,autouncle.es Audi/A6,32109,28.5,sin cambios
+2026-12-26,BMW,Serie 4,Serie 4 G22 y G26,420d 190 CV,2022,63039,34990,1,autouncle.es BMW/420 Gran Coupé/y-2022,37699,7.7,sin cambios
+2026-12-26,BMW,Serie 4,Serie 4 G22 y G26,420d 190 CV,2022,83700,29900,1,autouncle.es BMW/420 Gran Coupé/y-2022,33598,12.4,sin cambios
+2026-12-26,BMW,Serie 4,Serie 4 G22 y G26,420d 190 CV,2022,87800,33990,1,autouncle.es BMW/420 Gran Coupé/y-2022,32590,-4.1,sin cambios
+2026-12-26,BMW,Serie 4,Serie 4 G22 y G26,420d 190 CV,2022,84000,32999,1,autouncle.es BMW/420 Gran Coupé/y-2022,33524,1.6,sin cambios
+2026-12-26,BMW,Serie 4,Serie 4 G22 y G26,420d 190 CV,2022,91764,35390,1,autouncle.es BMW/420 Gran Coupé/y-2022,31615,-10.7,sin cambios
+2026-12-26,BMW,Serie 4,Serie 4 G22 y G26,420d 190 CV,2022,69353,36490,1,autouncle.es BMW/420 Gran Coupé/y-2022,37034,1.5,sin cambios
+2026-12-26,BMW,Serie 4,Serie 4 G22 y G26,420d 190 CV,2022,96000,34990,1,autouncle.es BMW/420 Gran Coupé/y-2022,30574,-12.6,sin cambios
+2026-12-26,BMW,Serie 4,Serie 4 G22 y G26,420d 190 CV,2022,49314,37890,1,autouncle.es BMW/420 Gran Coupé/y-2022,39145,3.3,sin cambios
+2026-12-26,BMW,Serie 1,Serie 1 F20,118d 150 CV,2019,82141,19499,1,autouncle.es BMW/118 (podría ser F40),17984,-7.8,sin cambios
+2026-12-26,Volkswagen,Passat,Passat B8,2.0 TDI 150 CV,2021,74079,20490,1,autouncle.es VW/Passat,25945,26.6,"k versión 0,91 (modelo×0,87)→1,06 (tras ajuste 15,4 %)"
+2026-12-26,Volkswagen,Passat,Passat B8,2.0 TDI 150 CV,2019,86845,14955,1,autouncle.es VW/Passat,23593,57.8,"k versión 0,91 (modelo×0,87)→1,06 (tras ajuste 39,8 %)"
+2026-12-26,Volkswagen,Passat,Passat B8,2.0 TDI 150 CV,2017,77813,15362,1,autouncle.es VW/Passat,21527,40.1,"k versión 0,91 (modelo×0,87)→1,06 (tras ajuste 20,8 %)"
+2026-12-26,Volkswagen,Passat,Passat B8,2.0 TDI 150 CV,2016,91945,15899,1,autouncle.es VW/Passat,20244,27.3,"k versión 0,91 (modelo×0,87)→1,06 (tras ajuste 8,3 %)"
+2026-12-26,Volkswagen,Passat,Passat B8,2.0 TDI 190 CV,2017,74749,19991,1,autouncle.es VW/Passat,23987,20.0,sin cambios
+2026-12-26,Skoda,Superb,Superb III,2.0 TDI 150 CV,2023,94000,23696,21,media autouncle.es Skoda/Superb (mezclada),22755,-4.0,sin cambios
+2026-12-26,Skoda,Superb,Superb III,iV (enchufable) 218 CV,2022,52000,25990,1,autouncle.es Skoda/Superb,30201,16.2,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2024,61500,12309,366,media autouncle.es Citroën/C3 Aircross (mezclada),13450,9.3,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2023,65800,12794,265,media autouncle.es Citroën/C3 Aircross (mezclada),12836,0.3,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2022,64000,12964,318,media autouncle.es Citroën/C3 Aircross (mezclada),12463,-3.9,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2021,74600,11761,171,media autouncle.es Citroën/C3 Aircross (mezclada),11435,-2.8,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2020,65600,10617,109,media autouncle.es Citroën/C3 Aircross (mezclada),11499,8.3,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2019,99800,10246,117,media autouncle.es Citroën/C3 Aircross (mezclada),8885,-13.3,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2018,88600,9333,76,media autouncle.es Citroën/C3 Aircross (mezclada),9302,-0.3,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2024,18924,15100,1,autouncle.es Citroën/C3 Aircross,15312,1.4,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2023,66000,11990,1,autouncle.es Citroën/C3 Aircross,12828,7.0,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2022,43346,12100,1,autouncle.es Citroën/C3 Aircross,13232,9.4,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 110 CV,2021,31122,13000,1,autouncle.es Citroën/C3 Aircross,13137,1.1,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 130 CV,2023,78750,13700,1,autouncle.es Citroën/C3 Aircross,13123,-4.2,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.2 PureTech 130 CV,2023,86082,14700,1,autouncle.es Citroën/C3 Aircross,12358,-15.9,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.5 BlueHDi 110 CV,2022,60000,13490,1,autouncle.es Citroën/C3 Aircross,14431,7.0,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.5 BlueHDi 110 CV,2022,33308,14190,1,autouncle.es Citroën/C3 Aircross,15331,8.0,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.5 BlueHDi 110 CV,2022,52998,13490,1,autouncle.es Citroën/C3 Aircross,14711,9.1,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.5 BlueHDi 110 CV,2022,73656,12590,1,autouncle.es Citroën/C3 Aircross,13690,8.7,sin cambios
+2026-12-26,Citroën,C3 Aircross,C3 Aircross I,1.5 BlueHDi 110 CV,2022,99541,11490,1,autouncle.es Citroën/C3 Aircross,11274,-1.9,sin cambios
+2026-12-26,Opel,Crossland,Crossland X,1.2 Turbo 110 CV,2024,45000,13399,155,media autouncle.es Opel/Crossland (mezclada),14504,8.2,sin cambios
+2026-12-26,Opel,Crossland,Crossland X,1.2 Turbo 110 CV,2023,61700,13194,110,media autouncle.es Opel/Crossland (mezclada),13293,0.8,sin cambios
+2026-12-26,Opel,Crossland,Crossland X,1.2 Turbo 110 CV,2022,57000,12767,112,media autouncle.es Opel/Crossland (mezclada),12997,1.8,sin cambios
+2026-12-26,Opel,Crossland,Crossland X,1.2 Turbo 110 CV,2021,79500,11521,138,media autouncle.es Opel/Crossland (mezclada),11269,-2.2,sin cambios
+2026-12-26,Opel,Crossland,Crossland X,1.2 Turbo 110 CV,2022,67727,9999,1,autouncle.es Opel/Crossland (Autohero),12589,25.9,sin cambios
+2026-12-26,Opel,Crossland,Crossland X,1.2 Turbo 110 CV,2022,34195,10799,1,autouncle.es Opel/Crossland (Autohero),13864,28.4,sin cambios
+2026-12-26,Opel,Crossland,Crossland X,1.2 Turbo 130 CV,2024,30551,15999,1,autouncle.es Opel/Crossland (Autohero),16745,4.7,sin cambios
+2026-12-26,Opel,Crossland,Crossland X,1.5 Diesel 102 CV,2022,24711,14900,1,autouncle.es Opel/Crossland,15248,2.3,sin cambios
+2026-12-26,Peugeot,307 y 308,308 III,1.2 PureTech 130 CV,2024,14778,15199,1,autouncle.es Peugeot/308 (Autohero),22320,46.9,"k versión 1,05 (modelo)→1,2 (tras ajuste 39,3 %)"
+2026-12-26,Peugeot,307 y 308,308 III,1.2 PureTech 130 CV,2023,45684,15099,1,autouncle.es Peugeot/308 (Autohero),19790,31.1,"k versión 1,05 (modelo)→1,2 (tras ajuste 22,6 %)"
+2026-12-26,Peugeot,307 y 308,308 III,1.2 PureTech 130 CV,2023,79130,12599,1,autouncle.es Peugeot/308 (Autohero),17121,35.9,"k versión 1,05 (modelo)→1,2 (tras ajuste 27,1 %)"
+2026-12-26,Peugeot,307 y 308,308 III,1.2 PureTech 130 CV,2022,15982,15700,1,autouncle.es Peugeot/308,20800,32.5,"k versión 1,05 (modelo)→1,2 (tras ajuste 22,2 %)"
+2026-12-26,Peugeot,307 y 308,308 III,1.2 PureTech 130 CV,2022,75496,16637,1,autouncle.es Peugeot/308 (OcasionPlus contado),17170,3.2,"k versión 1,05 (modelo)→1,2 (tras ajuste -4,8 %)"
+2026-12-26,Peugeot,307 y 308,308 III,1.5 BlueHDi 130 CV,2024,35321,17099,1,autouncle.es Peugeot/308 (Autohero),22745,33.0,"k versión 1,05 (modelo)→1,2 (tras ajuste 26,2 %)"
+2026-12-26,Peugeot,307 y 308,308 III,1.5 BlueHDi 130 CV,2024,64409,17273,1,autouncle.es Peugeot/308 (OcasionPlus contado),20830,20.6,"k versión 1,05 (modelo)→1,2 (tras ajuste 14,4 %)"
+2026-12-26,Peugeot,307 y 308,308 III,1.5 BlueHDi 130 CV,2023,61019,14899,1,autouncle.es Peugeot/308 (Autohero),20767,39.4,"k versión 1,05 (modelo)→1,2 (tras ajuste 30,3 %)"
+2026-12-26,Peugeot,307 y 308,308 III,1.5 BlueHDi 130 CV,2022,65900,14099,1,autouncle.es Peugeot/308 (Autohero),20137,42.8,"k versión 1,05 (modelo)→1,2 (tras ajuste 31,7 %)"
+2026-12-26,Peugeot,307 y 308,308 III,Hybrid (enchufable) 180 CV,2022,51049,17899,1,autouncle.es Peugeot/308 (Autohero),24855,38.9,sin cambios
+2026-12-26,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2024,24900,21803,89,media autouncle.es Peugeot/508 (mezclada),27583,26.5,"k versión 1,22→1,37 (tras ajuste 20,0 %)"
+2026-12-26,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2023,47000,22164,65,media autouncle.es Peugeot/508 (mezclada),25051,13.0,"k versión 1,22→1,37 (tras ajuste 5,7 %)"
+2026-12-26,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2022,92000,16630,115,media autouncle.es Peugeot/508 (mezclada),19373,16.5,"k versión 1,22→1,37 (tras ajuste 7,4 %)"
+2026-12-26,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2023,69983,16537,1,autouncle.es Peugeot/508 (OcasionPlus contado),23424,41.6,"k versión 1,22→1,37 (tras ajuste 32,5 %)"
+2026-12-26,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2022,41619,16199,1,autouncle.es Peugeot/508 (Autohero),24529,51.4,"k versión 1,22→1,37 (tras ajuste 39,6 %)"
+2026-12-26,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2021,61315,14499,1,autouncle.es Peugeot/508 (Autohero),22427,54.7,"k versión 1,22→1,37 (tras ajuste 40,6 %)"
+2026-12-26,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2021,89194,15199,1,autouncle.es Peugeot/508 (Autohero),19267,26.8,"k versión 1,22→1,37 (tras ajuste 15,2 %)"
+2026-12-26,Peugeot,508,508 II,1.5 BlueHDi 130 CV,2019,61298,13199,1,autouncle.es Peugeot/508 (Autohero),18907,43.2,"k versión 1,22→1,37 (tras ajuste 26,6 %)"
+2026-12-26,Peugeot,508,508 II,1.2 PureTech 130 CV,2022,50158,17900,1,autouncle.es Peugeot/508 (OcasionPlus contado),21397,19.5,sin cambios
+2026-12-26,Peugeot,508,508 II,1.2 PureTech 130 CV,2022,42310,18046,1,autouncle.es Peugeot/508 (OcasionPlus contado),21878,21.2,sin cambios
+2026-12-26,Peugeot,508,508 II,Hybrid (enchufable) 225 CV,2023,34366,24082,1,autouncle.es Peugeot/508 (OcasionPlus contado),29788,23.7,"k versión 1,15 (modelo)→1,3 (tras ajuste 15,7 %)"
+2026-12-26,Peugeot,508,508 II,Hybrid (enchufable) 225 CV,2023,44057,23082,1,autouncle.es Peugeot/508 (OcasionPlus contado),28963,25.5,"k versión 1,15 (modelo)→1,3 (tras ajuste 17,3 %)"
+2026-12-26,Peugeot,508,508 II,Hybrid (enchufable) 225 CV,2022,97337,18799,1,autouncle.es Peugeot/508 (Autohero),20779,10.5,"k versión 1,15 (modelo)→1,3 (tras ajuste 1,9 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2025,20000,29777,458,media autouncle.es Renault/Austral (mezclada),33465,12.4,"k versión 1,2→1,35 (tras ajuste 8,1 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2024,40000,26361,229,media autouncle.es Renault/Austral (mezclada),30173,14.5,"k versión 1,2→1,35 (tras ajuste 8,6 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2023,53600,25101,320,media autouncle.es Renault/Austral (mezclada),27736,10.5,"k versión 1,2→1,35 (tras ajuste 3,3 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2022,62000,25289,108,media autouncle.es Renault/Austral (mezclada),25894,2.4,"k versión 1,2→1,35 (tras ajuste -5,6 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2025,52000,25990,1,autouncle.es Renault/Austral,30259,16.4,"k versión 1,2→1,35 (tras ajuste 12,0 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2024,65000,23990,1,autouncle.es Renault/Austral,27880,16.2,"k versión 1,2→1,35 (tras ajuste 10,2 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2024,33341,25799,1,autouncle.es Renault/Austral (Autohero),30784,19.3,"k versión 1,2→1,35 (tras ajuste 13,2 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2023,36400,30900,1,autouncle.es Renault/Austral,29180,-5.6,"k versión 1,2→1,35 (tras ajuste -11,7 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2022,70902,21499,1,autouncle.es Renault/Austral (Autohero),25118,16.8,"k versión 1,2→1,35 (tras ajuste 7,7 %)"
+2026-12-26,Renault,Austral,Austral,E-Tech Hybrid 200 CV,2022,27604,25999,1,autouncle.es Renault/Austral (Autohero),28537,9.8,"k versión 1,2→1,35 (tras ajuste 1,2 %)"
+2026-12-26,Renault,Austral,Austral,1.3 mHEV 160 CV,2024,51400,24400,1,autouncle.es Renault/Austral,24630,0.9,sin cambios
+2026-12-26,Renault,Austral,Austral,1.3 mHEV 160 CV,2023,76701,27300,1,autouncle.es Renault/Austral,21480,-21.3,sin cambios
+2026-12-26,Cupra,León,Cupra León,1.5 eTSI 150 CV,2025,25100,27674,457,media autouncle.es Cupra/Leon (mezclada),28783,4.0,sin cambios
+2026-12-26,Cupra,León,Cupra León,1.5 eTSI 150 CV,2024,42000,24973,298,media autouncle.es Cupra/Leon (mezclada),27022,8.2,sin cambios
+2026-12-26,Cupra,León,Cupra León,1.5 eTSI 150 CV,2023,56000,24708,161,media autouncle.es Cupra/Leon (mezclada),25593,3.6,sin cambios
+2026-12-26,Cupra,León,Cupra León,1.5 eTSI 150 CV,2022,59300,26750,41,media autouncle.es Cupra/Leon (mezclada),25029,-6.4,sin cambios
+2026-12-26,Cupra,León,Cupra León,1.5 eTSI 150 CV,2021,92100,23943,64,media autouncle.es Cupra/Leon (mezclada),20345,-15.0,sin cambios
+2026-12-26,Cupra,León,Cupra León,1.5 eTSI 150 CV,2024,86610,23950,1,autouncle.es Cupra/Leon,21505,-10.2,sin cambios
+2026-12-26,Cupra,León,Cupra León,1.5 eTSI 150 CV,2024,35167,23899,1,autouncle.es Cupra/Leon,27586,15.4,sin cambios
+2026-12-26,Cupra,León,Cupra León,1.5 eTSI 150 CV,2024,28405,24199,1,autouncle.es Cupra/Leon,28145,16.3,sin cambios
+2026-12-26,Cupra,León,Cupra León,VZ e-Hybrid (enchufable) 245 CV,2024,18533,28599,1,autouncle.es Cupra/Leon,34210,19.6,"k versión 0,87 (modelo×0,87)→0,97 (tras ajuste 15,5 %)"
+2026-12-26,Cupra,León,Cupra León,VZ e-Hybrid (enchufable) 245 CV,2022,32807,27399,1,autouncle.es Cupra/Leon,31872,16.3,"k versión 0,87 (modelo×0,87)→0,97 (tras ajuste 10,2 %)"
+2026-12-26,Cupra,León,Cupra León,VZ e-Hybrid (enchufable) 245 CV,2020,73666,20999,1,autouncle.es Cupra/Leon,27195,29.5,"k versión 0,87 (modelo×0,87)→0,97 (tras ajuste 20,4 %)"
+2026-12-26,Skoda,Kodiaq,Kodiaq I,2.0 TDI 150 CV,2023,73800,27496,74,media autouncle.es Skoda/Kodiaq (mezclada),27181,-1.1,sin cambios
+2026-12-26,Skoda,Kodiaq,Kodiaq I,2.0 TDI 150 CV,2022,87400,24945,94,media autouncle.es Skoda/Kodiaq (mezclada),24832,-0.5,sin cambios
+2026-12-26,Skoda,Kodiaq,Kodiaq I,2.0 TDI 150 CV,2023,58428,26690,1,autouncle.es Skoda/Kodiaq,28906,8.3,sin cambios
+2026-12-26,Skoda,Kodiaq,Kodiaq I,2.0 TDI 150 CV,2022,59951,27099,1,autouncle.es Skoda/Kodiaq,28886,6.6,sin cambios
+2026-12-26,Skoda,Kodiaq,Kodiaq I,2.0 TDI 150 CV,2022,51533,28699,1,autouncle.es Skoda/Kodiaq,29560,3.0,sin cambios
+2026-12-26,Skoda,Kodiaq,Kodiaq I,1.5 TSI 150 CV,2022,71759,21999,1,autouncle.es Skoda/Kodiaq,24509,11.4,sin cambios
+2026-12-26,Skoda,Scala,Scala,1.0 TSI 110 CV,2025,21900,19447,160,media autouncle.es Skoda/Scala (mezclada),17451,-10.3,sin cambios
+2026-12-26,Skoda,Scala,Scala,1.0 TSI 110 CV,2024,39600,16250,201,media autouncle.es Skoda/Scala (mezclada),16412,1.0,sin cambios
+2026-12-26,Skoda,Scala,Scala,1.0 TSI 110 CV,2023,65500,15186,87,media autouncle.es Skoda/Scala (mezclada),15046,-0.9,sin cambios
+2026-12-26,Skoda,Scala,Scala,1.0 TSI 110 CV,2022,83200,13835,122,media autouncle.es Skoda/Scala (mezclada),13356,-3.5,sin cambios
+2026-12-26,Skoda,Scala,Scala,1.0 TSI 95 CV,2023,32919,14290,1,autouncle.es Skoda/Scala,15712,10.0,sin cambios
+2026-12-26,Skoda,Scala,Scala,1.0 TSI 95 CV,2022,99570,12590,1,autouncle.es Skoda/Scala,11032,-12.4,sin cambios
+2026-12-26,Volkswagen,Golf,Golf VII,1.6 TDI 110 CV,2016,52762,14990,1,autouncle.es VW/Golf VII/y-2016,13959,-6.9,sin cambios
+2026-12-26,Volkswagen,Golf,Golf VII,1.6 TDI 110 CV,2016,75886,13426,1,autouncle.es VW/Golf VII/y-2016,13959,4.0,sin cambios
+2026-12-26,Volkswagen,Golf,Golf VII,1.6 TDI 110 CV,2015,75681,12999,1,autouncle.es VW/Golf VII,13181,1.4,sin cambios
+2026-12-26,Volkswagen,Golf,Golf VII,1.4 TSI 125 CV,2014,44107,12899,1,autouncle.es VW/Golf VII,12552,-2.7,sin cambios
+2026-12-26,Volkswagen,Golf,Golf VII,R 2.0 TSI 300 CV,2016,81451,25550,1,autouncle.es VW/Golf VII/y-2016,26868,5.2,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2025,11900,28266,13,media autouncle.es VW/ID.3 (mezclada),29589,4.7,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2023,39700,26836,11,media autouncle.es VW/ID.3 (mezclada),25186,-6.1,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2021,76800,18888,22,media autouncle.es VW/ID.3 (mezclada),20300,7.5,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2020,74000,19765,19,media autouncle.es VW/ID.3 (mezclada),19895,0.7,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2025,18325,23990,1,autouncle.es VW/ID.3,29033,21.0,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2022,65000,18700,1,autouncle.es VW/ID.3,22469,20.2,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2021,50361,19899,1,autouncle.es VW/ID.3,22497,13.1,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2021,76927,19999,1,autouncle.es VW/ID.3,20282,1.4,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2021,77921,18799,1,autouncle.es VW/ID.3,20139,7.1,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pro 204 CV,2020,56541,21130,1,autouncle.es VW/ID.3,21191,0.3,sin cambios
+2026-12-26,Volkswagen,ID.3,ID.3,Pure 150 CV,2022,91902,17990,1,autouncle.es VW/ID.3,16723,-7.0,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pro 204 CV,2022,66500,26858,31,media autouncle.es VW/ID.4 (mezclada),29105,8.4,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pro 204 CV,2021,77400,20829,16,media autouncle.es VW/ID.4 (mezclada),26675,28.1,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pro 204 CV,2023,85850,27300,1,autouncle.es VW/ID.4 (coches.com),25997,-4.8,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pro 204 CV,2023,32485,36990,1,autouncle.es VW/ID.4 (coches.com),32989,-10.8,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pro 204 CV,2023,31500,33200,1,autouncle.es VW/ID.4 (coches.com),33082,-0.4,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pro 204 CV,2022,66535,25799,1,autouncle.es VW/ID.4,29101,12.8,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pro 204 CV,2022,91750,25750,1,autouncle.es VW/ID.4,24355,-5.4,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pro 204 CV,2022,75331,24890,1,autouncle.es VW/ID.4,27709,11.3,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pro 286 CV,2024,64210,31490,1,autouncle.es VW/ID.4,33223,5.5,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,GTX 299 CV,2023,29215,31690,1,autouncle.es VW/ID.4,38845,22.6,sin cambios
+2026-12-26,Volkswagen,ID.4,ID.4,Pure 170 CV,2021,89324,20990,1,autouncle.es VW/ID.4,20336,-3.1,sin cambios
+2026-12-26,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2024,33497,15900,1,autouncle.es Hyundai/Bayon (OcasionPlus contado),15582,-2.0,sin cambios
+2026-12-26,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2024,26638,15900,1,autouncle.es Hyundai/Bayon,15901,0.0,sin cambios
+2026-12-26,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2024,29857,15000,1,autouncle.es Hyundai/Bayon,15751,5.0,sin cambios
+2026-12-26,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2024,23960,15910,1,autouncle.es Hyundai/Bayon,16025,0.7,sin cambios
+2026-12-26,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2023,39479,14810,1,autouncle.es Hyundai/Bayon,14995,1.2,sin cambios
+2026-12-26,Hyundai,Bayon,Bayon,1.0 T-GDi 100 CV,2022,11156,18900,1,autouncle.es Hyundai/Bayon,15638,-17.3,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2024,20600,13664,126,media autouncle.es Kia/Picanto (mezclada),11066,-19.0,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2023,77800,10935,151,media autouncle.es Kia/Picanto (mezclada),8930,-18.3,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2022,52900,12181,78,media autouncle.es Kia/Picanto (mezclada),9932,-18.5,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2021,47600,10296,74,media autouncle.es Kia/Picanto (mezclada),9994,-2.9,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2020,50400,9703,34,media autouncle.es Kia/Picanto (mezclada),9816,1.2,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2019,74000,9035,39,media autouncle.es Kia/Picanto (mezclada),8987,-0.5,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2018,67300,8330,30,media autouncle.es Kia/Picanto (mezclada),8980,7.8,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2017,89000,7878,13,media autouncle.es Kia/Picanto (mezclada),8008,1.7,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2024,23621,12699,1,autouncle.es Kia/Picanto,10970,-13.6,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2023,17806,11999,1,autouncle.es Kia/Picanto,11056,-7.9,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2022,29943,9890,1,autouncle.es Kia/Picanto,10591,7.1,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.0 67 CV,2020,12458,9499,1,autouncle.es Kia/Picanto,9940,4.6,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.2 84 CV,2024,19012,15299,1,autouncle.es Kia/Picanto,11422,-25.3,sin cambios
+2026-12-26,Kia,Picanto,Picanto III,1.2 84 CV,2023,40154,11799,1,autouncle.es Kia/Picanto,10517,-10.9,sin cambios
+2026-12-26,MG,HS,HS I,1.5 T-GDI 162 CV,2024,39785,16450,1,ocasionplus.com mg/hs (contado),19254,17.0,"k versión 1,15 (modelo)→1,3 (tras ajuste 11,0 %)"
+2026-12-26,MG,HS,HS I,1.5 T-GDI 162 CV,2024,57766,15750,1,ocasionplus.com mg/hs (contado),18203,15.6,"k versión 1,15 (modelo)→1,3 (tras ajuste 9,6 %)"
+2026-12-26,MG,HS,HS I,1.5 T-GDI 162 CV,2024,62407,15650,1,ocasionplus.com mg/hs (contado),17931,14.6,"k versión 1,15 (modelo)→1,3 (tras ajuste 8,7 %)"
+2026-12-26,MG,HS,HS I,1.5 T-GDI 162 CV,2023,69100,15950,1,ocasionplus.com mg/hs (contado),16937,6.2,"k versión 1,15 (modelo)→1,3 (tras ajuste -0,7 %)"
+2026-12-26,MG,HS,HS I,1.5 PHEV (enchufable) 258 CV,2023,31123,21990,1,ocasionplus.com mg/ehs (contado),23232,5.6,sin cambios
+2026-12-26,MG,HS,HS I,1.5 PHEV (enchufable) 258 CV,2023,56189,21900,1,ocasionplus.com mg/ehs (contado),21581,-1.5,sin cambios
+2026-12-26,MG,HS,HS I,1.5 PHEV (enchufable) 258 CV,2023,55495,18690,1,ocasionplus.com mg/ehs (contado),21627,15.7,sin cambios
+2026-12-26,MG,HS,HS I,1.5 PHEV (enchufable) 258 CV,2023,63810,18390,1,ocasionplus.com mg/ehs (contado),21080,14.6,sin cambios
+2026-12-26,MG,HS,HS I,1.5 PHEV (enchufable) 258 CV,2023,92757,16350,1,ocasionplus.com mg/ehs (contado),17176,5.1,sin cambios
+2026-12-26,MG,HS,HS I,1.5 PHEV (enchufable) 258 CV,2023,97683,17450,1,ocasionplus.com mg/ehs (contado),16419,-5.9,sin cambios
+2026-12-26,MG,HS,HS I,1.5 PHEV (enchufable) 258 CV,2022,94902,15890,1,ocasionplus.com mg/ehs (contado),16401,3.2,sin cambios
+2026-12-26,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2023,59000,16566,19,media autouncle.es Suzuki/Swift (mezclada),13609,-17.8,"k versión 0,75→0,6 (tras ajuste -12,2 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2022,56500,13882,12,media autouncle.es Suzuki/Swift (mezclada),13696,-1.3,"k versión 0,75→0,6 (tras ajuste 7,0 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2021,75300,14755,15,media autouncle.es Suzuki/Swift (mezclada),12665,-14.2,"k versión 0,75→0,6 (tras ajuste -5,6 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2020,93700,14388,14,media autouncle.es Suzuki/Swift (mezclada),11076,-23.0,"k versión 0,75→0,6 (tras ajuste -14,1 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),1.2 90 CV,2017,99800,11386,9,media autouncle.es Suzuki/Swift (mezclada),7571,-33.5,"k versión 0,9 (modelo)→0,75 (tras ajuste -22,6 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2022,56034,15990,1,autouncle.es Suzuki/Swift (Flexicar cifra alta),13715,-14.2,"k versión 0,75→0,6 (tras ajuste -7,0 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),1.2 Mild Hybrid 83 CV,2021,87200,16990,1,autouncle.es Suzuki/Swift (Flexicar cifra alta),11604,-31.7,"k versión 0,75→0,6 (tras ajuste -24,9 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),1.2 90 CV,2020,91000,13490,1,autouncle.es Suzuki/Swift (Flexicar cifra alta),8405,-37.7,"k versión 0,9 (modelo)→0,75 (tras ajuste -30,5 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),Sport 1.4 Mild Hybrid 129 CV,2023,68429,17990,1,autouncle.es Suzuki/Swift (Flexicar cifra alta),17538,-2.5,"k versión 0,9 (modelo)→0,75 (tras ajuste 4,3 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),Sport 1.4 Mild Hybrid 129 CV,2023,100000,16490,1,autouncle.es Suzuki/Swift (Flexicar cifra alta),13560,-17.8,"k versión 0,9 (modelo)→0,75 (tras ajuste -12,1 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),Sport 1.4 Mild Hybrid 129 CV,2020,99787,15800,1,autouncle.es Suzuki/Swift (OcasionPlus contado),13431,-15.0,"k versión 0,9 (modelo)→0,75 (tras ajuste -5,2 %)"
+2026-12-26,Suzuki,Swift,Swift (2017),Sport 1.4 Mild Hybrid 129 CV,2020,81210,17800,1,autouncle.es Suzuki/Swift (coches.com),15442,-13.2,"k versión 0,9 (modelo)→0,75 (tras ajuste -3,2 %)"
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2023,69632,28490,1,autouncle.es Toyota/Corolla Cross (Flexicar cifra alta),27176,-4.6,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2023,15705,31990,1,autouncle.es Toyota/Corolla Cross (coches.com),31838,-0.5,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2024,20000,29490,1,autouncle.es Toyota/Corolla Cross (AutoScout24),31592,7.1,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2024,49000,30500,1,autouncle.es Toyota/Corolla Cross (coches.net),28966,-5.0,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2025,42105,26990,1,autouncle.es Toyota/Corolla Cross (coches.com),29563,9.5,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,1.8 Hybrid 140 CV,2025,6500,32990,1,autouncle.es Toyota/Corolla Cross (coches.net),32938,-0.2,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,2.0 Hybrid 197 CV,2025,10804,37200,1,autouncle.es Toyota/Corolla Cross (coches.net),35579,-4.4,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,2.0 Hybrid 197 CV,2025,15558,37490,1,autouncle.es Toyota/Corolla Cross (coches.net),35087,-6.4,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,2.0 Hybrid 197 CV,2025,12850,37250,1,autouncle.es Toyota/Corolla Cross (coches.net),35367,-5.1,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,2.0 Hybrid 197 CV,2026,3360,38490,1,autouncle.es Toyota/Corolla Cross (coches.com),38870,1.0,sin cambios
+2026-12-26,Toyota,Corolla Cross,Corolla Cross,2.0 Hybrid 197 CV,2026,12350,37500,1,autouncle.es Toyota/Corolla Cross (coches.net),37829,0.9,sin cambios
+2026-12-26,Hyundai,Tucson,Tucson TL,1.6 GDi 132 CV,2018,98017,13899,1,autouncle.es Hyundai/Tucson/y-2018 (Autohero),12617,-9.2,sin cambios
+2026-12-26,Hyundai,Tucson,Tucson TL,1.6 GDi 132 CV,2018,97900,12990,1,autouncle.es Hyundai/Tucson/y-2018 (Flexicar cifra alta),12627,-2.8,sin cambios
+2026-12-26,Hyundai,Tucson,Tucson TL,1.6 GDi 132 CV,2018,75000,13990,1,autouncle.es Hyundai/Tucson/y-2018 (Flexicar cifra alta),14711,5.2,sin cambios
+2026-12-26,Hyundai,Tucson,Tucson TL,1.7 CRDi 116 CV,2018,91740,16490,1,autouncle.es Hyundai/Tucson/y-2018 (Flexicar cifra alta),14975,-9.2,sin cambios
+2026-12-26,Toyota,RAV4,RAV4 IV,2.5 Hybrid 197 CV,2018,35477,24399,1,autouncle.es Toyota/RAV4 (Autohero),26268,7.7,sin cambios
+2026-12-26,Toyota,RAV4,RAV4 IV,2.5 Hybrid 197 CV,2018,99427,21899,1,autouncle.es Toyota/RAV4 (Autohero),21948,0.2,sin cambios
+2026-12-26,Toyota,RAV4,RAV4 IV,2.5 Hybrid 197 CV,2016,70874,22099,1,autouncle.es Toyota/RAV4 (Autohero),23509,6.4,sin cambios
+2026-12-26,Toyota,RAV4,RAV4 IV,2.5 Hybrid 197 CV,2016,90638,20299,1,autouncle.es Toyota/RAV4 (Autohero),22741,12.0,sin cambios
+2026-12-26,Toyota,Yaris,Yaris II,1.4 D-4D 90 CV,2009,63631,7200,1,autouncle.es Toyota/Yaris/y-2009,6102,-15.2,sin cambios
+2026-12-26,Toyota,Yaris,Yaris II,1.4 D-4D 90 CV,2007,97582,4950,1,autouncle.es Toyota/Yaris,5461,10.3,sin cambios
+2026-12-26,Toyota,Yaris,Yaris II,1.4 D-4D 90 CV,2007,83950,5200,1,autouncle.es Toyota/Yaris,5461,5.0,sin cambios
+2026-12-26,Toyota,Yaris,Yaris II,1.3 87 CV,2006,60600,7500,1,autouncle.es Toyota/Yaris,4775,-36.3,sin cambios
+2026-12-26,Smart,ForTwo y ForFour,ForTwo 451,1.0 71 CV,2014,41600,7900,1,motor.es smart/fortwo (mismo vendedor),5657,-28.4,sin cambios (3 anuncios del mismo vendedor)
+2026-12-26,Smart,ForTwo y ForFour,ForTwo 451,1.0 71 CV,2014,18350,7900,1,motor.es smart/fortwo (mismo vendedor),5657,-28.4,sin cambios (3 anuncios del mismo vendedor)
+2026-12-26,Smart,ForTwo y ForFour,ForTwo 451,1.0 71 CV,2014,49000,7900,1,motor.es smart/fortwo (mismo vendedor),5657,-28.4,sin cambios (3 anuncios del mismo vendedor)
+2026-12-26,Hyundai,i10,i10 I,1.1 66 CV,2013,94200,6298,9,media autouncle.es Hyundai/i10 (mezclada),4478,-28.9,sin cambios
+2026-12-26,Fiat,Panda,Panda II,1.2 60 CV,2005,68000,3000,1,autouncle.es Fiat/Panda,3301,10.0,sin cambios
+2026-12-26,Fiat,Panda,Panda II,1.2 60 CV,2005,97000,3100,1,autouncle.es Fiat/Panda,3301,6.5,sin cambios
+2026-12-26,Fiat,Panda,Panda II,1.2 60 CV,2004,56000,4800,1,autouncle.es Fiat/Panda,3123,-34.9,sin cambios
+2026-12-26,Fiat,Panda,Panda II,1.2 69 CV,2010,87500,3300,1,autouncle.es Fiat/Panda,4586,39.0,sin cambios
+2026-12-26,Toyota,Aygo,Aygo I,1.0 68 CV,2014,57000,7288,9,media autouncle.es Toyota/Aygo,5439,-25.4,sin cambios
+2026-12-26,Jeep,Compass,Compass II,,,,,,sin datos en los últimos 2 meses (solo una copia de AutoUncle del 18/10),,,sin datos
+2026-12-26,Opel,Astra,Astra L,,,,,,sin datos en los últimos 2 meses (solo copias de AutoUncle del 20/10),,,sin datos
